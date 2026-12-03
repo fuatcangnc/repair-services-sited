@@ -38,7 +38,7 @@
   "hero": {
     "title": "Meridian Plumbers.\nLondra için kuruldu.",
     "text": "Isıtma, sıhhi tesisat, elektrik, drenaj, marangozluk, çatı kaplama ve daha fazlası.",
-    "image": "/repair/cta-van.webp",
+    "image": "/repair/hero-desktop.webp",
     "mobileImage": "/repair/hero-mobile.webp",
     "formLabel": "Şu konuda yardım istiyorum",
     "formValue": "klima",
