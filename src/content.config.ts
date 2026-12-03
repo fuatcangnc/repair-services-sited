@@ -116,6 +116,8 @@ const site = defineCollection({
       pages: z.record(z.string(), z.any()).optional(),
       footer: z.record(z.string(), z.any()).optional(),
       notFound: z.object({ title: z.string(), text: z.string(), home: z.string() }).optional(),
+      // Short labels used across pages (breadcrumbs, card links, carousel buttons).
+      common: z.record(z.string(), z.string()).optional(),
     })
     .passthrough(),
 });
@@ -140,6 +142,8 @@ const settings = defineCollection({
 const services = defineCollection({
   loader: glob({ base: "./src/content/services", pattern: "**/*.md" }),
   schema: z.object({
+    // URL in this language (`isitma`); without it the file name is the URL.
+    urlSlug: z.string().optional(),
     title: z.string(),
     description: z.string(),
     badge: z.string().default("Service"),
@@ -156,6 +160,8 @@ const services = defineCollection({
 const locations = defineCollection({
   loader: glob({ base: "./src/content/locations", pattern: "**/*.md" }),
   schema: z.object({
+    // URL in this language (`isitma`); without it the file name is the URL.
+    urlSlug: z.string().optional(),
     title: z.string(),
     description: z.string(),
     place: z.string(),
@@ -172,6 +178,8 @@ const locations = defineCollection({
 const posts = defineCollection({
   loader: glob({ base: "./src/content/posts", pattern: "**/*.md" }),
   schema: z.object({
+    // URL in this language (`isitma`); without it the file name is the URL.
+    urlSlug: z.string().optional(),
     title: z.string(),
     description: z.string(),
     publishedAt: z.coerce.date(),

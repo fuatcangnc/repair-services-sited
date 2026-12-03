@@ -1,7 +1,7 @@
 ---
 /**
  * Language switcher (added by WuppyCMS): the current page in every language from astro.config.
- * Untranslated pages go to Astro's i18n fallback. Style it with `class`.
+ * Untranslated pages go to that language's home page. Style it with `class`.
  */
 import { languages } from "./languages";
 
@@ -10,7 +10,8 @@ interface Props {
   class?: string;
 }
 
-const list = languages(Astro.url, Astro.props.translated);
+// A layout may leave the page's translations in Astro.locals (pages built from content collections).
+const list = languages(Astro.url, Astro.props.translated ?? (Astro.locals as { translated?: string[] }).translated);
 const current = list.find((l) => l.current);
 // Each language in its own words (Deutsch, Français…).
 const name = (code: string) => {

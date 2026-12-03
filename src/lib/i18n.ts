@@ -1,6 +1,6 @@
 import { i18n } from 'astro:config/client'
 import { getCollection, getEntry, type CollectionEntry } from 'astro:content'
-import { localizePath, sectionParams } from '@/components/i18n/languages'
+import { entryUrlSlug, localizePath, sectionParams } from '@/components/i18n/languages'
 
 const configured = (i18n?.locales ?? []).map((l) => (typeof l === 'string' ? l : l.path))
 export const DEFAULT_LOCALE = i18n?.defaultLocale ?? configured[0] ?? 'en'
@@ -48,13 +48,14 @@ export const localized = async <C extends LocalizedCollection>(collection: C, lo
 
 /** Locales this entry (by slug) is translated into, for the language switcher and hreflang. */
 export const translations = async (collection: LocalizedCollection, slug: string) => {
-  const ids = new Set((await getCollection(collection)).map((e) => e.id))
+  // Drafts are not built, so they are not a translation to link to.
+  const ids = new Set((await getCollection(collection)).filter((e) => !(e.data as { draft?: boolean }).draft).map((e) => e.id))
   return (await locales()).filter((l) => ids.has(`${l}/${slug}`))
 }
 
 /** getStaticPaths for `[...locale]/<collection>/[slug]` pages. */
 export const entryPaths = async <C extends LocalizedCollection>(collection: C) =>
-  (await Promise.all((await locales()).map(async (locale) => (await localized(collection, locale)).map((entry) => ({ params: { ...params(locale), slug: entry.slug }, props: { locale, entry } }))))).flat()
+  (await Promise.all((await locales()).map(async (locale) => (await localized(collection, locale)).map((entry) => ({ params: { ...params(locale), slug: entryUrlSlug(locale, collection, entry.slug) }, props: { locale, entry } }))))).flat()
 
 /** Right-to-left scripts among the supported languages. */
 export const dir = (locale: string) => (['ar', 'fa', 'he', 'ur'].includes(locale.split('-')[0]) ? 'rtl' : 'ltr')

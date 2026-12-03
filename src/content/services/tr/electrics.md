@@ -1,4 +1,5 @@
 ---
+urlSlug: "elektrik"
 title: "Elektrik"
 description: "NICEIC onaylı elektrikçilerin 7/24 hizmetinizde olması sayesinde güvenli, uyumlu elektrik işleri sağlamamız için bize güvenin."
 badge: "Elektrik"

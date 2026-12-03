@@ -1,4 +1,5 @@
 ---
+urlSlug: "sihhi-tesisat"
 title: "Sıhhi tesisat"
 description: "Sıhhi tesisat onarımları ve kurulumlarının ilk seferde doğru şekilde tamamlanmasıyla sızıntıları ve su hasarlarını önleyin."
 badge: "Sıhhi tesisat"

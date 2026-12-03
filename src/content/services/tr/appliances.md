@@ -1,4 +1,5 @@
 ---
+urlSlug: "aletler"
 title: "Aletler"
 description: "Profesyonel kurulum ve onarım hizmetleriyle arızalı cihazlardan kaynaklanan kesintileri önleyin."
 badge: "Aletler"

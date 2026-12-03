@@ -1,4 +1,5 @@
 ---
+urlSlug: "klima"
 title: "Klima"
 description: "F-Gas sertifikalı mühendisler tarafından takılan, sınıfının en iyisi klima üniteleri ile ısıdan kaçının."
 badge: "Klima"

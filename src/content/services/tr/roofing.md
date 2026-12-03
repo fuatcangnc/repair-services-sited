@@ -1,4 +1,5 @@
 ---
+urlSlug: "cati-kaplama"
 title: "Çatı kaplama"
 description: "NFRC onaylı çatı ustaları tarafından tamamlanan çatı onarımları ve kurulumları ile sızıntıları ve yapısal hasarları önleyin."
 badge: "Çatı kaplama"

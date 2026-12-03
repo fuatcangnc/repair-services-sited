@@ -1,4 +1,5 @@
 ---
+urlSlug: "hasere-kontrolu"
 title: "Haşere Kontrolü"
 description: "Lisanslı profesyoneller tarafından gerçekleştirilen gizli haşere kontrol uygulamalarıyla evinizi istilalardan koruyun."
 badge: "Haşere kontrolü"

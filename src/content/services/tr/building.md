@@ -1,4 +1,5 @@
 ---
+urlSlug: "bina"
 title: "Bina"
 description: "Sıvadan boyamaya kadar, Londra'nın önde gelen inşaatçılarının inşaat işleriyle evinizi dönüştürün."
 badge: "Bina"

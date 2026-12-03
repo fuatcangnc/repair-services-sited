@@ -1,4 +1,5 @@
 ---
+urlSlug: "isitma"
 title: "Isıtma"
 description: "Güvenilmez merkezi ısıtmanın sizi ısıtma veya sıcak su olmadan bırakmasına izin vermeyin. 7/24 hizmetinizdeyiz."
 badge: "Isıtma"
