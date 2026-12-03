@@ -7,7 +7,7 @@ heroTitle: "Güvenli, sertifikalı elektrik işleri"
 heroText: "Ölü bir prizden tam tüketici ünitesi yükseltmesine kadar her iş, mevcut düzenlemelere göre test edilir ve onaylanır."
 icon: "lucide:zap"
 image: "/repair/service-electrics.webp"
-duration: "Aynı gün servis"
+duration: "Aynı gün"
 order: 3
 ---
 Elektrik, düzenli görünen bir işin hâlâ tehlikeli olabileceği tek meslektir. Elektrikçilerimiz NICEIC onaylıdır ve yalnızca çağrıldıkları devreyi değil, dokundukları her devreyi test ederler.
