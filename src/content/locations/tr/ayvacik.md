@@ -1,16 +1,26 @@
 ---
-title: "Services in Ayvacık"
-description: "Services for customers in Ayvacık, Samsun."
+title: "Ayvacık'ta Buzdolabı Tamiri"
+description: "Ayvacık, Samsun'da buzdolabı arıza tespiti ve termostat değişimi."
 place: "Ayvacık"
-tldr: "We serve Ayvacık, Samsun."
+tldr: "Ayvacık'ta her marka buzdolabına arıza tespiti ve termostat değişimi."
 order: 44
 areaType: ilce
 parent: "Samsun"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Ayvacık?"
-    answer: "We serve customers in Ayvacık, Samsun."
+  - question: "Ayvacık'ta buzdolabı arıza tespiti nasıl yapılır?"
+    answer: "BuzDoktor Ayvacık'ta adrese gelir, buzdolabını yerinde kontrol eder ve arızayı tespit eder."
+  - question: "Ayvacık'ta termostat değişimi gerekli mi?"
+    answer: "Dolap sıcaklığı tutmuyor ve kompresör durmadan çalışıyorsa termostat değişimi gerekebilir."
 ---
 
-This page is a draft for Ayvacık, Samsun. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Ayvacık'ta köy evleri ve tarım işletmelerinde buzdolabı gün boyu çalışır. BuzDoktor, Ayvacık'a randevuyla gelip arıza tespiti ve termostat değişimi yapıyor.
+
+Yön: Samsun–Çarşamba karayolundan Ayvacık sapağına girip ilçe merkezine ilerleyin. Köy muhtarlıkları ve tarım işletmeleriyle randevu üzerinden çalışıyoruz.
+
+### Hizmetler
+- Buzdolabı arıza tespiti: soğutmama, aşırı buzlanma, su birikmesi, ses.
+- Termostat değişimi: sıcaklık tutmuyor ya da kompresör sürekli çalışıyorsa.
+
+Randevu için arayın; Ayvacık'a planlı geliyoruz.

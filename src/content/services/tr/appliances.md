@@ -1,28 +1,28 @@
 ---
 urlSlug: "aletler"
-title: "Aletler"
-description: "Profesyonel kurulum ve onarım hizmetleriyle arızalı cihazlardan kaynaklanan kesintileri önleyin."
-badge: "Aletler"
-heroTitle: "Cihaz kurulumu ve onarımı"
-heroText: "Fırınlar, ocaklar, çamaşır makineleri, bulaşık makineleri ve aspiratörler güvenli bir şekilde monte edilmiş ve doğru şekilde bağlanmıştır."
+title: "Termostat değişimi"
+description: "Buzdolabı ya çok soğutuyor ya hiç soğutmuyorsa sorun termostatta olabilir. Ayarı, sensörü ve gerekiyorsa değişimi birlikte yapıyoruz."
+badge: "Termostat"
+heroTitle: "Isıyı doğru ayarlayan parça"
+heroText: "Termostat, buzdolabının ne zaman çalışıp ne zaman duracağını belirler. Bozulduğunda ya hiç durmaz ya da hiç çalışmaz."
 icon: "lucide:washing-machine"
 image: "/repair/service-appliances.webp"
 duration: "Aynı gün"
 order: 9
 ---
-Çoğu cihaz arızası kurulumdan kaynaklanmaktadır: düz olmayan bir zemin üzerinde bulunan bir çamaşır makinesi, yanlış kapana akan bir bulaşık makinesi, hiçbir zaman uygun olmayan bir devreye bağlanmış bir fırın. Sadece cihazı değil kurulumu da kontrol ediyoruz.
+Termostat arızası iki uçta görünür: buzdolabı hiç durmadan çalışır ve her şeyi dondurur, ya da motor hiç devreye girmez ve içerisi ısınır. İkisinde de sebep tek bir parça olabilir, ama emin olmak için ölçmek gerekir.
 
 ## Ne yapıyoruz
 
-- Çamaşır makinesi ve bulaşık makinesi montajı
-- Fırın, ocak ve aspiratör bağlantısı
-- Buzdolabı ve derin dondurucu kurulumu
-- Arıza teşhisi ve onarımı
-- Güvenli elektrik ve sıhhi tesisat bağlantıları
-- Eski cihazın çıkarılması
+- Termostat ve sensörün ölçülmesi
+- Ayar düğmesi ve dijital panelin kontrolü
+- Arızalı termostatın değiştirilmesi
+- Değişim sonrası sıcaklık takibi
+- Buzlanma ve aşırı soğuma nedenlerinin kontrolü
+- Gerekirse conta ve havalandırma kontrolü
 
-Bir evin çalışmasını sağlayan günlük makinelerin kurulumunu, onarımını yapıyoruz ve ayrılmadan önce bunları tam bir döngü boyunca test ediyoruz.
+Her marka buzdolabında çalışıyoruz. Bazı modellerde termostat tek başına bir parçadır, bazılarında kart üzerinden çalışır; hangisi olduğunu değiştirmeden önce söylüyoruz.
 
 ## Ne beklenebilir?
 
-Üretici garantisinin geçerli olduğu durumlarda, kapağın geçerli kalması için herhangi bir şeye dokunmadan önce bunu size bildiririz.
+Değişimden sonra buzdolabını bir süre çalıştırıp sıcaklığı kontrol ediyoruz. Parçayı değiştirip gitmiyoruz; doğru soğuttuğunu görmeden ayrılmıyoruz.

@@ -1,27 +1,26 @@
 ---
-title: "Pest Control"
-description: "Protect your home from infestations with discreet pest control treatments carried out by licensed professionals."
-badge: "Pest control"
-heroTitle: "Discreet pest control"
-heroText: "Rats, mice, wasps, bed bugs and squirrels, treated by licensed technicians with follow-up visits included."
-icon: "lucide:bug"
-image: "/repair/service-pest-control.webp"
-duration: "Same day"
+title: Fridge odour and hygiene
+description: A smell that comes back after cleaning usually has a source. We find it and clean the right parts.
+badge: Hygiene
+heroTitle: Remove the source, not just the smell
+heroText: Drain, seal, tray and compartment cleaning, with the cause of the odour traced.
+icon: 'lucide:spray-can'
+image: /repair/service-pest-control.webp
+duration: By appointment
 order: 10
 ---
-Pests rarely announce themselves. What you notice is the noise, the droppings or the bites, and by then the colony is established. We survey the property, identify the species and treat the actual problem rather than the symptom.
+A smell that comes back after cleaning usually has a source. Spilled food in a drawer, a blocked drain, a dirty seal or a tray under the fridge can keep the smell alive even when the inside looks clean.
 
 ## What we do
 
-- Rat and mouse treatment
-- Wasp and hornet nest removal
-- Bed bug and flea treatment
-- Squirrel and bird proofing
-- Cockroach and ant treatment
-- Proofing and follow-up visits
+- Find the source of the odour
+- Clean the drain, tray and seal area
+- Clean removable parts and compartments
+- Check for spoiled food in hidden spaces
+- Check that the drain is flowing after cleaning
 
-Treatments are discreet and safe for children and pets when used as directed. We tell you how long to keep a room clear and what to expect afterwards.
+Cleaning products cover a smell for a day. Removing the source is what stops it coming back.
 
 ## What to expect
 
-Follow-up visits are included, because a single treatment that is never checked is not a finished job.
+The source explained and the area cleaned. If the smell comes from a part that cannot be cleaned, we tell you which part needs replacing.

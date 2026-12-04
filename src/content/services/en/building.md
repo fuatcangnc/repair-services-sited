@@ -1,27 +1,26 @@
 ---
-title: "Building"
-description: "From plastering to painting, transform your home with building works from London's leading builders."
-badge: "Building"
-heroTitle: "Building work, one accountable team"
-heroText: "Plastering, painting, tiling, extensions and structural alterations, coordinated by one project manager."
-icon: "lucide:building-2"
-image: "/repair/service-building.webp"
-duration: "Project planned"
+title: Fridge not cooling
+description: Warm fridge, cold freezer? We trace the cause: thermostat, fan, seal, sensor or cooling circuit.
+badge: No cooling
+heroTitle: Cold again, without guessing
+heroText: A full check of the parts that make a fridge cold, from thermostat and fan to door seal and cooling circuit.
+icon: 'lucide:snowflake'
+image: /repair/service-building.webp
+duration: Booked slot
 order: 7
 ---
-Building work goes wrong when nobody owns the join between trades. The plasterer blames the electrician, the electrician blames the plans, and the customer is left holding a half-finished room. We run the whole job under one project manager so there is one person to call.
+Not cooling is a symptom, not a diagnosis. The freezer may still be cold, or the fridge may be warm at the top and cold at the bottom. Each pattern points to a different part.
 
 ## What we do
 
-- Plastering, rendering and skimming
-- Painting and decorating
-- Tiling, bathrooms and kitchens
-- Stud walls and structural openings
-- Extensions and loft conversions
-- Building regulations coordination
+- Check the thermostat setting and the actual temperature
+- Test the fan, sensor and control board
+- Check the door seal and door alignment
+- Check for frost, ice and a blocked drain
+- Check the cooling circuit where the simple causes are ruled out
 
-We start with a written programme: what happens in which week, when the water and power go off, and when the room is usable again. You get a single point of contact for the duration.
+We start with the checks that cost the least and explain what we find at each step.
 
 ## What to expect
 
-Where building regulations apply, we handle the notice and the inspections and hand over the certificates at the end.
+A clear answer on whether the fridge can be repaired and which part is causing the problem. No part is ordered before the fault is confirmed.

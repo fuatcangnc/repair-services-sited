@@ -1,16 +1,24 @@
 ---
-title: "Services in Fatih"
-description: "Services for customers in Fatih, İstanbul."
+title: "Fatih'te Buzdolabı Tamiri"
+description: "Fatih'te buzdolabı arıza tespiti ve termostat değişimi. Tarihi yarımadada yerinde servis."
 place: "Fatih"
-tldr: "We serve Fatih, İstanbul."
+tldr: "Fatih'te buzdolabı arıza tespiti ve termostat değişimi için yerinde servis veriyoruz."
 order: 19
 areaType: ilce
 parent: "İstanbul"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Fatih?"
-    answer: "We serve customers in Fatih, İstanbul."
+  - question: "Fatih'te buzdolabı tamiri için eve geliyor musunuz?"
+    answer: "Evet. Fatih'in Aksaray, Sultanahmet ve Fatih Camii çevresindeki adreslere gelip arıza tespiti yapıyoruz."
+  - question: "Fatih'te termostat değişimi ne kadar sürer?"
+    answer: "Arıza tespitinden sonra termostat değişimi genelde aynı ziyarette tamamlanır. Parça gerekiyorsa size haber veririz."
 ---
 
-This page is a draft for Fatih, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Fatih, hem otel ve pansiyonların hem de esnafın yoğun olduğu bir ilçe. Tarihi yarımadada birçok mutfak küçük, buzdolabı dar alanda çalışıyor ve bu da arızayı hızlandırıyor. BuzDoktor bu yüzden Fatih'e ayrı önem veriyor.
+
+Kadıköy'den gelirken Boğaz köprülerini kullanıp Eminönü yönüne iniyoruz; Aksaray ve Vatan Caddesi hattına ulaşmak kolay. Sultanahmet ve Kapalıçarşı çevresindeki sokaklarda araç parkı zor olduğu için adresi önceden soruyoruz.
+
+Fatih'teki küçük otellerin, lokantaların ve esnaf dükkânlarının buzdolaplarına bakıyoruz. Ayrıca Aksaray ve çevresindeki apartmanlarda oturan ailelerle randevu ile çalışıyoruz.
+
+İşe arıza tespiti ile başlıyoruz: buzdolabının soğutma değerlerini ölçüyor, motorun devreye girip girmediğini kontrol ediyoruz. Şüphe termostattaysa termostat değişimi yapıyoruz. Onarım sonrası buzdolabını çalıştırıp soğumayı birlikte görüyoruz.

@@ -1,27 +1,26 @@
 ---
-title: "Appliances"
-description: "Prevent disruption from faulty appliances with professional installation and repair services."
-badge: "Appliances"
-heroTitle: "Appliance installation and repair"
-heroText: "Ovens, hobs, washing machines, dishwashers and extractors, installed safely and connected properly."
-icon: "lucide:washing-machine"
-image: "/repair/service-appliances.webp"
-duration: "Same day"
+title: Thermostat replacement
+description: A faulty thermostat makes a fridge too warm, too cold or constantly on. We test it and replace it when needed.
+badge: Thermostat
+heroTitle: The right temperature, held steady
+heroText: Thermostat testing, matching and replacement for fridges that run too warm, too cold or never switch off.
+icon: 'lucide:thermometer'
+image: /repair/service-appliances.webp
+duration: By appointment
 order: 9
 ---
-Most appliance faults come down to installation: a washer on an uneven floor, a dishwasher draining into the wrong trap, an oven wired to a circuit that was never rated for it. We check the setup, not just the appliance.
+A thermostat is a small part with a big job. It decides when the compressor runs and when it stops. When it fails, the fridge can run too warm, run too cold, or never switch off.
 
 ## What we do
 
-- Washing machine and dishwasher installation
-- Oven, hob and extractor fitting
-- Fridge and freezer installation
-- Fault diagnosis and repair
-- Safe electrical and plumbing connections
-- Old appliance removal
+- Test the thermostat and the temperature sensor
+- Check the part number against the fridge model
+- Replace mechanical and electronic thermostats
+- Check the door seal and airflow while we are there
+- Run the fridge through a full cycle before we leave
 
-We install and repair the everyday machines that keep a household running, and we test them through a full cycle before we leave.
+A thermostat that is replaced with the wrong part will fit and still not work. We match the part to the appliance, not to what looks similar.
 
 ## What to expect
 
-Where a manufacturer's warranty applies, we tell you before we touch anything so the cover stays valid.
+We show you the old part and explain why it failed. If the thermostat is not the fault, we tell you what is.

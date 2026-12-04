@@ -1,27 +1,26 @@
 ---
-title: "Heating"
-description: "Don't let unreliable central heating leave you without heating or hot water. We're on hand 24/7."
-badge: "Heating"
-heroTitle: "Heating engineers, on call around the clock"
-heroText: "Boilers, radiators, underfloor systems and heat pumps. We diagnose the fault, explain the options and get the heat back on."
-icon: "lucide:flame"
-image: "/repair/service-heating.webp"
-duration: "Same day"
+title: Fridge maintenance and cleaning
+description: Regular cleaning of seals, coils and drains keeps a fridge running efficiently and avoids smells.
+badge: Maintenance
+heroTitle: A fridge that runs clean
+heroText: Seal cleaning, condenser coil cleaning, drain clearing and a check of the main parts.
+icon: 'lucide:sparkles'
+image: /repair/service-heating.webp
+duration: Booked slot
 order: 1
 ---
-A cold house is not a small inconvenience. It is a burst-pipe risk, a health risk and, if you have children or an elderly resident, an emergency. Our heating engineers cover boiler breakdowns, pressure loss, faulty valves, cold radiators and controls that no longer talk to each other.
+Most fridge problems build up slowly. A dirty seal, a blocked drain or a coil covered in dust makes the fridge work harder, and the fault shows up later as noise, water or poor cooling.
 
 ## What we do
 
-- Boiler breakdowns and annual servicing
-- Radiator balancing, bleeding and replacement
-- Thermostats, programmers and smart controls
-- Power flushing and sludge removal
-- Heat pump servicing and repair
-- Landlord gas safety certificates (CP12)
+- Clean door seals and the door frame
+- Clear the defrost drain
+- Clean the condenser coils where they are accessible
+- Check the thermostat and temperature
+- Check for frost, water and worn parts
 
-We carry the common parts on the van, which is why most heating faults are fixed on the first visit. Where a part has to be ordered, you get a dated slot before the engineer leaves, not a promise to call you back.
+Maintenance is not a repair. If we find a fault during the check, we explain it before any repair.
 
 ## What to expect
 
-If the boiler is beyond economic repair, we quote a replacement in writing the same day, with the options laid out side by side rather than a single take-it-or-leave-it price.
+A cleaner, better-running fridge and a short list of anything that needs attention. No part is replaced without your agreement.

@@ -1,28 +1,28 @@
 ---
 urlSlug: "sihhi-tesisat"
-title: "Sıhhi tesisat"
-description: "Sıhhi tesisat onarımları ve kurulumlarının ilk seferde doğru şekilde tamamlanmasıyla sızıntıları ve su hasarlarını önleyin."
-badge: "Sıhhi tesisat"
-heroTitle: "Dayanıklı sıhhi tesisat onarımları"
-heroText: "Sızıntılar, düşük basınç, akan musluklar, yeni banyolar ve mutfak boruları düzgün şekilde yapılmış ve imzalanmıştır."
+title: "Gaz kaçağı ve gaz dolumu"
+description: "Buzdolabı soğutmuyor ve borularda yağ izi mi var? Kaçak varsa önce bulunur, sonra kapatılıp gaz tamamlanır."
+badge: "Gaz"
+heroTitle: "Kaçak varsa önce kapatılır"
+heroText: "Gaz kaybı tek başına dolumla çözülmez; kaçak bulunmadan yapılan dolum kısa sürede yine boşalır."
 icon: "lucide:droplets"
 image: "/repair/service-plumbing.webp"
 duration: "Aynı gün"
 order: 2
 ---
-Su en kolay yolu bulur ki bu nadiren beklediğiniz yoldur. Tavan lekelendiğinde sızıntı haftalardır devam ediyor olabilir. Kesime başlamadan önce nem okumalarını ve boruların gizlendiği yerlerdeki termal görüntülemeyi kullanarak kaynağın izini sürüyoruz.
+Buzdolabının gaz devresi kapalı bir sistemdir. Gaz azalıyorsa bir yerden kaçıyordur. Sadece gaz eklemek, deliği kapatmadan su doldurmaya benzer: kısa sürede aynı yere dönersiniz.
 
 ## Ne yapıyoruz
 
-- Sızıntı tespiti ve onarımı
-- Musluklar, vanalar, musluklar ve taşmalar
-- Tuvaletler, sarnıçlar ve maseratörler
-- Banyo ve mutfak sıhhi tesisat tesisatları
-- Su basıncı ve akışında iyileştirmeler
-- Daldırma ısıtıcıları ve havalandırmasız silindirler
+- Gaz devresi ve kaçak kontrolü
+- Bağlantı ve boru kontrolü
+- Kaçak noktasının kapatılması
+- Gerekli durumda gaz tamamlanması
+- Kompresör ve motor kontrolü
+- İşlem sonrası soğutma testi
 
-Küçük işler büyük işlerle aynı özeni görür. Bir çamaşır makinesi, bir vana veya tam bir banyonun onarımı aynı şekilde yapılır: basınç testi yapılır, damlama olup olmadığı kontrol edilir ve çalışma alanı kuru bırakılır.
+Kaçak çoğu zaman borularda ya da bağlantılarda yağ izi bırakır. Buzdolabının arkasına bakıp yağlanma, ıslaklık veya tıslama fark ederseniz fişi çekin ve havalandırın; kendiniz müdahale etmeyin.
 
 ## Ne beklenebilir?
 
-Kurulumlar için boru tesisatını, tesisatı en kolay olanın değil, gerçekten istediğiniz odanın etrafında planlıyoruz. Düzenli bir bitiş ile istemediğiniz bir sıra boks arasındaki fark budur.
+Gaz devri işi kısa bir kontrolle başlar, sonuç her zaman parça gerektirmez. Kaçak kapatılamayacak bir yerdeyse bunu ve seçeneklerinizi açıkça söylüyoruz.

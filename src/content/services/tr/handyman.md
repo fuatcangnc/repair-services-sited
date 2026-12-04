@@ -1,28 +1,28 @@
 ---
 urlSlug: "tamirci"
-title: "Tamirci"
-description: "Küçük işlerinizi tamamlaması için güvenilir bir tamirci kiralayarak hafta sonunuzu kaybetmeden yapılacaklar listenizi işaretleyin."
-badge: "Tamirci"
-heroTitle: "Sonunda liste tamamlandı"
-heroText: "Raflar, perde rayları, demonte mobilyalar, yalıtım, rötuşlar ve hiçbir zaman tamamlanamayan tüm işler."
+title: "Buzdolabı bakımı ve temizliği"
+description: "Conta temizliği, arka bölme tozu, tahliye kanalı ve sıcaklık ayarı: buzdolabını uzun ömürlü tutan küçük işler."
+badge: "Bakım"
+heroTitle: "Düzenli bakım, az arıza"
+heroText: "Buzdolabının ömrünü uzatan işler küçüktür: havalandırma, conta, tahliye ve doğru sıcaklık ayarı."
 icon: "lucide:wrench"
 image: "/repair/service-handyman.webp"
-duration: "Rezerve edilen slot"
+duration: "Randevu ile"
 order: 11
 ---
-Bazı işler bir uzman için çok küçük ve keyif alınamayacak kadar karmaşıktır. Tamirci hizmetimizin amacı da budur: yarım günlük, tek ziyarette görevlendirilen yetkin bir çift el.
+Bazı işler arıza çıkana kadar beklemeye değmez. Buzdolabında bakım, motoru daha az yoran ve faturayı düşüren birkaç küçük adımdan oluşur.
 
 ## Ne yapıyoruz
 
-- Raflar, aynalar ve perde rayları
-- Düz paket mobilya montajı
-- Sızdırmazlık, doldurma ve küçük onarımlar
-- Resim asma ve TV montajı
-- Kapı ayarları ve donanımı
-- Yarım veya tam günlük iş listeleri
+- Arka bölme ve motor çevresinin tozdan temizlenmesi
+- Kapı contasının temizlenmesi ve kontrolü
+- Tahliye kanalının açılması
+- Sıcaklık ayarının kontrolü
+- Buzlanma ve çözme sisteminin kontrolü
+- Buzdolabının yerleşim ve havalandırma kontrolü
 
-Bir duvarın çıta ve sıva, mühendislik tuğlası veya yeni inşa edilmiş bir dikme olabileceği Londra konut stoğunda önemli olan, üzerinde çalıştığımız malzeme için bağlantı elemanlarını ve aletleri getiriyoruz.
+Buzdolabını duvara çok yakın koymak, arkasındaki ısının dışarı atılmasını zorlaştırır. Kısa bir bakım ziyaretinde hem temizliği yapıyor hem de yerleşimle ilgili neyi değiştirmeniz gerektiğini söylüyoruz.
 
 ## Ne beklenebilir?
 
-Bir sabah veya öğleden sonra rezervasyon yaptırın ve bize listeyi verin. Bunu mantıklı olan sıraya göre inceliyoruz ve bunun yerine bir şeyin uzman bir ticarete ihtiyacı olup olmadığını size söylüyoruz.
+Bakım sırasında yaklaşan bir arıza görürsek söylüyoruz. Görmediğimiz bir şeyi değiştirmek için ısrar etmiyoruz.

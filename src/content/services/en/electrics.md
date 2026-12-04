@@ -1,27 +1,26 @@
 ---
-title: "Electrics"
-description: "With NICEIC-approved electricians available 24/7, trust us to provide safe, compliant electrical works."
-badge: "Electrics"
-heroTitle: "Safe, certified electrical work"
-heroText: "From a dead socket to a full consumer unit upgrade, every job is tested and certified to current regulations."
-icon: "lucide:zap"
-image: "/repair/service-electrics.webp"
-duration: "Same day"
+title: Electrical and control board faults
+description: Fridge dead, tripping the power or showing an error? We test the electrics and control board.
+badge: Electrics
+heroTitle: Safe checks before any board is replaced
+heroText: Power supply, wiring, sensors and control boards tested before we recommend a part.
+icon: 'lucide:zap'
+image: /repair/service-electrics.webp
+duration: By appointment
 order: 3
 ---
-Electricity is the one trade where a tidy-looking job can still be dangerous. Our electricians are NICEIC approved and test every circuit they touch, not just the one they were called about.
+A fridge that is completely dead, tripping the power or showing an error code may have a board fault. It may also have a plug, socket, fuse or wiring fault. The difference matters before any part is ordered.
 
 ## What we do
 
-- Fault finding and tripping circuits
-- Sockets, switches and lighting installations
-- Consumer unit and fuse board upgrades
-- EV charger installation
-- Smoke and heat alarm systems
-- Emergency lighting for commercial premises
+- Check the plug, socket, fuse and power supply
+- Test wiring, sensors and the control board
+- Check for water damage around the electrics
+- Replace the faulty board or sensor where needed
+- Test the fridge through a full cycle
 
-We work in occupied homes, rented flats and small commercial premises, and we plan around the power you cannot lose: fridges, servers, medical equipment and home working setups.
+If you smell burning or see exposed wiring, unplug the fridge and do not keep resetting it.
 
 ## What to expect
 
-Every job that falls under Part P is notified and certified. You receive the certificate by email the same week, which is exactly what a buyer, tenant or insurer will ask for later.
+A safe check of the electrics and a clear answer on whether the board needs replacing. We do not replace a board to find out.

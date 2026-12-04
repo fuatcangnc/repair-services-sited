@@ -1,27 +1,26 @@
 ---
-title: "Drains"
-description: "Blocked drains? Toilet overflowing? Avoid disruption and costly repairs with drain repairs by experienced drainage engineers."
-badge: "Drains"
-heroTitle: "Blocked drains cleared, causes fixed"
-heroText: "CCTV surveys, high-pressure jetting and patch repairs, with the footage to show what actually caused the blockage."
-icon: "lucide:waves"
-image: "/repair/service-drains.webp"
-duration: "Within 1 hour"
+title: Water leaks and drainage
+description: Water under the fridge or in the bottom? We find the blocked drain or failed seal and fix it.
+badge: Leaks
+heroTitle: Find the water, fix the cause
+heroText: Blocked defrost drains, door seals, water lines and trays checked and repaired.
+icon: 'lucide:droplets'
+image: /repair/service-drains.webp
+duration: By appointment
 order: 4
 ---
-A blocked drain is rarely just a blockage. Fat, roots, a collapsed joint or a bad fall in the pipe all look the same from the outside, and all need a different fix. We survey the line with CCTV before we jet it, so you pay for the right repair rather than a repeat visit.
+Water under the fridge, in the bottom drawer or behind the salad box usually comes from a blocked drain or a failed seal. It is rarely the water line unless the fridge has a dispenser.
 
 ## What we do
 
-- Blocked toilets, sinks, baths and external drains
-- High-pressure jetting
-- CCTV drain surveys with footage
-- Root removal
-- Patch lining and localised repairs
-- Soakaway and septic tank work
+- Trace the water to the drain, seal, tray or line
+- Clear the defrost drain
+- Check and replace door seals where needed
+- Check the water line and connections on dispenser models
+- Dry and test the area before we leave
 
-Where the blockage is in a shared or public sewer, we tell you who owns it and deal with the water company on your behalf where we can.
+Water and electrics do not mix. If the leak is near the control board or wiring, unplug the fridge and call before using it again.
 
 ## What to expect
 
-For recurring problems we provide the survey footage and a written report you can send to a landlord, insurer or managing agent.
+The source of the leak explained, the drain cleared and the seal checked. If water has reached the electrics, we tell you what is safe to use.

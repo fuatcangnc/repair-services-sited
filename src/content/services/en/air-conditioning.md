@@ -1,27 +1,26 @@
 ---
-title: "Air Conditioning"
-description: "Avoid the heat with top-of-the-range air conditioning units fitted by F-Gas certified engineers."
-badge: "Air conditioning"
-heroTitle: "Cooling that suits the building"
-heroText: "Split systems, multi-room units and heat pumps, surveyed, installed and serviced by F-Gas certified engineers."
-icon: "lucide:wind"
-image: "/repair/service-air-conditioning.webp"
-duration: "Survey, then install"
+title: Fridge fault diagnosis
+description: We find why your fridge is not cooling, leaking, frosting or noisy before any part is replaced.
+badge: Fault diagnosis
+heroTitle: The fault found before the part is changed
+heroText: A structured check of power, thermostat, door seal, airflow and cooling circuit, with a clear explanation of what needs doing.
+icon: 'lucide:search'
+image: /repair/service-air-conditioning.webp
+duration: Diagnosis first
 order: 8
 ---
-Air conditioning is only as good as its survey. Unit size, pipe routes, condensate drainage and noise all need deciding before anything is ordered, not after the boxes arrive.
+A fridge rarely fails for the reason it looks like. A warm cabinet can be a thermostat, a door seal, a blocked fan or a gas leak. Replacing parts by guesswork costs more than the diagnosis.
 
 ## What we do
 
-- Split and multi-split installation
-- Annual servicing and refrigerant checks
-- Fault diagnosis and repair
-- Heat pump installation
-- Server room and commercial cooling
-- Condensate and drainage solutions
+- Listen to the symptoms and check the fridge in place
+- Test power, thermostat, sensors and control board
+- Check door seals, airflow and frost build-up
+- Check the cooling circuit for leaks or blockages
+- Explain what is wrong and what can be repaired
 
-We install and service split and multi-split systems for homes, offices, gyms and server rooms, and we can pair cooling with a heat pump so the same unit warms the room in winter.
+We work on every brand of household fridge and freezer in Kadıköy, İstanbul. The diagnosis comes before the repair, so you know what you are paying for.
 
 ## What to expect
 
-Servicing keeps the warranty valid and the running costs down. We remind you when it is due rather than leaving you to remember.
+You get a plain explanation of the fault and the options. If a part is needed, we tell you which one and why.

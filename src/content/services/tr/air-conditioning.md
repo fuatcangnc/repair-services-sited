@@ -1,28 +1,28 @@
 ---
 urlSlug: "klima"
-title: "Klima"
-description: "F-Gas sertifikalı mühendisler tarafından takılan, sınıfının en iyisi klima üniteleri ile ısıdan kaçının."
-badge: "Klima"
-heroTitle: "Binaya uygun soğutma"
-heroText: "Split sistemler, çok odalı üniteler ve ısı pompalarının incelemesi, kurulumu ve bakımı F-Gaz sertifikalı mühendisler tarafından yapılır."
+title: "Buzdolabı arıza tespiti"
+description: "Sorunun nereden geldiğini tahminle değil ölçümle buluyoruz: soğutma, termostat, conta ve elektrik ayrı ayrı kontrol edilir."
+badge: "Arıza tespiti"
+heroTitle: "Önce doğru teşhis"
+heroText: "Soğutmama, ses, buzlanma veya su akıtma tek bir nedenden olmayabilir. Yerinde ölçüp bakıyoruz, sonra ne yapılacağını anlatıyoruz."
 icon: "lucide:wind"
 image: "/repair/service-air-conditioning.webp"
-duration: "İnceleyin ve ardından yükleyin"
+duration: "Yerinde, aynı gün"
 order: 8
 ---
-Kliması ancak muayenesi kadar iyidir. Ünite boyutu, boru yolları, yoğuşma suyu drenajı ve gürültü gibi hususların tümüne, kutular geldikten sonra değil, herhangi bir şey sipariş edilmeden önce karar verilmesi gerekir.
+Bir buzdolabı ancak teşhisi kadar iyi onarılır. Parça değiştirmek kolaydır; hangi parçanın değişeceğini bilmek işin aslıdır. Bu yüzden önce bakıyoruz, sonra konuşuyoruz.
 
 ## Ne yapıyoruz
 
-- Bölünmüş ve çok bölmeli kurulum
-- Yıllık servis ve soğutucu kontrolleri
-- Arıza teşhisi ve onarımı
-- Isı pompası kurulumu
-- Sunucu odası ve ticari soğutma
-- Yoğuşma ve drenaj çözümleri
+- Soğutma performansının ölçülmesi
+- Termostat ve sıcaklık sensörlerinin kontrolü
+- Kapı contası ve kapı kapanmasının kontrolü
+- Kompresör ve motor akımının ölçülmesi
+- Elektronik kart ve kablo bağlantılarının kontrolü
+- Buzlanma ve tahliye kanalının kontrolü
 
-Evler, ofisler, spor salonları ve sunucu odaları için split ve multi split sistemler kuruyor ve bakımını yapıyoruz ve aynı ünitenin kışın odayı ısıtması için soğutmayı bir ısı pompasıyla eşleştirebiliyoruz.
+Kadıköy ve çevresinde her marka buzdolabı için yerinde teşhis yapıyoruz. Buzdolabını sökmeden önce nerede durduğuna, ne kadar süredir çalıştığına ve ne zaman başladığına bakıyoruz; çoğu zaman arızanın başlangıç zamanı yolu kısaltıyor.
 
 ## Ne beklenebilir?
 
-Servis, garantinin geçerliliğini korur ve işletme maliyetlerini azaltır. Sizi hatırlamaya bırakmak yerine, zamanı geldiğinde size hatırlatıyoruz.
+Teşhis sonunda neyin bozuk olduğunu ve neden bozulduğunu sade bir dille söylüyoruz. Gerekmeyen parçayı değiştirmiyoruz; tamir edilemeyecek bir durum varsa bunu da olduğu gibi söylüyoruz.

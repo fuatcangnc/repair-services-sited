@@ -1,16 +1,20 @@
 ---
-title: "Services in Bayrampaşa"
-description: "Services for customers in Bayrampaşa, İstanbul."
+title: "Refrigerator Repair in Bayrampaşa"
+description: "Refrigerator fault diagnosis and thermostat replacement for homes and shops in Bayrampaşa, İstanbul."
 place: "Bayrampaşa"
-tldr: "We serve Bayrampaşa, İstanbul."
+tldr: "BuzDoktor covers Bayrampaşa for fridge fault diagnosis and thermostat replacement."
 order: 8
 areaType: ilce
 parent: "İstanbul"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Bayrampaşa?"
-    answer: "We serve customers in Bayrampaşa, İstanbul."
+  - question: "Do you diagnose refrigerators in Bayrampaşa?"
+    answer: "Yes. We take Bayrampaşa appointments for buzdolabı arıza tespiti and report the fault before any repair."
+  - question: "Can you replace a fridge thermostat in Bayrampaşa?"
+    answer: "Yes. Thermostat değişimi in Bayrampaşa is scheduled once diagnosis shows the thermostat is faulty."
 ---
 
-This page is a draft for Bayrampaşa, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+BuzDoktor serves Bayrampaşa because apartment kitchens and small shops need a fridge fault diagnosed before parts are swapped. We handle buzdolabı arıza tespiti and termostat değişimi, and we confirm the visit before travelling.
+
+From Bayrampaşa Meydanı, the route toward Kadıköy runs via Vatan Caddesi and the D100; we agree the meeting point when you book. We work with apartment managers, site offices and shop owners around Bayrampaşa.

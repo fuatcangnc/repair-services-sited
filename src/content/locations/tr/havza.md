@@ -1,16 +1,24 @@
 ---
-title: "Services in Havza"
-description: "Services for customers in Havza, Samsun."
+title: "Havza'da Buzdolabı Tamiri"
+description: "Havza'da buzdolabı arıza tespiti ve termostat değişimi. Samsun Havza'ya servis."
 place: "Havza"
-tldr: "We serve Havza, Samsun."
+tldr: "Havza'da buzdolabı arıza tespiti ve termostat değişimi yapıyoruz."
 order: 47
 areaType: ilce
 parent: "Samsun"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Havza?"
-    answer: "We serve customers in Havza, Samsun."
+  - question: "Havza'ya servis geliyor mu?"
+    answer: "Evet. Havza merkez ve çevre mahallelere buzdolabı arıza tespiti için geliyoruz; randevu ile gün ayarlıyoruz."
+  - question: "Havza'da termostat değişimi için parça bulunuyor mu?"
+    answer: "Buzdolabının modelini not alıyoruz. Parça gerekiyorsa temin edip termostat değişimini tamamlıyoruz."
 ---
 
-This page is a draft for Havza, Samsun. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Havza, Samsun'un iç kesiminde, kışları soğuk geçen bir ilçe. Burada buzdolabı yazın soğutma, kışın ise ısıtılan odalarda farklı davranıyor; termostat bu geçişlerden en çok etkilenen parça. BuzDoktor bu yüzden Havza'ya ayrı randevu günü ayırıyor.
+
+Samsun merkezden Havza'ya kara yoluyla geliyoruz; Havza Atatürk Evi ve kaplıcalar çevresi merkezde buluştuğumuz noktalar. İlçe içinde adres tarifi için mahalle ve sokak adını önceden alıyoruz.
+
+Havza merkezdeki esnafın, kahvehanelerin ve ailelerin buzdolaplarına bakıyoruz. Kasaba olduğu için çoğu kişi bizi komşusundan duyuyor; randevuyu telefonla netleştiriyoruz.
+
+Önce arıza tespiti: buzdolabının fişini kontrol ediyor, kompresörün devreye girip girmediğine ve soğutma değerlerine bakıyoruz. Termostat arızalıysa termostat değişimi yapıyoruz. İşlem sonrası buzdolabının soğuduğunu birlikte kontrol ediyoruz.

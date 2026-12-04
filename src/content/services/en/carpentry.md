@@ -1,27 +1,26 @@
 ---
-title: "Carpentry"
-description: "Keep your home looking its best with repairs and installations completed by London's leading carpenters."
-badge: "Carpentry"
-heroTitle: "Carpentry that fits the room"
-heroText: "Doors, floors, stair parts, fitted shelving and bespoke joinery, measured twice and fitted once."
-icon: "lucide:hammer"
-image: "/repair/service-carpentry.webp"
-duration: "Booked slot"
+title: Frost and ice build-up
+description: Ice on the back wall or in the freezer? We check the defrost system, thermostat and door seal.
+badge: Frost
+heroTitle: Stop the ice before it stops the cold
+heroText: Defrost faults, blocked drains and poor seals traced and repaired.
+icon: 'lucide:cloud-snow'
+image: /repair/service-carpentry.webp
+duration: Booked slot
 order: 5
 ---
-Most carpentry complaints are really measuring complaints. A door that sticks, a floor with a visible lip, a shelf that sags: all of them come from a dimension that was assumed rather than checked. We measure on site, in the room, against the actual walls.
+Some frost in a freezer is normal. A thick layer of ice on the back wall, ice around the door or a fridge that never stops running is not.
 
 ## What we do
 
-- Internal and external doors
-- Door linings and architraves
-- Laminate, engineered and solid flooring
-- Stair parts, spindles and handrails
-- Fitted wardrobes and alcove shelving
-- Skirting, architrave and trim
+- Check the defrost timer, heater and thermostat
+- Clear a blocked defrost drain where safe
+- Check the door seal for warm air entering
+- Check the fan and air vents for ice blockage
+- Test the fridge after the ice is cleared
 
-We take on everything from a single sticking door to a full run of fitted wardrobes, and we finish on site rather than promising to come back for the last 5%.
+Ice builds up because moisture is getting in or because the defrost cycle is not finishing. Clearing the ice without finding the cause only buys time.
 
 ## What to expect
 
-Where the work touches an older building, we match profiles and mouldings rather than replacing a whole run to hide the difference.
+We explain why the ice formed and what needs replacing. If the fault is a seal or a drain, we say so before any electrical part is changed.

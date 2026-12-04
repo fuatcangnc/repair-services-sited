@@ -1,28 +1,28 @@
 ---
 urlSlug: "cati-kaplama"
-title: "Çatı kaplama"
-description: "NFRC onaylı çatı ustaları tarafından tamamlanan çatı onarımları ve kurulumları ile sızıntıları ve yapısal hasarları önleyin."
-badge: "Çatı kaplama"
-heroTitle: "Tavan lekelerinden önce çatı onarımı"
-heroText: "Sızıntılar, kaymış kiremitler, düz çatılar, oluklar ve fırtına hasarları su geçirmez hale getirildi ve fotoğraflarla belgelendi."
+title: "Buzlanma ve çözme arızası"
+description: "Buzlukta kalın buz, alt bölmede yumuşama: çözme sistemi çalışmıyorsa sebebini bulup düzeltiyoruz."
+badge: "Buzlanma"
+heroTitle: "Buz kendi kendine çözülmeli"
+heroText: "No-frost buzdolapları buzlanmayı kendisi çözer. Çözemiyorsa sorun buzda değil, çözme sistemindedir."
 icon: "lucide:home"
 image: "/repair/service-roofing.webp"
-duration: "1 saat içinde"
+duration: "Aynı gün"
 order: 6
 ---
-Çatı işi iki kez satılması en kolay ticarettir. Bir tüp dolgu macunu bir kış boyunca sızıntıyı durduracak ve bir sonraki kış başarısız olacak, bu sırada kirişler ıslanacaktır. Giriş noktasını buluyoruz, fotoğrafını çekiyoruz ve sebebini onarıyoruz.
+Buzlanma iki kez çözülmesi kolay bir iştir. Buzu kırmak bir hafta rahatlatır, sonra aynı buz geri gelir; bu arada borular zarar görmüş olabilir. Biz önce çözme sistemine bakıyoruz, sonra buza.
 
-## Ne yaptık
+## Ne yapıyoruz
 
-- Sızıntı takibi ve onarımı
-- Kaymış ve kırılmış fayanslar
-- Düz çatı onarımı ve değiştirilmesi
-- Baca yenileme ve kurşun işleri
-- Oluk temizliği, onarımı ve değiştirilmesi
-- Fırtına hasarı ve acil durum güvenliği
+- Buzlanmanın kaynağının belirlenmesi
+- Çözme sistemi ve zamanlayıcı kontrolü
+- Sensör ve termostat kontrolü
+- Tahliye kanalının kontrolü
+- Conta ve kapı kapanması kontrolü
+- Doğal çözülme sonrası soğutma testi
 
-Fırtına hasarları için önce çatıyı güvenli hale getiriyoruz ve daha sonra kalıcı onarım konusunda anlaşıyoruz, böylece gün ışığında düzgün bir şekilde yapılabilecek bir iş için acil durum ücretlerini ödememiş oluyorsunuz.
+Buzlanma her zaman çözme sisteminden olmaz. Aralık kalan kapı da içeri nem sokar ve buz yapar. İkisini ayırmadan yapılan onarım, kısa sürede tekrar servis demektir.
 
 ## Ne beklenebilir?
 
-Düz çatılar, kurşun işleri, vadiler ve baca kenarlarının tamamı kapsanmaktadır ve yapılan işe ilişkin yazılı bir garanti vermekteyiz.
+Buzu bıçakla ya da sıcak suyla zorlamayın. Fişi çekip kapağı açık bırakmak en güvenli yoldur; biz gelene kadar bu yeterlidir.

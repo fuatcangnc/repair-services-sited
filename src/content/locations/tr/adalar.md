@@ -1,15 +1,26 @@
 ---
-title: Services in Adalar
-description: Services for customers in Adalar, İstanbul.
-place: Adalar
-tldr: We serve Adalar, İstanbul.
+title: "Adalar'da Buzdolabı Tamiri"
+description: "Adalar, İstanbul'da buzdolabı arıza tespiti ve termostat değişimi."
+place: "Adalar"
+tldr: "Adalar'da her marka buzdolabına arıza tespiti ve termostat değişimi."
 order: 1
 areaType: ilce
-parent: İstanbul
+parent: "İstanbul"
 country: TR
 draft: false
 faqs:
-  - question: What do you offer in Adalar?
-    answer: We serve customers in Adalar, İstanbul.
+  - question: "Adalar'da buzdolabı servisi nasıl geliyor?"
+    answer: "Vapurla Büyükada veya Heybeliada iskelesine geliyor, adresteki buzdolabında arıza tespiti yapıyoruz."
+  - question: "Adalar'da termostat değişimi yapılıyor mu?"
+    answer: "Evet. Adalar'daki otel, pansiyon ve evlerde termostat değişimi yapıyoruz; parça durumu randevuda netleşir."
 ---
-This page is a draft for Adalar, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+
+Adalar'da otel, pansiyon ve lokantalarda buzdolabı arızası sezon içinde acil olur. BuzDoktor olarak Büyükada ve Heybeliada'ya vapurla ulaşıp yerinde arıza tespiti ve termostat değişimi yapıyoruz.
+
+Yön: Büyükada iskelesinden çarşı içine doğru ilerleyin; adres tarifini randevu sırasında netleştiriyoruz. Adalı esnaf, site yönetimleri ve mahalle muhtarlıklarıyla çalışıyoruz.
+
+### Hizmetler
+- Buzdolabı arıza tespiti: soğutmama, aşırı buzlanma, su birikmesi, ses.
+- Termostat değişimi: sıcaklık tutmuyor ya da kompresör durmadan çalışıyorsa.
+
+Randevu için arayın; Adalar'a planlı geliyoruz.

@@ -1,27 +1,26 @@
 ---
-title: "Roofing"
-description: "Prevent leaks and structural damage with roof repairs and installations completed by NFRC-accredited roofers."
-badge: "Roofing"
-heroTitle: "Roof repairs before the ceiling stains"
-heroText: "Leaks, slipped tiles, flat roofs, gutters and storm damage, made watertight and documented with photographs."
-icon: "lucide:home"
-image: "/repair/service-roofing.webp"
-duration: "Within 1 hour"
+title: On-site repair and part replacement
+description: Most fridge faults are fixed at home. We diagnose, replace the part and test the fridge before we leave.
+badge: On-site repair
+heroTitle: Repair at home, tested before we go
+heroText: Thermostats, seals, fans, sensors and other parts replaced on site where the fault allows.
+icon: 'lucide:wrench'
+image: /repair/service-roofing.webp
+duration: Booked slot
 order: 6
 ---
-Roof work is the easiest trade to sell twice. A tube of sealant will stop a leak for one winter and fail the next, by which time the joists are wet. We find the entry point, photograph it, and repair the cause.
+Most fridge faults can be repaired at home. A thermostat, a seal, a fan, a sensor or a drain can be reached without moving the fridge far, and the repair can be tested in place.
 
 ## What we do
 
-- Leak tracing and repair
-- Slipped and broken tiles
-- Flat roof repair and replacement
-- Chimney flashing and leadwork
-- Gutter cleaning, repair and replacement
-- Storm damage and emergency make-safe
+- Diagnose the fault before any part is removed
+- Replace thermostats, seals, fans, sensors and other parts
+- Check the power, airflow and temperature after the repair
+- Test the fridge through a full cycle
+- Explain what to watch for afterwards
 
-For storm damage we make the roof safe first and agree the permanent repair afterwards, so you are not paying emergency rates for a job that could be done properly in daylight.
+Where a repair cannot be done safely at home, we explain why and the next step. We do not take the fridge away without telling you first.
 
 ## What to expect
 
-Flat roofs, leadwork, valleys and chimney flashings are all covered, and we provide a written guarantee on the work.
+The fault explained, the part replaced where needed and the fridge tested before we leave. If the repair is not economic, we tell you.

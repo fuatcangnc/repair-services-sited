@@ -1,41 +1,39 @@
 ---
 urlSlug: "isitma-veya-sicak-su-yok-mu"
-title: "Isıtma veya sıcak su yok mu? İlk önce ne kontrol edilmeli"
-description: "Bir mühendis çağırmadan önce, kazan arızalarının şaşırtıcı bir kısmını çözen beş kontrol ve durup birisini arayın anlamına gelen işaretleri öğrenin."
+title: "Buzdolabı soğutmuyor mu? İlk önce ne kontrol edilmeli"
+description: "Servis çağırmadan önce, soğutmama şikayetlerinin bir kısmını çözen beş kontrol ve durup yardım istemeniz gereken işaretler."
 publishedAt: 2026-11-06
-category: "Isıtma"
+category: "Buzdolabı"
 readingTime: "4 dakikalık okuma"
 image: "/repair/blog-2.webp"
 ---
 
-Duran bir kazan genellikle arızalı bir kazan değildir. Başka bir şey tarafından durması söylenen bir kazandır: bir basınç şalteri, bir termostat, bir programlayıcı veya işini yapan bir güvenlik cihazı.
+Soğutmayan bir buzdolabı çoğu zaman tamamen bozuk değildir. Bir ayar, bir conta, bir havalandırma sorunu ya da işini yapan bir güvenlik parçası devreye girmiştir.
 
-İşte üzerinde çalıştığımız sıra.
+İşte baktığımız sıra.
 
-## 1. Basıncı kontrol edin
+## 1. Fişi, prizi ve sigortayı kontrol edin
 
-Kapalı bir sistemde gösterge soğukken 1 ile 1,5 bar arasında bir değer göstermelidir. 0,5 barın altında çoğu kazan kendini korumak için kilitlenir.
+Buzdolabı çalışmıyorsa önce ışığına bakın. İç aydınlatma da yanmıyorsa elektrik gelmiyor olabilir. Aynı prize başka bir cihaz takıp deneyin. Uzatma kablosuyla çalıştırılan buzdolapları, kabloyu ısıtıp sorun çıkarabilir.
 
-Düşükse sistem bir yerden su kaybetmiş demektir. Eklemek ısıtmayı geri kazandırır ancak düşmesinin nedenini çözmez. Şuna dikkat edin: Sezonda iki kez doldurulması gereken bir sistemde sızıntı var.
+## 2. Termostat ve derece ayarına bakın
 
-## 2. Termostatı ve programlayıcıyı kontrol edin
+Şaşırtıcı sayıda çağrı, derecenin en sıcak kademeye alınmış olmasıyla sonuçlanıyor. Ayar düğmesini veya dijital paneldeki değeri kontrol edin. Yazın daha soğuk ayar her zaman doğru değildir; orta kademe genelde yeterlidir.
 
-Şaşırtıcı sayıda çağrı, termostatın 10 dereceye ayarlanmasıyla ve uygulamanın ısıtmayı "açık" olarak göstermesiyle sona eriyor. Her şeyden önce oda termostatını, silindir termostatını ve herhangi bir zamanlayıcıyı veya akıllı kontrolü kontrol edin.
+## 3. Kapı contasını kontrol edin
 
-## 3. Yoğuşma borusunu kontrol edin
+Kapıyı kapatıp çevresine bakın. Bir kağıdı kapıya sıkıştırıp çekin; kolayca çıkıyorsa conta kapatmıyor. Aralık kalan kapı, içeri sürekli sıcak hava alır ve buzdolabı hiç dinlenmez.
 
-Dondurucu havalarda, asidik suyu yoğuşmalı kazandan uzaklaştıran plastik boru olan yoğuşma borusu donabilir. Kazan daha sonra bir arıza koduyla kilitlenir. Boruyu sıcak su şişesi veya ılık suya batırılmış bir bezle ısıtın, asla suyu kaynatmayın.
+## 4. Arkadaki boşluğu ve tozu kontrol edin
 
-## 4. Pilotu veya arıza kodunu kontrol edin
+Buzdolabının arkası ile duvar arasında boşluk kalmalı. Motor bölmesindeki toz, ısının dışarı atılmasını zorlaştırır. Fişi çekip arkayı temizlemek, soğutmayı gözle görülür şekilde rahatlatır.
 
-Modern kazanlar bir arıza kodu gösterir. Herhangi bir şeyi sıfırlamadan önce bunu not edin, çünkü kod sıklıkla silinir ve geri gelmez.
+## 5. Buzlanmayı kontrol edin
 
-## 5. Açık olanı kontrol edin
-
-Sayaçta gaz açık mı? Muslukta su var mı? Kazan mahmuzda mı açıldı? Bunlar kulağa önemsiz geliyor ve acil durum ziyaretlerimizin gerçek bir kısmını oluşturuyor.
+Buzlukta kalın buz varsa ve alt bölme yumuşaksa, çözme sistemi çalışmıyor olabilir. Buzu bıçakla kırmayın. Fişi çekin, doğal çözülmeyi bekleyin ve tekrar deneyin.
 
 ## Ne zaman durmalı
 
-Gaz kokusu alırsanız mülkü terk edin ve Ulusal Gaz Acil Durum hattını arayın. Kazan su sızdırıyorsa veya kasası hasar görmüşse, sürekli sıfırlama yapmayın.
+Yanık kablo kokusu alırsanız fişe dokunmayın, sigortadan kesin ve yardım isteyin. Motor çok sıcak, gövdeye dokunulacak kadar ısınıyorsa zorlamayın. Gaz kaçağından şüpheleniyorsanız (kabarma, koku, tıslama) buzdolabını kapatın ve havalandırın.
 
-Diğer her şey için bir saat içinde yanınızda olabiliriz.
+Diğer her şey için Kadıköy ve çevresinde aynı gün gelebiliriz.

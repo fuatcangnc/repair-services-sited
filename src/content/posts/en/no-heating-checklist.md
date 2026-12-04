@@ -1,40 +1,38 @@
 ---
-title: "No heating or hot water? What to check first"
-description: "Before you call an engineer, five checks that solve a surprising share of boiler breakdowns, and the signs that mean stop and call someone."
+title: Fridge not cooling? What to check first
+description: Before you call a technician, five checks that solve a surprising share of fridge problems, and the signs that mean stop and call someone.
 publishedAt: 2026-11-06
-category: "Heating"
-readingTime: "4 min read"
-image: "/repair/blog-2.webp"
+category: Appliance care
+readingTime: 4 min read
+image: /repair/blog-2.webp
 ---
 
-A boiler that stops is usually not a boiler that has failed. It is a boiler that has been told to stop by something else: a pressure switch, a thermostat, a programmer or a safety device doing its job.
+A fridge that stops cooling is usually not a fridge that has failed. It is a fridge that has been told to stop by something else: a thermostat, a door seal, a blocked fan, a frost build-up or a power fault.
 
 Here is the order we work through.
 
-## 1. Check the pressure
+## 1. Check the power
 
-On a sealed system the gauge should read between 1 and 1.5 bar when cold. Below 0.5 bar most boilers lock out to protect themselves.
+Is the plug in? Is the socket working? Has the fuse or breaker tripped? A fridge on an extension lead can also lose power at the joint. If the fridge is dead and the socket is fine, stop and call.
 
-If it is low, the system has lost water somewhere. Topping it up gets the heating back, but it does not fix the reason it dropped. Keep an eye on it: a system that needs topping up twice a season has a leak.
+## 2. Check the thermostat setting
 
-## 2. Check the thermostat and programmer
+A dial knocked to 0 or a digital setting changed by accident is more common than a failed thermostat. Set it back and give the fridge a few hours, not a few minutes.
 
-A surprising number of call-outs end with the thermostat set to 10 degrees and the app showing the heating as "on". Check the room thermostat, the cylinder thermostat and any timer or smart control before anything else.
+## 3. Check the door seal
 
-## 3. Check the condensate pipe
+Close the door on a sheet of paper. If it slides out easily, the seal is not holding. Clean the seal, check for tears and make sure the door closes against the frame. A warm fridge with a cold freezer often starts here.
 
-In freezing weather the condensate pipe, the plastic pipe that carries acidic water away from a condensing boiler, can freeze. The boiler then locks out with a fault code. Warm the pipe with a hot water bottle or a cloth soaked in warm water, never boiling water.
+## 4. Check the airflow
 
-## 4. Check the pilot or the fault code
+A fridge packed against the back wall blocks the cold air. Leave a gap, and check that the fan runs when the door is closed. Frost on the back wall can also block airflow.
 
-Modern boilers show a fault code. Note it down before you reset anything, because the code often clears and does not come back.
+## 5. Check for ice and water
 
-## 5. Check the obvious
-
-Gas on at the meter? Water on at the stopcock? The boiler switched on at the spur? These sound trivial and account for a real share of our emergency visits.
+Ice in the freezer is normal. A thick block of ice is not. Water in the bottom usually means a blocked defrost drain. Clear the drain only if you can reach it safely.
 
 ## When to stop
 
-If you smell gas, leave the property and call the National Gas Emergency line. If the boiler has been leaking water, or the case is damaged, do not keep resetting it.
+If there is a burning smell, exposed wiring, or water near the electrics, unplug the fridge and call a technician. If the compressor is hot and clicking, or the cooling circuit is suspected, do not keep resetting it.
 
-For everything else, we can be with you within the hour.
+For everything else, a diagnosis is cheaper than guessing. A technician can test the fridge and tell you what is wrong.

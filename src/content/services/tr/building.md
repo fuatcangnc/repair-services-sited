@@ -1,28 +1,28 @@
 ---
 urlSlug: "bina"
-title: "Bina"
-description: "Sıvadan boyamaya kadar, Londra'nın önde gelen inşaatçılarının inşaat işleriyle evinizi dönüştürün."
-badge: "Bina"
-heroTitle: "İnşaat işi, sorumlu bir ekip"
-heroText: "Bir proje yöneticisi tarafından koordine edilen sıvama, boyama, fayans, genişletme ve yapısal değişiklikler."
+title: "Buzdolabı soğutmuyor"
+description: "İçerisi soğumuyor, süt ekşiyor, dondurma yumuşuyorsa nedenini bulup soğutmayı geri kazandırıyoruz."
+badge: "Soğutmama"
+heroTitle: "Soğutmayan buzdolabı"
+heroText: "Motor çalışıyor ama içerisi soğumuyorsa sorun gaz, kompresör, termostat veya hava akışında olabilir. Sırayla bakıyoruz."
 icon: "lucide:building-2"
 image: "/repair/service-building.webp"
-duration: "Proje planlandı"
+duration: "Aynı gün"
 order: 7
 ---
-Esnaflar arasındaki bağlantının sahibi kimse olmadığında inşaat işleri ters gidiyor. Sıvacı elektrikçiyi suçluyor, elektrikçi planları suçluyor ve müşteri yarım kalmış bir odayla baş başa kalıyor. Tüm işi tek bir proje yöneticisinin altında yürütüyoruz, böylece aranacak tek bir kişi oluyor.
+Soğutmama, buzdolabı şikayetlerinin en sık nedeni. Ama tek bir arıza değil, birkaç farklı arızanın ortak belirtisi. Motorun sesi, gövdenin sıcaklığı ve buzlanmanın durumu bize hangi yoldan gideceğimizi gösteriyor.
 
 ## Ne yapıyoruz
 
-- Sıvama, sıvama ve sıyırma
-- Boyama ve dekorasyon
-- Fayans, banyo ve mutfaklar
-- Saplama duvarları ve yapısal açıklıklar
-- Uzantılar ve çatı katı dönüşümleri
--İmar mevzuatı koordinasyonu
+- Soğutma kaybının nedeninin belirlenmesi
+- Kompresör ve motor kontrolü
+- Gaz devresi ve kaçak kontrolü
+- Termostat ve sensör kontrolü
+- Buzlanma ve çözme sisteminin kontrolü
+- Kapı contası ve hava akışı kontrolü
 
-Yazılı bir programla başlıyoruz: Hangi hafta ne olacak, su ve elektrik kesildiğinde, oda ne zaman tekrar kullanılabilir hale gelecek. Bu süre boyunca tek bir iletişim noktasına sahip olursunuz.
+Buzdolabı çalışıyor ama soğutmuyorsa önce dinliyoruz: motor hiç susmuyor mu, kısa süre çalışıp duruyor mu, hiç ses yok mu? Ardından ölçümle bakıyoruz. Tahminle parça değiştirmiyoruz.
 
 ## Ne beklenebilir?
 
-İnşaat yönetmeliklerinin geçerli olduğu durumlarda, bildirimi ve denetimleri biz hallederiz ve sonunda sertifikaları teslim ederiz.
+Soğutmanın geri gelip gelmeyeceğini onarım öncesinde söylüyoruz. Gaz devresi gerektiren bir iş varsa, bunun ne kadar süreceğini ve nelere dikkat etmeniz gerektiğini de anlatıyoruz.

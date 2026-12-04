@@ -1,43 +1,48 @@
 ---
-title: "DIY horror stories: the funniest home repairs gone wrong"
-description: "A shelf that came down with the wall, a shower wired to the lighting circuit: the jobs our engineers are called to fix after a weekend of YouTube confidence."
+title: DIY fridge repair mistakes that cost the most
+description: A fridge pulled out with the power still on, a hair dryer aimed at the ice, a thermostat chosen by guesswork. The jobs technicians are called to fix after a weekend of YouTube confidence.
 publishedAt: 2026-10-24
-category: "Home care"
-readingTime: "5 min read"
-image: "/repair/blog-1.webp"
+category: Fridge care
+readingTime: 5 min read
+image: /repair/blog-1.webp
 ---
 
-Every engineer has a folder of photographs they should probably not show customers. The shelf held up by two screws into plasterboard. The shower pump wired into the lighting circuit. The radiator that was drained into the kitchen, through the ceiling, on purpose.
+Every technician has a folder of photographs they should probably not show customers. The fridge half out of its alcove with the plug still in. The back panel off and the ice melted into the electrics. The thermostat bought online because the old one looked the same.
 
 These are funny afterwards. At the time they are expensive.
 
-## The shelf that took the wall with it
+## The fridge that was never unplugged
 
-Plasterboard holds very little on its own. A 5 kg shelf with a 12 kg row of cookbooks needs to reach the timber behind the board, or use proper cavity fixings rated for the load.
+A fridge has mains voltage at the back, even when the compressor is quiet. Before any panel comes off, unplug it. Not switch it off at the dial. Unplug it.
 
-The common mistake is choosing a fixing by what is in the toolbox rather than by what the wall is made of. In London that is three different materials in one room: brick, lath and plaster, and modern stud.
+The common mistake is working in a hurry because the food is warming up. Put the food in a cool box first, then work safely.
 
-## The shower on the lighting circuit
+## The hair dryer on the ice
 
-A pump and a light do not belong on the same circuit, however convenient the cable route looks. Lighting circuits are sized for lighting, and the protective device will not do what you expect when a motor starts drawing current.
+Heat melts ice. It also warps plastic liners, softens seals and pushes water into places it should not go. A hair dryer on full heat is how a small frost problem becomes a new liner or a control board.
 
-This one usually announces itself as flickering lights when the shower runs. If that is happening in your home, stop using the shower and get it checked.
+Use a cloth and warm water, and never a sharp tool. A screwdriver through the evaporator is a repair that costs more than the fridge is worth.
 
-## The radiator drained into the kitchen
+## The thermostat chosen by guesswork
 
-Replacing a radiator is a straightforward job until the valve will not close. Then the system drains, and the water goes wherever gravity decides, which is rarely the bucket you put down.
+Thermostats look similar and are not. The part number, the capillary length and the temperature range have to match. A part that fits the hole but not the fridge will run too warm, too cold, or not switch off at all.
 
-The fix is a drain-down valve and a hose before anything is disconnected, not a towel and optimism.
+Replace like for like, or get the fault diagnosed first.
+
+## The tilt that broke the door
+
+A fridge that is not level can have a door that swings open or does not seal. The hinge takes the strain, the seal stops touching, and the fridge runs warm. Levelling the feet is a two-minute job. Replacing a bent door is not.
 
 ## What actually goes wrong
 
-- Fixings chosen for the tool, not the wall
-- Appliances on circuits that were never rated for them
-- Water drained without a route to a drain
-- Gas work attempted without the qualification, which is illegal and dangerous
+- Power left on during a repair
+- Ice melted with heat or a sharp tool
+- Parts chosen by appearance, not part number
+- Door seals damaged by cleaning products
+- Fridge left unlevel, so the door does not close
 
 ## When to stop
 
-If the job involves gas, a new circuit, a structural wall or anything behind a tiled surface, stop. Those four categories are where a small saving becomes a large invoice.
+If the job involves the sealed cooling circuit, the compressor, or mains wiring behind the fridge, stop. Those are not DIY jobs. If there is a burning smell, unplug the fridge and call a technician.
 
-Everything else is fair game. Just buy the right fixings first.
+Everything else is fair game. Just unplug it first, and buy the right part.

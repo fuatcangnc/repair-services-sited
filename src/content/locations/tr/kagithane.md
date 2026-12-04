@@ -1,16 +1,24 @@
 ---
-title: "Services in Kâğıthane"
-description: "Services for customers in Kâğıthane, İstanbul."
+title: "Kâğıthane Buzdolabı Tamiri"
+description: "Kâğıthane'de buzdolabı arıza tespiti ve termostat değişimi. BuzDoktor, Kadıköy'den Kâğıthane'ye hizmet veriyor."
 place: "Kâğıthane"
-tldr: "We serve Kâğıthane, İstanbul."
+tldr: "Kâğıthane'de buzdolabı arıza tespiti ve termostat değişimi yapıyoruz."
 order: 24
 areaType: ilce
 parent: "İstanbul"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Kâğıthane?"
-    answer: "We serve customers in Kâğıthane, İstanbul."
+  - question: "Kâğıthane'de buzdolabım soğutmuyor, ne yapıyorsunuz?"
+    answer: "Kâğıthane'deki adresinize gelip arızayı tespit ediyoruz; termostat arızalıysa değişimini yapıyoruz."
+  - question: "Kâğıthane'ye Kadıköy'den nasıl geliyorsunuz?"
+    answer: "D-100 ve 15 Temmuz Şehitler Köprüsü üzerinden Kâğıthane'ye ulaşıyoruz; randevuyu telefonla alıyoruz."
+  - question: "Kâğıthane'de hangi buzdolaplarına bakıyorsunuz?"
+    answer: "Kâğıthane'de her marka buzdolabı için arıza tespiti ve termostat değişimi yapıyoruz."
 ---
 
-This page is a draft for Kâğıthane, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Kâğıthane'nin eski apartmanları ve Cendere çevresindeki yoğun konut dokusunda buzdolabı arızaları sık yaşanır. BuzDoktor olarak Kâğıthane'de arıza tespiti ve termostat değişimi hizmeti veriyoruz: dolap soğutmuyorsa, motor sürekli çalışıyorsa ya da sıcaklık tutmuyorsa önce sebebi buluyoruz, sonra termostat değişimi gerekiyorsa yerinde yapıyoruz.
+
+Kadıköy'deki merkezimizden D-100 ve 15 Temmuz Şehitler Köprüsü üzerinden Kâğıthane'ye geliyoruz. Sadabad ve Kâğıthane Deresi çevresindeki mahallelerde, Cendere Sanayi Sitesi esnafının ve site yönetimlerinin buzdolabı taleplerine de bakıyoruz. Kâğıthane Belediyesi çevresindeki sokaklarda randevu saatini mümkün olduğunca dar tutuyoruz ki gününüz bekleme ile geçmesin.
+
+Kâğıthane'de randevu için buzdolabının markasını ve arızayı kısaca anlatmanız yeterli; ekip gelmeden önce neye bakacağını bilir.

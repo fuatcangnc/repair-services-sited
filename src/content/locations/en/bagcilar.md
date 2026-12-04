@@ -1,16 +1,20 @@
 ---
-title: "Services in Bağcılar"
-description: "Services for customers in Bağcılar, İstanbul."
+title: "Refrigerator Repair in Bağcılar"
+description: "Refrigerator fault diagnosis and thermostat replacement for homes and shops in Bağcılar, İstanbul."
 place: "Bağcılar"
-tldr: "We serve Bağcılar, İstanbul."
+tldr: "BuzDoktor covers Bağcılar for fridge fault diagnosis and thermostat replacement."
 order: 4
 areaType: ilce
 parent: "İstanbul"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Bağcılar?"
-    answer: "We serve customers in Bağcılar, İstanbul."
+  - question: "Do you diagnose refrigerators in Bağcılar?"
+    answer: "Yes. We take Bağcılar appointments for buzdolabı arıza tespiti and report the fault before any repair."
+  - question: "Can you replace a fridge thermostat in Bağcılar?"
+    answer: "Yes. Thermostat değişimi in Bağcılar is scheduled once diagnosis shows the thermostat is faulty."
 ---
 
-This page is a draft for Bağcılar, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+BuzDoktor serves Bağcılar because dense apartment blocks and local shops need a straight answer on why a fridge is not cooling. We handle buzdolabı arıza tespiti and termostat değişimi, and we confirm the visit before setting off.
+
+From Bağcılar Meydanı, the route toward Kadıköy runs via the D100; we agree the exact meeting point when you book. We work with apartment managers, site offices and shop owners around Bağcılar.

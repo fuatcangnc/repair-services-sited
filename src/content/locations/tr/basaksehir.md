@@ -1,16 +1,18 @@
 ---
-title: "Services in Başakşehir"
-description: "Services for customers in Başakşehir, İstanbul."
+title: "Başakşehir'de Buzdolabı Tamiri"
+description: "Başakşehir'de buzdolabı arıza tespiti ve termostat değişimi için BuzDoktor."
 place: "Başakşehir"
-tldr: "We serve Başakşehir, İstanbul."
+tldr: "Başakşehir'de arıza tespiti ve termostat değişimi randevuyla yapılır."
 order: 7
 areaType: ilce
 parent: "İstanbul"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Başakşehir?"
-    answer: "We serve customers in Başakşehir, İstanbul."
+  - question: "Başakşehir'de buzdolabı arıza tespiti nasıl yapılır?"
+    answer: "Başakşehir'deki adrese randevuyla gelinir; cihazın soğutma durumu ve termostat ayarı yerinde kontrol edilir."
+  - question: "Başakşehir'de termostat değişimi ne kadar sürer?"
+    answer: "Süre model ve parça durumuna göre değişir; randevuda önce tespit yapılır, sonra değişim planlanır."
 ---
 
-This page is a draft for Başakşehir, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Başakşehir'de buzdolabı tamiri için arıza tespiti ve termostat değişimi sunuyoruz. BuzDoktor Kadıköy'den randevu ve parça akışını yürütür; Başakşehir'deki adrese ekip gelir. Metrokent çevresini referans alıyoruz: buradan Başakşehir Meydanı'na giden hat üzerindeki sitelerde ve çevre mahallelerde randevu saatine göre çalışıyoruz. Site yönetimleri, plaza çalışanları ve apartman görevlileriyle buzdolabının bulunduğu kat ve giriş bilgisini önceden netleştiriyoruz. Arıza tespitinde cihazın fiş-priz bağlantısı, soğutma seviyesi ve termostat konumu kontrol edilir; neden sade anlatılır. Termostat değişimi gerekiyorsa marka-model bilgisi alınır, uygun parça takılır ve değişim sonrası çalışma kontrol edilir. Başakşehir'in yeni konut bloklarında randevuyu site girişine göre planlıyoruz.

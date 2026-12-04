@@ -1,44 +1,45 @@
 ---
 urlSlug: "kendin-yap-korku-hikayeleri-ters-giden"
-title: "Kendin Yap korku hikayeleri: ters giden en komik ev onarımları"
-description: "Duvarla birlikte inen bir raf, aydınlatma devresine bağlanan bir duş: YouTube'da güven içinde geçen bir hafta sonundan sonra mühendislerimizin düzeltmeye çağrıldığı işler."
+title: "Kendin yap buzdolabı tamiri: ters giden en yaygın işler"
+description: "Buzu bıçakla kazımak, contayı saç kurutma makinesiyle esnetmek, arkadaki boruları zorlamak: bir hafta sonu videosundan sonra servise gelen buzdolapları."
 publishedAt: 2026-10-24
-category: "Evde bakım"
+category: "Buzdolabı bakımı"
 readingTime: "5 dakikalık okuma"
 image: "/repair/blog-1.webp"
 ---
 
-Her mühendisin muhtemelen müşterilere göstermemesi gereken fotoğraflardan oluşan bir klasörü vardır. Raf iki vidayla alçı panele tutturulmuştur. Duş pompası aydınlatma devresine bağlandı. Radyatör bilerek tavandan mutfağa boşaltılmıştı.
+Her servisin telefonunda göstermek istemediği fotoğraflar vardır. Buzluktaki buz tornavidayla kırılmış. Conta sıcak suyla yumuşatılmaya çalışılmış. Buzdolabı, arkasındaki borulara baskı yapacak şekilde duvara itilmiş.
 
-Sonrasında bunlar çok komik. O zamanlar pahalıdırlar.
+Sonrasında bunlar gülünç geliyor. O anda pahalıya çıkıyor.
 
-## Duvarı da yanında götüren raf
+## Buzu bıçakla kazımak
 
-Alçıpan tek başına çok az tutar. 12 kg'lık yemek kitabı sırasına sahip 5 kg'lık bir rafın, tahtanın arkasındaki keresteye ulaşması veya yüke uygun uygun boşluk sabitlemeleri kullanması gerekir.
+Buzluk yüzeyi ve soğutucu borular incedir. Bir bıçak, bir tornavida ya da bir tencere kapağıyla zorlanan buz, boruyu delecek kadar yaklaşabilir. Delinen boru, gazın kaçması ve ardından gelen büyük bir onarım demektir.
 
-Yaygın hata, sabitlemeyi duvarın neyden yapıldığına göre değil, alet kutusunda ne olduğuna göre seçmektir. Londra'da bir odada üç farklı malzeme var: tuğla, çıta ve alçı ve modern çivi.
+Buzlanma kendiliğinden çözülmüyorsa sorun buzun kendisi değil, çözme sistemindedir. Buzu zorlamak yerine fişi çekip doğal çözülmeyi bekleyin.
 
-## Aydınlatma devresindeki duş
+## Contayı ısıtarak düzeltmeye çalışmak
 
-Kablo yolu ne kadar uygun görünürse görünsün, bir pompa ve bir ışık aynı devreye ait değildir. Aydınlatma devreleri aydınlatmaya uygun boyuttadır ve motor akım çekmeye başladığında koruyucu cihaz beklediğiniz şeyi yapmayacaktır.
+Kapı contası zamanla sertleşir ve kapanmaz. Saç kurutma makinesiyle birkaç dakika yumuşatmak geçici bir rahatlık verir; conta ertesi hafta yine aralık kalır. Aralık kalan kapı içeri sıcak hava alır, buzdolabı sürekli çalışır ve içeride buzlanma başlar.
 
-Bu genellikle duş çalışırken yanıp sönen ışıklar olarak kendini duyurur. Eğer evinizde bu oluyorsa duşu kullanmayı bırakın ve kontrol ettirin.
+Conta eskiyse değişir. Isıtmak onu geri getirmez.
 
-## Radyatör mutfağa aktı
+## Arkadaki boruları ve motoru zorlamak
 
-Radyatörün değiştirilmesi, vana kapanmayana kadar basit bir iştir. Daha sonra sistem boşalır ve su yer çekiminin karar verdiği yere gider; bu da nadiren yere koyduğunuz kovadır.
+Buzdolabını temizlemek için çekip arkadaki borulara yüklenmek, bağlantılarda kaçak başlatabilir. Motor bölmesine sıkışan toz da ısıyı dışarı atmayı zorlaştırır. Temizlik iyi bir fikirdir; boruları bükmek değil.
 
-Çözüm, havlu ve iyimserlik değil, herhangi bir şeyin bağlantısı kesilmeden önce bir boşaltma vanası ve hortumdur.
+## Fişi çekip takmak her şeyi çözmez
+
+Elektronik kartlı buzdolaplarında fişi çıkarıp takmak bazen bir arızayı susturur, nedeni ortadan kaldırmaz. Arıza kodu silinir, bir sonraki kesintide tekrar ortaya çıkar. Tekrar tekrar denemek kartı daha da yorar.
 
 ## Aslında yanlış giden ne
 
-- Duvara değil alete göre seçilen sabitlemeler
-- Hiçbir zaman kendileri için derecelendirilmemiş devrelerdeki cihazlar
-- Su gidere gitmeden tahliye ediliyor
-- Yasa dışı ve tehlikeli olan niteliksiz gaz işine teşebbüs
+- Zorlanan buz ve deline borular
+- Isıtılarak kurtarılmaya çalışılan contalar
+- Arkadaki borulara yük bindiren yerleştirme
+- Sıfırlamayla susturulan, sonra geri gelen arızalar
+- Sigortayı attıran bir prize buzdolabını tekrar takmak
 
 ## Ne zaman durmalı
 
-İş gaz, yeni bir devre, yapısal bir duvar veya fayanslı bir yüzeyin arkasında herhangi bir şey içeriyorsa durun. Bu dört kategori, küçük bir tasarrufun büyük bir faturaya dönüştüğü yerdir.
-
-Geriye kalan her şey adil bir oyundur. İlk önce doğru sabitlemeleri satın alın.
+İş gaz devresi, elektrik kartı veya kompresör içeriyorsa durun. Bu üç alan, küçük bir tasarrufun büyük bir faturaya dönüştüğü yerdir. Geri kalan her şey denenebilir: kapıyı kapatın, fişi çekin, bakımı düzenli yapın.

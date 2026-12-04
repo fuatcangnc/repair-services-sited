@@ -1,16 +1,24 @@
 ---
-title: "Services in Eyüpsultan"
-description: "Services for customers in Eyüpsultan, İstanbul."
+title: "Eyüpsultan'da Buzdolabı Tamiri"
+description: "Eyüpsultan'da buzdolabı arıza tespiti ve termostat değişimi. Kadıköy'den hızlı servis."
 place: "Eyüpsultan"
-tldr: "We serve Eyüpsultan, İstanbul."
+tldr: "Eyüpsultan'da her marka buzdolabı için arıza tespiti ve termostat değişimi yapıyoruz."
 order: 18
 areaType: ilce
 parent: "İstanbul"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Eyüpsultan?"
-    answer: "We serve customers in Eyüpsultan, İstanbul."
+  - question: "Eyüpsultan'a servis veriyor musunuz?"
+    answer: "Evet. Eyüpsultan'ın Alibeyköy, Göktürk ve merkez mahallelerine buzdolabı arıza tespiti ve termostat değişimi için geliyoruz."
+  - question: "Eyüpsultan'da buzdolabı soğutmuyorsa ne yapıyorsunuz?"
+    answer: "Önce arıza tespiti yapıyoruz. Sorun termostattaysa termostat değişimi ile buzdolabınızı çalışır hale getiriyoruz."
 ---
 
-This page is a draft for Eyüpsultan, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Eyüpsultan'da eski apartmanlar da, Göktürk ve Kemerburgaz'daki yeni siteler de var. Her ikisinde de buzdolabı aynı sorunlarla geliyor: soğutmuyor, sürekli çalışıyor ya da dondurucu bölme karlanıyor. BuzDoktor bu yüzden Eyüpsultan'a düzenli servis veriyor.
+
+Kadıköy'deki noktamızdan yola çıkıp E-5 üzerinden Alibeyköy sapağına, oradan da Eyüpsultan merkeze giriyoruz. Eyüp Sultan Camii ve Pierre Loti çevresindeki sokaklar dar olduğu için adresi önceden netleştiriyoruz. Göktürk tarafına ise TEM'den gidiyoruz.
+
+Alibeyköy'deki sanayi sitelerinde, Eyüpsultan merkezdeki esnaf dükkânlarında ve Göktürk'teki sitelerde çalışan ailelerin buzdolaplarına bakıyoruz. Mahalle esnafı ve apartman yöneticileriyle randevu saatini telefonla ayarlıyoruz.
+
+Önce arıza tespiti yapıyoruz: buzdolabı fişe takılıyken dinliyor, sıcaklık değerlerini ölçüyor, termostatın kompresöre komut verip vermediğine bakıyoruz. Termostat arızalıysa değişimini yerinde yapıyoruz. Parça gerekiyorsa modeli not edip size haber veriyoruz.

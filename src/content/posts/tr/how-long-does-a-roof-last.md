@@ -1,48 +1,48 @@
 ---
 urlSlug: "bir-cati-ne-kadar-dayanir-degistirilmesi"
-title: "Bir çatı ne kadar dayanır? Değiştirilmesi gerekebileceğine dair işaretler"
-description: "Arduvaz, kiremit ve düz çatılar farklı hızlarda yaşlanır. Önemli olan, olmayan ve onarımın ne zaman yapılacağına dair işaretler satın almak daha iyidir."
+title: "Bir buzdolabı ne kadar dayanır? Değişim zamanı geldiğine dair işaretler"
+description: "Buzdolapları farklı hızlarda yaşlanır. Önemli olan, tamir mi değişim mi gerektiğini gösteren işaretleri erken görmek."
 publishedAt: 2026-11-18
-category: "Çatı kaplama"
+category: "Buzdolabı"
 readingTime: "6 dakikalık okuma"
 image: "/repair/blog-3.webp"
 ---
 
-Bir çatı bir programa göre arızalanmaz. Suyun bulunduğu, rüzgarın çektiği ve son onarımın kötü yapıldığı yerde arızalanır. Malzeme aralığı belirler, ancak ayrıntılar tarihi belirler.
+Bir buzdolabı takvimle bozulmaz. Contanın kapattığı yerde, motorun ısındığı yerde, kapının çok açıldığı mutfakta bozulur. Kullanım belirler, ama bazı işaretler tarihi önceden gösterir.
 
-## Beklenen ömürler
+## Beklenen ömür
 
-- Doğal kayrak taşı: Eğer sabitlemeler bu kadar uzun süre dayanırsa 75 ila 100 yıl arası
-- Beton kiremit: 40 ila 50 yıl
-- Kil kiremit: 50 ila 60 yıl
-- Asfalt kiremit: 15 ila 25 yıl
-- Düz çatı, tek katlı membran: 20 ila 30 yıl
-- Düz çatı, keçe: 10 ila 15 yıl
+- Standart buzdolabı: iyi bakımla genelde 10 ila 15 yıl
+- Derin dondurucu: benzer aralık, kullanım sıklığına göre
+- Sık açılan kapı, sıcak mutfak: ömrü kısaltır
+- Arkası tozla kaplı, havalandırmasız buzdolabı: motoru daha çok yorulur
 
-Bunlar iyi kurulmuş bir çatı için aralıklardır. Yetersiz havalandırma veya kötü yanıp sönme, bunları yarıya indirebilir.
+Bunlar bir aralıktır, garanti değil. Havalandırma ve conta bakımı bu aralığın içinde nerede kalacağınızı belirler.
 
-## Hemen onarım anlamına gelen işaretler
+## Hemen servis gerektiren işaretler
 
-**Kaldırılan veya kaydırılan fayanslar.** Genellikle yereldir. Genellikle kırık bir klips veya paslanmış bir çivi.
+**Soğutmuyor ama motor çalışıyor.** Genelde gaz, kompresör veya termostat kaynaklıdır. Beklemek sorunu büyütür.
 
-**Oluktaki granüller.** Asfalt kiremitli çatıda bu, yüzeyin aşınmasıdır. Fırtınadan sonra birkaç granül normaldir. Her ay düzenli bir akış değildir.
+**Alt bölmede su birikmesi.** Tahliye kanalı tıkanmış olabilir. Küçük bir iş, erken yapılırsa.
 
-**Tavandaki nemli lekeler.** Su hareket ediyor. Leke nadiren deliğin altında olur, bu yüzden tahmin etmek yerine araştırırız.
+**Buzlukta kalın buz, alt bölmede yumuşama.** Çözme sistemi çalışmıyor demektir.
 
-**Çatı katında gün ışığı.** Görebiliyorsanız su içeri girebilir.
+**Kapı contası aralık kalıyor.** Elle kontrol edin: kağıt sıkıştırıp çekin, kolay çıkıyorsa conta kapatmıyor.
 
-## Değiştirme planı anlamına gelen işaretler
+**Sürekli çalışan motor.** Buzdolabı hiç dinlenmiyorsa içeri sıcak hava giriyor ya da ısı dışarı atılamıyor olabilir.
 
-**Kirişler arasında sarkma.** Bu yüzey değil yapıdır ve düzelmez.
+## Değişim planı anlamına gelen işaretler
 
-**Bir alanda birden fazla onarım.** Çatıya üç kez yama yapıldıktan sonra dördüncü yama genellikle ödemeye değer son yamadır.
+**Gövdede ve iç yüzeylerde yaygın pas.** Yüzey değil, yapı yıpranmıştır.
 
-**Kaldırma kenarları olan yaygın yosun.** Yosun, suyu fayansın üzerinde tutar ve kökleri kucakların altında çalışır. Temizleme ancak alttaki yüzeyin hala sağlam olması durumunda yardımcı olur.
+**Aynı arızada birden fazla onarım.** Kompresör, kart ve gaz aynı yıl içinde tekrar tekrar gündeme geliyorsa maliyet karşılaştırması yapmanın zamanı gelmiş olabilir.
 
-**Keçe düz çatıda 15 yılı aşkın süredir.** Keçe içten dışa doğru arızalanır. Yukarıdan yorgun göründüğünde, alttaki güvertenin zaten çalışmaya ihtiyacı olabilir.
+**Onarımdan sonra kısa sürede tekrar soğutmama.** Parça değişse de sorun tekrar ediyorsa altta başka bir neden vardır.
 
-## Onarın mı yoksa değiştirin mi?
+**Kapı contası ve iç raylar birlikte yıpranmışsa.** Küçük parçalar birer birer değişmeye başladığında toplam maliyet hızla artar.
 
-Dürüst cevap, beş değil on yıllık bir maliyet karşılaştırmasıdır. Maliyetin beşte biri karşılığında iki yıl süren bir onarım genellikle doğrudur. Üç yılda üç onarım, taksitle ödediğiniz bir değişimdir.
+## Tamir mi, değişim mi?
 
-Herhangi bir karar vermeden önce çatının fotoğraflarını isteyin. Bir çatı ustası çatıya çıkmıyorsa, çatı için teklif yapmıyor demektir.
+Dürüst cevap, birkaç yıllık maliyet karşılaştırmasıdır. Tek bir parça değişimiyle buzdolabı yıllarca sorunsuz çalışacaksa tamir doğrudur. Aynı arıza kısa aralıklarla tekrar ediyorsa, tamir ücretleri peşin ödenen bir değişime dönüşür.
+
+Karar vermeden önce neyin bozuk olduğunu net duyun. Sebep söylenmeden parça fiyatı konuşuluyorsa, teşhis eksik kalıyor demektir.
