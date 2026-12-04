@@ -1,27 +1,28 @@
 ---
-title: "Roofing"
-description: "Prevent leaks and structural damage with roof repairs and installations completed by NFRC-accredited roofers."
-badge: "Roofing"
-heroTitle: "Roof repairs before the ceiling stains"
-heroText: "Leaks, slipped tiles, flat roofs, gutters and storm damage, made watertight and documented with photographs."
-icon: "lucide:home"
+title: "Emergency Fridge Repair"
+description: "Fridge failed with food inside? We help you protect the food and arrange the first available repair visit."
+badge: "Emergency repair"
+heroTitle: "When the fridge fails and food is at risk"
+heroText: "Cooling failure, leaks and power faults checked as a priority in Kadıköy."
+icon: "lucide:alert-triangle"
 image: "/repair/service-roofing.webp"
-duration: "Within 1 hour"
+duration: "First available visit"
 order: 6
 ---
-Roof work is the easiest trade to sell twice. A tube of sealant will stop a leak for one winter and fail the next, by which time the joists are wet. We find the entry point, photograph it, and repair the cause.
+
+When a fridge fails, food safety is the clock. A warm fridge, a freezer that is softening or water on the floor needs a clear next step, not a guess.
 
 ## What we do
 
-- Leak tracing and repair
-- Slipped and broken tiles
-- Flat roof repair and replacement
-- Chimney flashing and leadwork
-- Gutter cleaning, repair and replacement
-- Storm damage and emergency make-safe
+- Emergency call-out for cooling failure
+- Fridge and freezer not starting
+- Water leaks
+- Tripping power
+- Warm fridge with food inside
+- Temporary advice by phone
 
-For storm damage we make the roof safe first and agree the permanent repair afterwards, so you are not paying emergency rates for a job that could be done properly in daylight.
+We ask you to keep the door closed and move high-risk food to a working fridge or cooler. We arrange the first available visit and tell you what to check before we arrive.
 
 ## What to expect
 
-Flat roofs, leadwork, valleys and chimney flashings are all covered, and we provide a written guarantee on the work.
+If there is a burning smell or smoke, unplug the fridge and call. Do not keep resetting a tripping circuit. Refrigerant work is not a DIY job.

@@ -1,16 +1,24 @@
 ---
-title: "Services in Asarcık"
-description: "Services for customers in Asarcık, Samsun."
+title: "Asarcık'ta Buzdolabı Tamiri"
+description: "Asarcık, Samsun'da buzdolabı tamiri ve gaz dolumu."
 place: "Asarcık"
-tldr: "We serve Asarcık, Samsun."
+tldr: "Asarcık'ta buzdolabı arızalarını yerinde çözeriz."
 order: 42
 areaType: ilce
 parent: "Samsun"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Asarcık?"
-    answer: "We serve customers in Asarcık, Samsun."
+  - question: "Asarcık'ta buzdolabı tamiri yapıyor musunuz?"
+    answer: "Evet, Asarcık'ta buzdolabı tamiri ve gaz dolumu için adresinize geliyoruz."
+  - question: "Asarcık'ta kompresör sorunu yerinde çözülür mü?"
+    answer: "Asarcık'taki adresinizde kompresör ve termostat sorunlarını kontrol edip yerinde çözüm sunuyoruz."
 ---
 
-This page is a draft for Asarcık, Samsun. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Soğuk Usta, Asarcık'ta buzdolabı tamiri ve gaz dolumu için çalışır. İlçedeki ev ve iş yerlerinde gaz, kompresör ve termostat kaynaklı soğutma sorunlarına yerinde bakarız.
+
+Asarcık Belediyesi'nden ilçe merkezine giden cadde üzerindeki mahallelerde ve Asarcık Yaylası yolundaki adreslerde randevuyla geliriz. Samsun'dan Kavak üzerinden Asarcık'a giren ekip, belediye binasını geçince çarşı içine döner.
+
+İlçedeki fırın, market ve kahvelerin soğutucu dolapları için de tamir ve gaz dolumu yapıyoruz. Asarcık esnafı ve köy muhtarlıklarıyla çalışırız.
+
+Buzdolabınız soğutmuyorsa ya da gaz kaçağı şüphesi varsa Asarcık'ta bize ulaşın; yerinde bakalım.

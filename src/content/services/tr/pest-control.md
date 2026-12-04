@@ -1,28 +1,28 @@
 ---
 urlSlug: "hasere-kontrolu"
-title: "Haşere Kontrolü"
-description: "Lisanslı profesyoneller tarafından gerçekleştirilen gizli haşere kontrol uygulamalarıyla evinizi istilalardan koruyun."
-badge: "Haşere kontrolü"
-heroTitle: "Gizli haşere kontrolü"
-heroText: "Lisanslı teknisyenler tarafından takip ziyaretleriyle tedavi edilen sıçanlar, fareler, eşekarısı, tahtakuruları ve sincaplar."
-icon: "lucide:bug"
+title: "Buzdolabı bakımı"
+description: "Düzenli bakım; conta, drenaj, havalandırma ve temizlik kontrolleriyle buzdolabının daha verimli çalışmasına yardımcı olur."
+badge: "Bakım"
+heroTitle: "Küçük bakım, büyük arızayı önler"
+heroText: "Conta, drenaj, havalandırma ve temizlik kontrolleriyle buzdolabınızın çalışmasını takip ederiz."
+icon: "lucide:settings"
 image: "/repair/service-pest-control.webp"
-duration: "Aynı gün"
+duration: "Randevuyla"
 order: 10
 ---
-Zararlılar nadiren kendilerini duyururlar. Gürültüyü, dışkıları veya ısırıkları fark edersiniz ve o zamana kadar koloni kurulur. Mülkü inceliyoruz, türü belirliyoruz ve semptom yerine asıl sorunu tedavi ediyoruz.
+Buzdolabı sürekli çalışan bir cihazdır. Küçük bir conta sorunu veya tıkalı drenaj zamanla soğutma kaybına ve daha çok enerji kullanımına dönüşebilir.
 
-## Ne yapıyoruz
+## Bakımda neler kontrol edilir
 
-- Sıçan ve fare tedavisi
-- Yaban arısı ve eşekarısı yuvasının kaldırılması
-- Tahtakuru ve pire tedavisi
-- Sincap ve kuşların korunması
-- Hamam böceği ve karınca tedavisi
-- Prova ve takip ziyaretleri
+- Kapı contası ve kapanma
+- Drenaj kanalı ve tahliye
+- Arka havalandırma ve temizlik
+- Buzlanma ve nem
+- Isı ayarı ve termostat
+- Motor sesi ve titreşim
 
-Tedaviler, belirtildiği şekilde kullanıldığında çocuklar ve evcil hayvanlar için gizli ve güvenlidir. Size bir odayı ne kadar süreyle temiz tutmanız gerektiğini ve sonrasında neler bekleyeceğinizi söylüyoruz.
+Bakım, arıza çıktıktan sonra yapılan tamirin yerini tutmaz. Ama erken fark edilen sorunun büyümesini önlemeye yardımcı olur.
 
 ## Ne beklenebilir?
 
-Takip ziyaretleri dahildir çünkü hiçbir zaman kontrol edilmeyen tek bir tedavi bitmiş bir iş değildir.
+Buzdolabınızın durumunu kontrol eder, acil olmayan bakım ve temizlik işlerini planlarız.

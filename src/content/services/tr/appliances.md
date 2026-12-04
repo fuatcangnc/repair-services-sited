@@ -1,28 +1,27 @@
 ---
 urlSlug: "aletler"
-title: "Aletler"
-description: "Profesyonel kurulum ve onarım hizmetleriyle arızalı cihazlardan kaynaklanan kesintileri önleyin."
-badge: "Aletler"
-heroTitle: "Cihaz kurulumu ve onarımı"
-heroText: "Fırınlar, ocaklar, çamaşır makineleri, bulaşık makineleri ve aspiratörler güvenli bir şekilde monte edilmiş ve doğru şekilde bağlanmıştır."
-icon: "lucide:washing-machine"
+title: "Gaz dolumu"
+description: "Buzdolabı gaz dolumu öncesinde kaçak kontrolü yapılır; eksik gazın nedeni bulunmadan işlem yapılmaz."
+badge: "Gaz dolumu"
+heroTitle: "Gaz dolumu, kaçak kontrolüyle"
+heroText: "Buzdolabınız soğutmuyorsa önce gaz kaçağına ve devreye bakılır; uygun değilse dolum yapılmaz."
+icon: "lucide:gauge"
 image: "/repair/service-appliances.webp"
-duration: "Aynı gün"
+duration: "Kontrol sonrası"
 order: 9
 ---
-Çoğu cihaz arızası kurulumdan kaynaklanmaktadır: düz olmayan bir zemin üzerinde bulunan bir çamaşır makinesi, yanlış kapana akan bir bulaşık makinesi, hiçbir zaman uygun olmayan bir devreye bağlanmış bir fırın. Sadece cihazı değil kurulumu da kontrol ediyoruz.
+Buzdolabındaki gaz eksildiğinde soğutma düşer. Ancak her soğutmama gaz eksikliği değildir; kompresör, termostat veya tıkanıklık da aynı belirtiyi verir.
 
-## Ne yapıyoruz
+## Gaz dolumu nasıl yapılır
 
-- Çamaşır makinesi ve bulaşık makinesi montajı
-- Fırın, ocak ve aspiratör bağlantısı
-- Buzdolabı ve derin dondurucu kurulumu
-- Arıza teşhisi ve onarımı
-- Güvenli elektrik ve sıhhi tesisat bağlantıları
-- Eski cihazın çıkarılması
+- Önce arıza ve kaçak kontrolü
+- Devre basıncının ölçülmesi
+- Kaçak varsa kaynağının bulunması
+- Uygun gaz ve miktarın belirlenmesi
+- Dolum sonrası soğutma testi
 
-Bir evin çalışmasını sağlayan günlük makinelerin kurulumunu, onarımını yapıyoruz ve ayrılmadan önce bunları tam bir döngü boyunca test ediyoruz.
+Kaçak giderilmeden yapılan dolum kısa sürede tekrar boşalır. Bu yüzden gaz dolumunu tek başına işlem olarak değil, arızanın parçası olarak görürüz.
 
 ## Ne beklenebilir?
 
-Üretici garantisinin geçerli olduğu durumlarda, kapağın geçerli kalması için herhangi bir şeye dokunmadan önce bunu size bildiririz.
+Gazla ilgili işlemi buzdolabınızın modeline göre planlar, öncesinde ve sonrasında çalışma testi yaparız.

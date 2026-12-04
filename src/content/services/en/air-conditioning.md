@@ -1,27 +1,28 @@
 ---
-title: "Air Conditioning"
-description: "Avoid the heat with top-of-the-range air conditioning units fitted by F-Gas certified engineers."
-badge: "Air conditioning"
-heroTitle: "Cooling that suits the building"
-heroText: "Split systems, multi-room units and heat pumps, surveyed, installed and serviced by F-Gas certified engineers."
-icon: "lucide:wind"
+title: "Gas Leak Detection"
+description: "Refrigerant leaks are quiet. We find the leak, repair it, then refill and check the fridge holds temperature."
+badge: "Gas leak detection"
+heroTitle: "Find the leak before the refill"
+heroText: "Pressure checks, joint checks and leak repair on fridge gas circuits, done on site in Kadıköy."
+icon: "lucide:search"
 image: "/repair/service-air-conditioning.webp"
-duration: "Survey, then install"
+duration: "On-site visit"
 order: 8
 ---
-Air conditioning is only as good as its survey. Unit size, pipe routes, condensate drainage and noise all need deciding before anything is ordered, not after the boxes arrive.
+
+A refrigerant leak is quiet. There is no smell, no puddle, no warning. What you notice is a fridge that runs longer and cools less, then stops cooling altogether.
 
 ## What we do
 
-- Split and multi-split installation
-- Annual servicing and refrigerant checks
-- Fault diagnosis and repair
-- Heat pump installation
-- Server room and commercial cooling
-- Condensate and drainage solutions
+- Refrigerant leak detection
+- Pressure testing
+- Joint and pipe checks
+- Leak repair before refill
+- Gas charge after repair
+- Advice on repeat leaks
 
-We install and service split and multi-split systems for homes, offices, gyms and server rooms, and we can pair cooling with a heat pump so the same unit warms the room in winter.
+We look for the leak before adding gas. A refill on a leaking circuit is money lost. We test, repair, then charge and check temperatures.
 
 ## What to expect
 
-Servicing keeps the warranty valid and the running costs down. We remind you when it is due rather than leaving you to remember.
+Refrigerant is not household gas and should not be handled without the right tools. If you smell household gas, leave and call the gas emergency service. For fridge gas faults, we explain what was found before work starts.

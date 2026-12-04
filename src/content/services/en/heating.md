@@ -1,27 +1,28 @@
 ---
-title: "Heating"
-description: "Don't let unreliable central heating leave you without heating or hot water. We're on hand 24/7."
-badge: "Heating"
-heroTitle: "Heating engineers, on call around the clock"
-heroText: "Boilers, radiators, underfloor systems and heat pumps. We diagnose the fault, explain the options and get the heat back on."
-icon: "lucide:flame"
+title: "Refrigerator Repair"
+description: "Fridge not cooling, making noise or switching itself off? Soğuk Usta repairs gas, compressor and thermostat faults on site in Kadıköy."
+badge: "Refrigerator repair"
+heroTitle: "Fridge faults fixed on site"
+heroText: "Gas, compressor and thermostat problems found and repaired at your home or business."
+icon: "lucide:refrigerator"
 image: "/repair/service-heating.webp"
-duration: "Same day"
+duration: "On-site visit"
 order: 1
 ---
-A cold house is not a small inconvenience. It is a burst-pipe risk, a health risk and, if you have children or an elderly resident, an emergency. Our heating engineers cover boiler breakdowns, pressure loss, faulty valves, cold radiators and controls that no longer talk to each other.
+
+A fridge that stops cooling is not always ready for replacement. It may be a thermostat reading the wrong temperature, a compressor that will not start, or a sealed system that has lost refrigerant. We check the simple parts first, then the gas circuit.
 
 ## What we do
 
-- Boiler breakdowns and annual servicing
-- Radiator balancing, bleeding and replacement
-- Thermostats, programmers and smart controls
-- Power flushing and sludge removal
-- Heat pump servicing and repair
-- Landlord gas safety certificates (CP12)
+- Fridge and freezer not cooling
+- Freezer cold, fridge warm
+- Fridge cycling on and off
+- Water leaks and ice build-up
+- Noisy or clicking compressor
+- Thermostat and sensor faults
 
-We carry the common parts on the van, which is why most heating faults are fixed on the first visit. Where a part has to be ordered, you get a dated slot before the engineer leaves, not a promise to call you back.
+We work in homes, shops and small kitchens in Kadıköy and nearby. We look at the whole unit: door seals, ventilation, controls and gas pressure. You get an explanation of the fault before any repair starts.
 
 ## What to expect
 
-If the boiler is beyond economic repair, we quote a replacement in writing the same day, with the options laid out side by side rather than a single take-it-or-leave-it price.
+Refrigerant gas is not a DIY part. We test for leaks before refilling, because gas that goes in without a repair will go out again. If the fault is not worth repairing, we say so.

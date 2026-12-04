@@ -1,27 +1,28 @@
 ---
-title: "Electrics"
-description: "With NICEIC-approved electricians available 24/7, trust us to provide safe, compliant electrical works."
-badge: "Electrics"
-heroTitle: "Safe, certified electrical work"
-heroText: "From a dead socket to a full consumer unit upgrade, every job is tested and certified to current regulations."
-icon: "lucide:zap"
+title: "Refrigerant Gas Refill"
+description: "Low cooling from gas loss? We test for leaks, repair the cause, then refill and check the fridge holds temperature."
+badge: "Gas refill"
+heroTitle: "Gas refill after the leak is fixed"
+heroText: "Refrigerant charge checks, leak repair and refill for fridge and freezer circuits."
+icon: "lucide:snowflake"
 image: "/repair/service-electrics.webp"
-duration: "Same day"
+duration: "On-site visit"
 order: 3
 ---
-Electricity is the one trade where a tidy-looking job can still be dangerous. Our electricians are NICEIC approved and test every circuit they touch, not just the one they were called about.
+
+Refrigerant is not fuel. It is the gas that carries heat out of the fridge. When the circuit loses gas, cooling drops. Topping up without finding the leak is a short fix.
 
 ## What we do
 
-- Fault finding and tripping circuits
-- Sockets, switches and lighting installations
-- Consumer unit and fuse board upgrades
-- EV charger installation
-- Smoke and heat alarm systems
-- Emergency lighting for commercial premises
+- Refrigerant charge checks
+- Leak test before refill
+- Gas refill after a confirmed repair
+- Pressure and temperature checks
+- Sealed system checks
+- Advice on repair versus replacement
 
-We work in occupied homes, rented flats and small commercial premises, and we plan around the power you cannot lose: fridges, servers, medical equipment and home working setups.
+We do not refill a system with a known leak. The gas will escape again. We test, repair, then charge and check temperatures.
 
 ## What to expect
 
-Every job that falls under Part P is notified and certified. You receive the certificate by email the same week, which is exactly what a buyer, tenant or insurer will ask for later.
+Refrigerant handling needs tools and safe practice. Do not open the sealed circuit yourself. We explain what was found before work starts.

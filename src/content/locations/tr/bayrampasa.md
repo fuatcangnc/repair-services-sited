@@ -1,15 +1,21 @@
 ---
-title: Services in Bayrampaşa
-description: Services for customers in Bayrampaşa, İstanbul.
+title: Buzdolabı Tamiri ve Gaz Dolumu Bayrampaşa
+description: Bayrampaşa'da buzdolabı tamiri ve gaz dolumu: gaz, kompresör ve termostat sorunları yerinde çözülür.
 place: Bayrampaşa
-tldr: We serve Bayrampaşa, İstanbul.
+tldr: Bayrampaşa'da buzdolabı tamiri ve gaz dolumu yapıyoruz.
 order: 8
 areaType: ilce
 parent: İstanbul
 country: TR
 draft: false
 faqs:
-  - question: What do you offer in Bayrampaşa?
-    answer: We serve customers in Bayrampaşa, İstanbul.
+  - question: Bayrampaşa'da sebze halindeki dükkâna geliyor musunuz?
+    answer: Evet. Bayrampaşa'daki hal esnafına, matbaalara ve evlere yerinde servis veriyoruz; gaz ve kompresör arızasına bakıyoruz.
+  - question: Bayrampaşa'da dolap açtırmadan tamir olur mu?
+    answer: Arızaya göre değişir. Yerinde bakar, gaz dolumu mu kompresör mü gerektiğini söyleriz.
 ---
-This page is a draft for Bayrampaşa, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Bayrampaşa'da sebze hali esnafı, matbaalar ve otobüs terminaline çalışan dükkânlar erken açılır; dolap bozulduğunda iş durur. Buzdolabı tamiri ve gaz dolumu için Bayrampaşa'daki adreslere yerinde geliyoruz.
+
+Bayrampaşa Meydanı'ndan Sağmalcılar'a inen hat, Forum İstanbul çevresi ve metro çıkışındaki sokaklar servis güzergâhımızda. Hal esnafı, meydandaki lokantalar ve apartman yönetimleri de arıyor.
+
+Arızayı ve dolabın markasını yazıp randevu alın; gaz kaçağı varsa fişten çekin.

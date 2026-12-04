@@ -1,28 +1,28 @@
 ---
 urlSlug: "elektrik"
-title: "Elektrik"
-description: "NICEIC onaylı elektrikçilerin 7/24 hizmetinizde olması sayesinde güvenli, uyumlu elektrik işleri sağlamamız için bize güvenin."
-badge: "Elektrik"
-heroTitle: "Güvenli, sertifikalı elektrik işleri"
-heroText: "Ölü bir prizden tam tüketici ünitesi yükseltmesine kadar her iş, mevcut düzenlemelere göre test edilir ve onaylanır."
-icon: "lucide:zap"
+title: "Buzdolabı su akıtıyor"
+description: "Buzdolabının altında su varsa drenaj, buzlanma veya conta sorunu olabilir; kaynağı bulunmadan müdahale edilmez."
+badge: "Su akıtma"
+heroTitle: "Su akıtıyorsa kaynağı bulunur"
+heroText: "Alt kısımda biriken su için drenaj kanalı, tahliye borusu, buzlanma ve kapı contası kontrol edilir."
+icon: "lucide:droplets"
 image: "/repair/service-electrics.webp"
-duration: "Aynı gün"
+duration: "Yerinde kontrol"
 order: 3
 ---
-Elektrik, düzenli görünen bir işin hâlâ tehlikeli olabileceği tek meslektir. Elektrikçilerimiz NICEIC onaylıdır ve yalnızca çağrıldıkları devreyi değil, dokundukları her devreyi test ederler.
+Buzdolabının altında su görmek her zaman büyük bir arıza demek değildir. Çoğu zaman drenaj kanalı tıkanır, tahliye borusu kayar veya buzlanma suyu dışarı taşırır.
 
-## Ne yapıyoruz
+## Nerelere bakılır
 
-- Arıza bulma ve açma devreleri
-- Priz, anahtar ve aydınlatma tesisatları
-- Tüketici ünitesi ve sigorta panosu yükseltmeleri
-- EV şarj cihazı kurulumu
-- Duman ve ısı alarm sistemleri
-- Ticari tesisler için acil durum aydınlatması
+- Drenaj kanalı ve tahliye borusu
+- Buzlanma ve eriyen su
+- Kapı contası ve kapanma
+- Su haznesi ve bağlantıları
+- Buzdolabının eğimi
+- Arkadaki tepsi ve borular
 
-Kullanılmış evlerde, kiralık dairelerde ve küçük ticari tesislerde çalışıyoruz ve kaybedemeyeceğiniz gücü planlıyoruz: buzdolapları, sunucular, tıbbi ekipman ve evde çalışma kurulumları.
+Suyu silmek sorunu çözmez. Kaynağı bulmadan yapılan müdahale kısa sürede tekrar eder.
 
 ## Ne beklenebilir?
 
-Kısım P kapsamına giren her iş bildirilir ve sertifikalandırılır. Sertifikayı aynı hafta e-posta yoluyla alırsınız; bu tam olarak bir alıcının, kiracının veya sigortacının daha sonra isteyeceği bir şeydir.
+Yerinde kontrol eder, suyun nereden geldiğini gösterir ve kalıcı çözümü anlatırız.

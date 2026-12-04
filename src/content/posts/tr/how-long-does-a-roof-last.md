@@ -1,48 +1,48 @@
 ---
 urlSlug: "bir-cati-ne-kadar-dayanir-degistirilmesi"
-title: "Bir çatı ne kadar dayanır? Değiştirilmesi gerekebileceğine dair işaretler"
-description: "Arduvaz, kiremit ve düz çatılar farklı hızlarda yaşlanır. Önemli olan, olmayan ve onarımın ne zaman yapılacağına dair işaretler satın almak daha iyidir."
+title: "Buzdolabı ne kadar dayanır? Tamir mi, değişim mi?"
+description: "Buzdolabının ömrü kullanım, bakım ve parça durumuna bağlıdır. Hangi işaretler tamir, hangileri değişim düşündürür?"
 publishedAt: 2026-11-18
-category: "Çatı kaplama"
+category: "Buzdolabı"
 readingTime: "6 dakikalık okuma"
 image: "/repair/blog-3.webp"
 ---
 
-Bir çatı bir programa göre arızalanmaz. Suyun bulunduğu, rüzgarın çektiği ve son onarımın kötü yapıldığı yerde arızalanır. Malzeme aralığı belirler, ancak ayrıntılar tarihi belirler.
+Buzdolabı bir takvimle bozulmaz. Kapı contası yıprandığında, drenaj tıkandığında, kompresör zorlandığında veya termostat şaştığında arızalanır. Ömür, kullanım ve bakımla değişir.
 
-## Beklenen ömürler
+## Ömrü etkileyenler
 
-- Doğal kayrak taşı: Eğer sabitlemeler bu kadar uzun süre dayanırsa 75 ila 100 yıl arası
-- Beton kiremit: 40 ila 50 yıl
-- Kil kiremit: 50 ila 60 yıl
-- Asfalt kiremit: 15 ila 25 yıl
-- Düz çatı, tek katlı membran: 20 ila 30 yıl
-- Düz çatı, keçe: 10 ila 15 yıl
+- Kapı contasının durumu
+- Düzenli temizlik ve havalandırma
+- Buzdolabının doluluk düzeni
+- Elektrik beslemesi
+- Kompresör ve termostatın çalışması
+- Buzlanma ve drenaj
 
-Bunlar iyi kurulmuş bir çatı için aralıklardır. Yetersiz havalandırma veya kötü yanıp sönme, bunları yarıya indirebilir.
+## Hemen tamir gerektiren işaretler
 
-## Hemen onarım anlamına gelen işaretler
+**Soğutmama.** Gaz, kompresör veya termostat kaynaklı olabilir; yerinde bakılmalı.
 
-**Kaldırılan veya kaydırılan fayanslar.** Genellikle yereldir. Genellikle kırık bir klips veya paslanmış bir çivi.
+**Su akıtma.** Drenaj tıkanmış veya conta kapanmıyor olabilir.
 
-**Oluktaki granüller.** Asfalt kiremitli çatıda bu, yüzeyin aşınmasıdır. Fırtınadan sonra birkaç granül normaldir. Her ay düzenli bir akış değildir.
+**Aşırı buzlanma.** Hava akışı, conta veya drenaj sorunu olabilir.
 
-**Tavandaki nemli lekeler.** Su hareket ediyor. Leke nadiren deliğin altında olur, bu yüzden tahmin etmek yerine araştırırız.
+**Sürekli çalışma.** Termostat veya ısı ayarı kontrol edilmeli.
 
-**Çatı katında gün ışığı.** Görebiliyorsanız su içeri girebilir.
+**Ses ve titreşim.** Kompresör veya bağlantılar zorlanıyor olabilir.
 
-## Değiştirme planı anlamına gelen işaretler
+## Değişim düşündüren işaretler
 
-**Kirişler arasında sarkma.** Bu yüzey değil yapıdır ve düzelmez.
+**Aynı arızanın tekrarı.** Kısa sürede tekrar eden gaz kaçağı veya kompresör sorunu kalıcı çözüm gerektirir.
 
-**Bir alanda birden fazla onarım.** Çatıya üç kez yama yapıldıktan sonra dördüncü yama genellikle ödemeye değer son yamadır.
+**Birden fazla arıza.** Soğutma, gaz ve elektrik aynı anda sorun çıkarıyorsa maliyet karşılaştırması yapılmalı.
 
-**Kaldırma kenarları olan yaygın yosun.** Yosun, suyu fayansın üzerinde tutar ve kökleri kucakların altında çalışır. Temizleme ancak alttaki yüzeyin hala sağlam olması durumunda yardımcı olur.
+**İç yüzeyde hasar.** Buzu kesici aletle kazımak devreye zarar verebilir.
 
-**Keçe düz çatıda 15 yılı aşkın süredir.** Keçe içten dışa doğru arızalanır. Yukarıdan yorgun göründüğünde, alttaki güvertenin zaten çalışmaya ihtiyacı olabilir.
+**Parça bulunamaması.** Bazı eski modellerde parça temini zor olabilir.
 
-## Onarın mı yoksa değiştirin mi?
+## Tamir mi, değişim mi?
 
-Dürüst cevap, beş değil on yıllık bir maliyet karşılaştırmasıdır. Maliyetin beşte biri karşılığında iki yıl süren bir onarım genellikle doğrudur. Üç yılda üç onarım, taksitle ödediğiniz bir değişimdir.
+Dürüst cevap, kısa vadeli tamir ile yeni cihaz maliyetini yan yana koymaktır. Tek parça değişimiyle çözülen sorunda tamir genellikle doğrudur. Aynı arıza kısa sürede tekrar ediyorsa değişim konuşulabilir.
 
-Herhangi bir karar vermeden önce çatının fotoğraflarını isteyin. Bir çatı ustası çatıya çıkmıyorsa, çatı için teklif yapmıyor demektir.
+Karar vermeden önce buzdolabının fotoğrafını ve modelini isteyin. Yerinde bakmadan kesin fiyat söylemek doğru olmaz.

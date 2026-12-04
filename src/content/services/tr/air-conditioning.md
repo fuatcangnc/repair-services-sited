@@ -1,28 +1,28 @@
 ---
 urlSlug: "klima"
-title: "Klima"
-description: "F-Gas sertifikalı mühendisler tarafından takılan, sınıfının en iyisi klima üniteleri ile ısıdan kaçının."
-badge: "Klima"
-heroTitle: "Binaya uygun soğutma"
-heroText: "Split sistemler, çok odalı üniteler ve ısı pompalarının incelemesi, kurulumu ve bakımı F-Gaz sertifikalı mühendisler tarafından yapılır."
-icon: "lucide:wind"
+title: "Buzdolabı tamiri"
+description: "Buzdolabınızın gaz, kompresör ve termostat sorunlarını Kadıköy'de yerinde çözeriz."
+badge: "Buzdolabı tamiri"
+heroTitle: "Buzdolabı yerinde tamir edilir"
+heroText: "Soğutmama, ses, su akıtma ve gaz sorunlarında önce arızayı bulur, sonra çözümü anlatırız."
+icon: "lucide:snowflake"
 image: "/repair/service-air-conditioning.webp"
-duration: "İnceleyin ve ardından yükleyin"
+duration: "Yerinde inceleme"
 order: 8
 ---
-Kliması ancak muayenesi kadar iyidir. Ünite boyutu, boru yolları, yoğuşma suyu drenajı ve gürültü gibi hususların tümüne, kutular geldikten sonra değil, herhangi bir şey sipariş edilmeden önce karar verilmesi gerekir.
+Buzdolabı tamiri, parça değiştirmeden önce doğru arızayı bulmakla başlar. Soğuk Usta olarak Kadıköy'de buzdolabınızın gaz, kompresör ve termostat sorunlarını yerinde inceleriz.
 
-## Ne yapıyoruz
+## Neye bakıyoruz
 
-- Bölünmüş ve çok bölmeli kurulum
-- Yıllık servis ve soğutucu kontrolleri
-- Arıza teşhisi ve onarımı
-- Isı pompası kurulumu
-- Sunucu odası ve ticari soğutma
-- Yoğuşma ve drenaj çözümleri
+- Soğutmama veya yetersiz soğutma
+- Motor ve kompresör sesi
+- Termostat ve ısı ayarı sorunları
+- Gaz kaçağı ve gaz dolumu ihtiyacı
+- Su akıtma ve buzlanma
+- Kapı contası ve havalandırma
 
-Evler, ofisler, spor salonları ve sunucu odaları için split ve multi split sistemler kuruyor ve bakımını yapıyoruz ve aynı ünitenin kışın odayı ısıtması için soğutmayı bir ısı pompasıyla eşleştirebiliyoruz.
+Arızanın kaynağını anlatmadan parça değiştirmeyiz. Gazla ilgili işlerde kaçak testi yapmadan dolum önermeyiz.
 
 ## Ne beklenebilir?
 
-Servis, garantinin geçerliliğini korur ve işletme maliyetlerini azaltır. Sizi hatırlamaya bırakmak yerine, zamanı geldiğinde size hatırlatıyoruz.
+Buzdolabınızı yerinde kontrol eder, yapılacak işi ve süreyi söyleriz. Onayınız olmadan işleme başlamayız.

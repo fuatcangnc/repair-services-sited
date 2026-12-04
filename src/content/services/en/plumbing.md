@@ -1,27 +1,28 @@
 ---
-title: "Plumbing"
-description: "Avoid leaks and water damage with plumbing repairs and installations completed right, first time."
-badge: "Plumbing"
-heroTitle: "Plumbing repairs that hold"
-heroText: "Leaks, low pressure, running taps, new bathrooms and kitchen pipework, done properly and signed off."
-icon: "lucide:droplets"
+title: "On-Site Fridge Service"
+description: "A fridge is hard to move. We come to your kitchen, check the unit and repair it where possible."
+badge: "On-site service"
+heroTitle: "Service at your kitchen, not a workshop"
+heroText: "Fridge and freezer checks at your home or business in Kadıköy, İstanbul."
+icon: "lucide:map-pin"
 image: "/repair/service-plumbing.webp"
-duration: "Same day"
+duration: "By appointment"
 order: 2
 ---
-Water finds the easiest path, which is rarely the path you expect. By the time a ceiling stains, the leak may have been running for weeks. We trace the source before we start cutting, using moisture readings and thermal imaging where the pipework is hidden.
+
+A fridge is hard to carry down stairs, and a workshop visit means days without cold storage. We bring the diagnosis to your kitchen and repair the unit where possible.
 
 ## What we do
 
-- Leak detection and repair
-- Taps, valves, stopcocks and overflows
-- Toilets, cisterns and macerators
-- Bathroom and kitchen plumbing installations
-- Water pressure and flow improvements
-- Immersion heaters and unvented cylinders
+- Home and small business visits
+- Fridge and freezer checks
+- Gas, compressor and thermostat tests
+- Door seal and ventilation checks
+- Repair at the unit where possible
+- Clear notes on parts needed
 
-Small jobs get the same care as large ones. A washer, a valve or a full bathroom refit all end the same way: pressure tested, checked for drips, and the work area left dry.
+We cover Kadıköy, İstanbul and nearby areas. We ask what the fridge is doing before the visit, so the first call is useful. If a part is needed, we tell you before ordering.
 
 ## What to expect
 
-For installations we plan the pipework around the room you actually want, not the one that is easiest to plumb. That is the difference between a tidy finish and a row of boxing you did not ask for.
+Clear access to the fridge, power and a little space to work. We leave the area dry and tidy.

@@ -1,28 +1,28 @@
 ---
 urlSlug: "isitma"
-title: "Isıtma"
-description: "Güvenilmez merkezi ısıtmanın sizi ısıtma veya sıcak su olmadan bırakmasına izin vermeyin. 7/24 hizmetinizdeyiz."
-badge: "Isıtma"
-heroTitle: "Isıtma mühendisleri günün her saati görevde"
-heroText: "Kazanlar, radyatörler, yer altı sistemleri ve ısı pompaları. Arızayı teşhis ediyoruz, seçenekleri açıklıyoruz ve ısıtmayı tekrar başlatıyoruz."
-icon: "lucide:flame"
+title: "Gaz kaçağı tespiti"
+description: "Buzdolabı gaz kaçağı şüphesinde dolum değil, önce kaçağın kaynağı aranır; güvenli kontrol yapılır."
+badge: "Gaz kaçağı"
+heroTitle: "Dolumdan önce kaçak kontrolü"
+heroText: "Gaz eksilmişse önce nereden kaçtığı bulunur; kaçak giderilmeden yapılan dolum kalıcı olmaz."
+icon: "lucide:search"
 image: "/repair/service-heating.webp"
-duration: "Aynı gün"
+duration: "Yerinde kontrol"
 order: 1
 ---
-Soğuk bir ev küçük bir rahatsızlık değildir. Bu bir boru patlaması riskidir, sağlık riskidir ve çocuklarınız veya yaşlı bir sakininiz varsa acil bir durumdur. Isıtma mühendislerimiz kombi arızalarını, basınç kayıplarını, arızalı vanaları, soğuk radyatörleri ve artık birbirleriyle konuşmayan kontrolleri kapsar.
+Buzdolabı gazı kapalı bir devrede çalışır. Gaz azalıyorsa bir yerde kaçak veya devrede sorun vardır. Bu yüzden doğrudan dolum yapmak yerine önce kaçak aranır.
 
-## Ne yapıyoruz
+## Kaçak kontrolünde neler yapılır
 
-- Kazan arızaları ve yıllık bakımı
-- Radyatör dengeleme, hava alma ve değiştirme
-- Termostatlar, programlayıcılar ve akıllı kontroller
-- Elektrikle yıkama ve çamur giderme
-- Isı pompası bakımı ve onarımı
-- Ev sahibi gaz güvenlik sertifikaları (CP12)
+- Devre bağlantıları kontrol edilir
+- Basınç ölçülür
+- Kaçak şüphesi olan noktalar incelenir
+- Gerekirse devre test edilir
+- Kaçak bulunursa onarım planlanır
+- Sonrasında gaz dolumu değerlendirilir
 
-Ortak parçaları minibüste taşıyoruz, bu nedenle çoğu ısıtma arızası ilk ziyarette gideriliyor. Bir parçanın sipariş edilmesi gerektiğinde, sizi geri arama sözü değil, mühendis ayrılmadan önce tarihli bir zaman aralığı alırsınız.
+Gaz kokusu veya kaçak şüphesi varsa buzdolabını zorlamayın. Fişten çekip servis çağırın.
 
 ## Ne beklenebilir?
 
-Kazan ekonomik açıdan tamir edilemeyecek durumdaysa, tek bir al ya da bırak fiyatı yerine, seçeneklerin yan yana sıralandığı yazılı olarak aynı gün yazılı olarak değiştirme teklifi veriyoruz.
+Kaçağın yerini ve yapılacak işi anlatırız. Güvenli olmayan bir işlemi yapmayız.

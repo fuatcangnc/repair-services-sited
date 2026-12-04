@@ -1,28 +1,28 @@
 ---
 urlSlug: "cati-kaplama"
-title: "Çatı kaplama"
-description: "NFRC onaylı çatı ustaları tarafından tamamlanan çatı onarımları ve kurulumları ile sızıntıları ve yapısal hasarları önleyin."
-badge: "Çatı kaplama"
-heroTitle: "Tavan lekelerinden önce çatı onarımı"
-heroText: "Sızıntılar, kaymış kiremitler, düz çatılar, oluklar ve fırtına hasarları su geçirmez hale getirildi ve fotoğraflarla belgelendi."
-icon: "lucide:home"
+title: "Acil buzdolabı servisi"
+description: "Buzdolabı aniden durduysa veya gıda bozulma riski varsa önce güvenli kontrol, sonra yerinde servis planlanır."
+badge: "Acil servis"
+heroTitle: "Aniden duran buzdolabına öncelik"
+heroText: "Buzdolabı çalışmıyorsa fiş, priz ve sigorta kontrol edilir; sorun devam ediyorsa yerinde servis planlanır."
+icon: "lucide:alert-circle"
 image: "/repair/service-roofing.webp"
-duration: "1 saat içinde"
+duration: "Öncelikli"
 order: 6
 ---
-Çatı işi iki kez satılması en kolay ticarettir. Bir tüp dolgu macunu bir kış boyunca sızıntıyı durduracak ve bir sonraki kış başarısız olacak, bu sırada kirişler ıslanacaktır. Giriş noktasını buluyoruz, fotoğrafını çekiyoruz ve sebebini onarıyoruz.
+Buzdolabı aniden durduğunda yiyecekler kısa sürede bozulmaya başlar. Panik yapmadan önce basit kontroller yapılabilir; ancak elektrik veya gazla ilgili şüphe varsa zorlamayın.
 
-## Ne yaptık
+## İlk yapılacaklar
 
-- Sızıntı takibi ve onarımı
-- Kaymış ve kırılmış fayanslar
-- Düz çatı onarımı ve değiştirilmesi
-- Baca yenileme ve kurşun işleri
-- Oluk temizliği, onarımı ve değiştirilmesi
-- Fırtına hasarı ve acil durum güvenliği
+- Fişin takılı olduğunu kontrol edin
+- Prizde başka bir cihaz çalışıyor mu bakın
+- Sigorta ve şalteri kontrol edin
+- Buzdolabını gereksiz açıp kapatmayın
+- Kapıyı kapalı tutun
+- Sorun devam ediyorsa servis çağırın
 
-Fırtına hasarları için önce çatıyı güvenli hale getiriyoruz ve daha sonra kalıcı onarım konusunda anlaşıyoruz, böylece gün ışığında düzgün bir şekilde yapılabilecek bir iş için acil durum ücretlerini ödememiş oluyorsunuz.
+Elektrik kaçağı, yanık kokusu veya gaz şüphesi varsa buzdolabına müdahale etmeyin. Fişten çekip servis desteği alın.
 
 ## Ne beklenebilir?
 
-Düz çatılar, kurşun işleri, vadiler ve baca kenarlarının tamamı kapsanmaktadır ve yapılan işe ilişkin yazılı bir garanti vermekteyiz.
+Durumu telefonda dinler, gerekliyse yerinde kontrol için randevu planlarız.

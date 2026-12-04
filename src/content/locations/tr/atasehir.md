@@ -1,16 +1,24 @@
 ---
-title: "Services in Ataşehir"
-description: "Services for customers in Ataşehir, İstanbul."
+title: "Ataşehir'de Buzdolabı Tamiri"
+description: "Ataşehir, İstanbul'da buzdolabı tamiri ve gaz dolumu."
 place: "Ataşehir"
-tldr: "We serve Ataşehir, İstanbul."
+tldr: "Ataşehir'de buzdolabı arızalarını yerinde çözeriz."
 order: 2
 areaType: ilce
 parent: "İstanbul"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Ataşehir?"
-    answer: "We serve customers in Ataşehir, İstanbul."
+  - question: "Ataşehir'de buzdolabı tamiri yapıyor musunuz?"
+    answer: "Evet, Ataşehir'de buzdolabı tamiri ve gaz dolumu için adresinize geliyoruz."
+  - question: "Kozyatağı'nda gaz dolumu yerinde yapılır mı?"
+    answer: "Kozyatağı ve Ataşehir'in diğer mahallelerinde gaz dolumu için yerinde kontrol yapıyoruz."
 ---
 
-This page is a draft for Ataşehir, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Soğuk Usta, Ataşehir'de buzdolabı tamiri ve gaz dolumu için çalışır. İlçedeki ev, ofis ve kafelerde gaz, kompresör ve termostat kaynaklı soğutma sorunlarına yerinde bakarız.
+
+Kozyatağı Metro İstasyonu çevresindeki sokaklarda ve Ataşehir Belediyesi'ne yakın mahallelerde randevuyla geliriz. Kadıköy'den D100 karayolunu izleyen ekip, Kozyatağı sapağını geçince Ataşehir merkezine döner.
+
+İlçedeki plaza ofisleri, kafeler ve apartman yönetimlerinin soğutucu dolapları için de tamir ve gaz dolumu yapıyoruz. Ataşehir esnafı ve site yönetimleriyle çalışırız.
+
+Buzdolabınız soğutmuyorsa ya da gaz kaçağı şüphesi varsa Ataşehir'de bize ulaşın; yerinde bakalım.

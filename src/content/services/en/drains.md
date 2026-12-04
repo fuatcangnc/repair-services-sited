@@ -1,27 +1,28 @@
 ---
-title: "Drains"
-description: "Blocked drains? Toilet overflowing? Avoid disruption and costly repairs with drain repairs by experienced drainage engineers."
-badge: "Drains"
-heroTitle: "Blocked drains cleared, causes fixed"
-heroText: "CCTV surveys, high-pressure jetting and patch repairs, with the footage to show what actually caused the blockage."
-icon: "lucide:waves"
+title: "Cooling Failure Diagnosis"
+description: "Fridge runs but the food is warm? We check airflow, controls, fan, compressor and gas pressure before any repair."
+badge: "Cooling diagnosis"
+heroTitle: "Why the fridge stopped cooling"
+heroText: "A clear diagnosis of airflow, thermostat, fan, compressor and refrigerant faults."
+icon: "lucide:gauge"
 image: "/repair/service-drains.webp"
-duration: "Within 1 hour"
+duration: "On-site visit"
 order: 4
 ---
-A blocked drain is rarely just a blockage. Fat, roots, a collapsed joint or a bad fall in the pipe all look the same from the outside, and all need a different fix. We survey the line with CCTV before we jet it, so you pay for the right repair rather than a repeat visit.
+
+The light is on. The fridge is running. The milk is warm. A cooling failure can come from a blocked vent, a tired door seal, a fan, a thermostat, a compressor or a gas leak. They look the same from the outside.
 
 ## What we do
 
-- Blocked toilets, sinks, baths and external drains
-- High-pressure jetting
-- CCTV drain surveys with footage
-- Root removal
-- Patch lining and localised repairs
-- Soakaway and septic tank work
+- Not cooling diagnosis
+- Freezer works, fridge warm
+- Fan and airflow checks
+- Thermostat and sensor tests
+- Compressor start tests
+- Gas pressure checks
 
-Where the blockage is in a shared or public sewer, we tell you who owns it and deal with the water company on your behalf where we can.
+We start with the simple causes: settings, door seal, blocked vents and ice. Then we test the electrical and gas parts. No guess parts.
 
 ## What to expect
 
-For recurring problems we provide the survey footage and a written report you can send to a landlord, insurer or managing agent.
+We tell you what is working and what is not before replacing anything. If the repair is not worth it, we say so.
