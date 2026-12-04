@@ -1,16 +1,20 @@
 ---
-title: "Services in Esenyurt"
-description: "Services for customers in Esenyurt, İstanbul."
+title: "Esenyurt'ta Buzdolabı Tamiri"
+description: "Esenyurt'ta buzdolabı tamiri ve kaçak tespiti. BuzDoktor, Kadıköy'den adrese gelir."
 place: "Esenyurt"
-tldr: "We serve Esenyurt, İstanbul."
+tldr: "Esenyurt'ta buzdolabı tamiri ve kaçak tespiti yapıyoruz."
 order: 17
 areaType: ilce
 parent: "İstanbul"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Esenyurt?"
-    answer: "We serve customers in Esenyurt, İstanbul."
+  - question: "Esenyurt'ta site içindeki daireye geliyor musunuz?"
+    answer: "Evet. Esenyurt'ta site ve apartman dairelerine randevu ile gelip buzdolabını yerinde kontrol ediyoruz."
+  - question: "Esenyurt'ta buzdolabı kaçağı nasıl anlaşılır?"
+    answer: "Soğutma düşer, motor sürekli çalışır. Esenyurt'ta adrese gelip gaz ve elektrik hattını ölçerek kaçağı buluyoruz."
 ---
 
-This page is a draft for Esenyurt, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Esenyurt'ta yeni siteler ve yüksek bloklar çok; buzdolabı arızası genelde soğutmanın durması ya da alt bölümün buz tutmasıyla fark edilir. Kadıköy'deki atölyemizden yola çıkıp adrese geliyoruz; arızayı yerinde bakıyor, kaçak tespiti yapıyoruz.
+
+Esenyurt Meydan'dan E-5'e çıkıp Beylikdüzü yönüne ilerliyoruz; site ve apartmanlara bu güzergâhtan ulaşıyoruz. Esenyurt'taki site yönetimleri, apartman görevlileri ve esnafla randevu üzerinden çalışıyoruz.

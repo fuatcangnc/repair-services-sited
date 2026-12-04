@@ -1,16 +1,26 @@
 ---
-title: "Services in Atakum"
-description: "Services for customers in Atakum, Samsun."
+title: "Atakum'da Buzdolabı Tamiri"
+description: "Atakum, Samsun'daki müşteriler için buzdolabı tamiri ve kaçak tespiti."
 place: "Atakum"
-tldr: "We serve Atakum, Samsun."
+tldr: "Atakum'dan gelen buzdolabı arızalarına BuzDoktor çözümü."
 order: 43
 areaType: ilce
 parent: "Samsun"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Atakum?"
-    answer: "We serve customers in Atakum, Samsun."
+  - question: "Atakum'da buzdolabı tamiri yapıyor musunuz?"
+    answer: "Atakum'dan gelen buzdolabı tamiri taleplerini randevu ile planlıyor, arızayı yerinde değerlendiriyoruz."
+  - question: "Atakum'da kaçak tespiti ne kadar sürer?"
+    answer: "Atakum'daki müşterilerimize süre yerine adım anlatıyoruz: belirti dinleme, cihazla kaçak tespiti, ardından onarım planı."
+  - question: "Atakum'dan Kadıköy'e nasıl gelinir?"
+    answer: "Atakum'dan Samsun istikametine, oradan şehirlerarası otobüsle İstanbul'a; Kadıköy'e ulaşım için adresi bizden teyit edin."
 ---
 
-This page is a draft for Atakum, Samsun. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Atakum, Samsun'un sahil ilçesi; Atatürk Bulvarı boyunca uzanan siteler ve öğrenci evleri buzdolabını yoğun kullanıyor. BuzDoktor olarak Atakum'dan gelen buzdolabı tamiri ve kaçak tespiti taleplerini randevu ile karşılıyoruz.
+
+**Ne yapıyoruz?** Buzdolabı tamiri ve kaçak tespiti. Dolap soğutmuyor, dondurucu eriyor ya da motor sürekli devrede kalıyorsa önce arızanın kaynağını arıyoruz; kaçak şüphesinde tespiti ayrı yapıyoruz.
+
+**Yol tarifi:** Atakum sahilinden Atatürk Bulvarı'nı Samsun merkez yönüne izleyin; Ondokuz Mayıs Üniversitesi kampüsü hattı üzerinden şehirlerarası terminale ulaşılır. Otobüsle İstanbul'a, oradan Kadıköy'e geçilir.
+
+**Yerel çevre:** Atakum'daki site yönetimleri, öğrenci yurtları, kafeler ve marketlerle iletişimdeyiz; arıza bildirimleri çoğu zaman yönetim üzerinden geliyor. Atakum'da buzdolabı tamiri veya kaçak tespiti için bize yazın.

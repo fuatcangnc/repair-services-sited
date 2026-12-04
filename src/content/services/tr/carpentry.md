@@ -1,28 +1,33 @@
 ---
 urlSlug: "marangozluk"
-title: "Marangozluk"
-description: "Londra'nın önde gelen marangozları tarafından tamamlanan onarım ve kurulumlarla evinizin en iyi şekilde görünmesini sağlayın."
-badge: "Marangozluk"
-heroTitle: "Odaya uygun marangozluk"
-heroText: "Kapılar, zeminler, merdiven parçaları, hazır raflar ve özel doğramalar, iki kez ölçülüp bir kez takıldı."
-icon: "lucide:hammer"
+title: "Kompresör arızası"
+description: "Kompresör çalışmıyor, sürekli çalışıyor veya ses yapıyorsa neden röle, voltaj veya gaz kaçağı olabilir."
+badge: "Kompresör"
+heroTitle: "Kompresör her zaman suçlu değil"
+heroText: "Kompresör belirtisi veren arızada önce röle, voltaj ve kaçak kontrol edilir. Parça değişimi en son adımdır."
+icon: "lucide:circle-dot"
 image: "/repair/service-carpentry.webp"
-duration: "Rezerve edilen slot"
+duration: "Kontrol sonrası"
 order: 5
 ---
-Marangozluk şikayetlerinin çoğu aslında şikayetleri ölçüyor. Yapışan bir kapı, görünür kenarı olan bir zemin, sarkan bir raf: bunların hepsi kontrol edilmek yerine varsayılan bir boyuttan geliyor. Sahada, odanın içinde, gerçek duvarlara göre ölçüm yapıyoruz.
+Kompresör buzdolabının kalbi gibi çalışır ama her soğutmama kompresör arızası değildir. Röle, kart, voltaj düşüklüğü veya gaz kaçağı da aynı sonucu verir.
+
+## Belirtiler
+
+- Kompresör hiç devreye girmiyor
+- Devreye girip hemen çıkıyor
+- Sürekli çalışıyor ama soğutma yok
+- Aşırı ısınma veya yanık kokusu
+- Düzensiz ses ve titreşim
 
 ## Ne yapıyoruz
 
-- İç ve dış kapılar
-- Kapı kaplamaları ve arşitravlar
-- Laminat, mühendislik ve masif döşeme
-- Merdiven parçaları, miller ve korkuluklar
-- Gömme dolaplar ve gömme raflar
-- Süpürgelik, arşitrav ve döşeme
+- Kompresör beslemesini ve röleyi kontrol etme
+- Sargı ve akım kontrolü
+- Kaçak şüphesinde gaz devresi kontrolü
+- Termostat ve kart sinyalini ayırma
+- Onarım mı değişim mi olduğunu açıklama
 
-Tek bir yapışkan kapıdan komple gömme dolaplara kadar her şeyi üstleniyoruz ve son %5 için geri gelme sözü vermek yerine işi yerinde bitiriyoruz.
+## Ne beklenebilir
 
-## Ne beklenebilir?
-
-Çalışmanın eski bir binaya dokunduğu durumlarda, farkı gizlemek için tüm parçayı değiştirmek yerine profilleri ve pervazları eşleştiriyoruz.
+Kompresör değişimi gerekiyorsa, kaçağın da olup olmadığı bilinmelidir. Kaçak varken yapılan değişim kalıcı olmaz. BuzDoktor, Kadıköy'de buzdolabı tamiri ve kaçak tespiti yapar.

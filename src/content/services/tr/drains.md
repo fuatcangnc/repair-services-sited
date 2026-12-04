@@ -1,28 +1,33 @@
 ---
 urlSlug: "kanalizasyonlar"
-title: "Kanalizasyonlar"
-description: "Kanalizasyonlar tıkalı mı? Tuvalet taşıyor mu? Deneyimli drenaj mühendisleri tarafından yapılan drenaj onarımları ile aksamaları ve maliyetli onarımları önleyin."
-badge: "Kanalizasyonlar"
-heroTitle: "Tıkalı giderler temizlendi, nedenleri düzeltildi"
-heroText: "Tıkanmaya gerçekte neyin sebep olduğunu gösteren görüntülerle birlikte CCTV araştırmaları, yüksek basınçlı püskürtme ve yama onarımları."
-icon: "lucide:waves"
+title: "Termostat ve sensör arızası"
+description: "Buzdolabı çok soğutuyor, hiç durmuyor veya derece tutmuyorsa termostat ve sensör kontrol edilmelidir."
+badge: "Termostat"
+heroTitle: "Derece tutmuyorsa ayar değil, kontrol gerekir"
+heroText: "Termostat ve sensörler, buzdolabının ne zaman çalışacağını belirler. Yanlış okuma, soğutmayı da durdurur."
+icon: "lucide:sliders-horizontal"
 image: "/repair/service-drains.webp"
-duration: "1 saat içinde"
+duration: "Arıza tespiti sonrası"
 order: 4
 ---
-Tıkalı bir drenaj nadiren sadece bir tıkanıklıktır. Yağ, kökler, çökmüş bir eklem veya borudaki kötü bir düşüş, hepsi dışarıdan aynı görünür ve hepsinin farklı bir düzeltmeye ihtiyacı vardır. Hattı, uçmadan önce CCTV ile inceliyoruz, böylece tekrar ziyaret etmek yerine doğru onarım için ödeme yaparsınız.
+Buzdolabının sürekli çalışması veya hiç durmaması, her zaman soğutma sisteminin arızası değildir. Termostat, sensör veya kart yanlış sıcaklık okuyor olabilir.
+
+## Belirtiler
+
+- Buzdolabı hiç durmuyor
+- Çok soğutup sebzeleri donduruyor
+- Derece ayarına rağmen tepki vermiyor
+- Dijital göstergede hata veya yanlış değer
+- Soğutma bölmesi ile dondurucu farklı davranıyor
 
 ## Ne yapıyoruz
 
-- Tıkanmış tuvaletler, lavabolar, banyolar ve dış kanalizasyonlar
-- Yüksek basınçlı püskürtme
-- Görüntülerle birlikte CCTV drenaj araştırmaları
-- Kök kaldırma
-- Yama astarı ve lokal onarımlar
-- Su tahliyesi ve fosseptik çalışmaları
+- Termostat ve sensör okuması
+- Kapı ve conta kaynaklı ısı kaybı kontrolü
+- Kart sinyali kontrolü
+- Sensör veya termostat değişimi gerekip gerekmediğini ayırma
+- Onarım sonrası sıcaklık kontrolü
 
-Tıkanıklığın ortak veya halka açık bir kanalizasyonda olması durumunda, bunun sahibinin kim olduğunu size söyleriz ve elimizden geldiğince sizin adınıza su şirketiyle anlaşırız.
+## Ne beklenebilir
 
-## Ne beklenebilir?
-
-Tekrarlanan sorunlar için, ev sahibine, sigortacıya veya yönetici acenteye gönderebileceğiniz anket görüntülerini ve yazılı bir raporu sağlıyoruz.
+Her derece sorunu parça değişimi değildir. Bazen kapı contası veya hava akışı yüzünden cihaz yanlış ölçüm yapar. Önce neden bulunur. BuzDoktor, Kadıköy'de buzdolabı tamiri yapar.

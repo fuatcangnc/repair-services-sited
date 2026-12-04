@@ -1,31 +1,31 @@
 {
   "meta": {
-    "title": "Meridian Plumbers | Plumbing, Heating & Electrical Repairs in London",
-    "description": "London's repair and maintenance team for heating, plumbing, electrics, drains, carpentry, roofing and more. One-hour emergency response, 24/7, all trades under one roof.",
+    "title": "BuzDoktor | Fridge Repair & Leak Detection in Kadıköy, Istanbul",
+    "description": "BuzDoktor fixes fridge faults in Kadıköy, Istanbul. Fridge repair and leak detection for homes, shops and offices. Call to book a visit.",
     "locale": "en_GB"
   },
   "topbar": {
-    "notice": "24hrs & emergencies",
-    "hours": "Open 24 hours, 7 days a week"
+    "notice": "Fridge problems? Call us",
+    "hours": "Open 7 days a week"
   },
   "nav": {
-    "emergency": "Emergency Repairs",
-    "repairs": "Repairs & Installations",
-    "renovations": "Renovations",
-    "landlords": "Landlords",
-    "commercial": "Commercial",
+    "emergency": "Emergency Call-Out",
+    "repairs": "Fridge Repair",
+    "renovations": "Leak Detection",
+    "landlords": "For Homes",
+    "commercial": "For Shops & Offices",
     "about": "About us",
-    "allTrades": "All Trades",
+    "allTrades": "All Services",
     "openMenu": "Open menu",
     "primary": "Primary"
   },
   "promo": {
-    "strong": "10% off bathroom installations.",
-    "text": "Book your bathroom refit before the end of the month"
+    "strong": "Fridge not cooling?",
+    "text": "Book a visit and we'll find the fault"
   },
   "actions": {
     "call": "Call us",
-    "booking": "Request a booking",
+    "booking": "Request a visit",
     "viewServices": "View all our services",
     "readArticle": "Read Article",
     "viewAllArticles": "View all articles",
@@ -36,47 +36,47 @@
     "whatsapp": "WhatsApp"
   },
   "hero": {
-    "title": "Meridian Plumbers.\nBuilt for London.",
-    "text": "Heating, plumbing, electrics, drainage, carpentry, roofing and more.",
+    "title": "BuzDoktor.\nFridge repair in Istanbul.",
+    "text": "Fridge repair and leak detection for homes and businesses in Kadıköy.",
     "image": "/repair/hero-desktop.webp",
     "mobileImage": "/repair/hero-mobile.webp",
-    "formLabel": "I need help with",
-    "formValue": "air conditioning",
-    "formCta": "Request a booking",
+    "formLabel": "What's wrong with your fridge?",
+    "formValue": "Not cooling",
+    "formCta": "Request a visit",
     "features": [
       {
-        "label": "1hr Response Time*"
+        "label": "Fridge Repair"
       },
       {
-        "label": "24/7 Availability"
+        "label": "Leak Detection"
       },
       {
-        "label": "Over 45 Years' Experience"
+        "label": "Kadıköy, İstanbul"
       },
       {
-        "label": "All Trades, Under One Roof"
+        "label": "7 Days a Week"
       }
     ]
   },
   "services": {
-    "label": "OUR TRADES",
-    "title": "Local experts for every home service",
-    "intro": "One team for the jobs a home throws at you, from a dripping tap to a full rewire.",
+    "label": "OUR SERVICES",
+    "title": "Fridge repair and leak detection",
+    "intro": "Two things we do: get your fridge cooling again, and find the leak behind the fault.",
     "explore": "Explore",
-    "empty": "Can't see the service you're looking for?",
+    "empty": "Not sure which one you need?",
     "emptyCta": "View all our services",
     "badge": "Service",
     "whatWeDo": "What we do",
     "whatToExpect": "What to expect",
     "bookTitle": "Book a visit",
-    "bookText": "Tell us what is going on and we will confirm an engineer, usually within the hour."
+    "bookText": "Tell us what the fridge is doing and we'll confirm a time that suits you."
   },
   "emergency": {
-    "title": "Got an emergency? We're available\n24/7",
-    "text": "We aim to arrive within 1 hour in an emergency. Call now to",
-    "textStrong": "book in minutes.",
+    "title": "Fridge broken? Call us\n7 days a week",
+    "text": "Tell us the fault and we'll arrange a visit. Call now to",
+    "textStrong": "book a repair.",
     "image": "/repair/cta-van.webp",
-    "imageAlt": "A Meridian van on a London street at night"
+    "imageAlt": "A BuzDoktor engineer at a fridge"
   },
   "testimonials": {
     "label": "REVIEWS",
@@ -123,134 +123,134 @@
     ]
   },
   "stats": {
-    "title": "Our numbers speak for themselves...",
+    "title": "How we work",
     "items": [
       {
-        "value": "85%",
-        "text": "First-time fix rate. We aim to resolve all repairs on the same day.",
+        "value": "2",
+        "text": "Core services: fridge repair and leak detection.",
         "image": "/repair/stats-tools.webp"
       },
       {
-        "value": "100K+",
-        "text": "Jobs completed across London each year.",
+        "value": "7",
+        "text": "Days a week we answer the phone.",
         "image": "/repair/stats-van.webp"
       },
       {
-        "value": "230+",
-        "text": "Tradespeople stationed across all 32 London boroughs.",
+        "value": "4",
+        "text": "Steps: call, diagnose, repair, check.",
         "image": "/repair/stats-engineer.webp"
       }
     ],
     "accreditations": [
       {
-        "name": "NICEIC",
-        "note": "Approved\nContractor"
+        "name": "Fridge Repair",
+        "note": "Cooling\nfaults"
       },
       {
-        "name": "Gas Safe",
-        "note": "Registered"
+        "name": "Leak Detection",
+        "note": "Finding\nleaks"
       },
       {
-        "name": "SafeContractor",
-        "note": "Approved"
+        "name": "Diagnosis",
+        "note": "On-site\ncheck"
       },
       {
-        "name": "CHAS",
-        "note": "Accredited"
+        "name": "Repair",
+        "note": "Fix and\nre-test"
       },
       {
-        "name": "NFRC",
-        "note": "Leading roofing excellence"
+        "name": "Home Visits",
+        "note": "Kadıköy\nand nearby"
       },
       {
-        "name": "FMB",
-        "note": "Master Builders"
+        "name": "Shops & Offices",
+        "note": "Business\nvisits"
       }
     ]
   },
   "locations": {
-    "wordmark": "Built for\nLondon",
+    "wordmark": "Kadıköy,\nİstanbul",
     "title": "Areas we serve",
-    "text": "Ready to get started? Enter your postcode or",
-    "linkLabel": "view all locations",
+    "text": "Ready to book? Enter your address or",
+    "linkLabel": "view all areas",
     "linkHref": "/locations/",
-    "placeholder": "Enter your postcode",
+    "placeholder": "Enter your address",
     "cta": "Search",
     "image": "/repair/london-van.webp",
-    "imageAlt": "Meridian van and London skyline",
+    "imageAlt": "BuzDoktor van in Kadıköy, Istanbul",
     "badge": "Service areas",
-    "intro": "We cover every London borough, with engineers stationed across the city. Pick your area for local response times, directions and the repairs we do most there.",
+    "intro": "We work in Kadıköy, Istanbul and the nearby districts. Pick your area for details and the fridge repairs we do most there.",
     "areas": "Service areas",
     "servicesIn": "Services we offer in {place}",
     "whereWeOffer": "Where we offer {service}",
     "faq": "Frequently asked questions",
     "directions": "Directions & local details",
     "all": "View all areas",
-    "postcode": "Enter your postcode",
+    "postcode": "Enter your address",
     "search": "Search",
-    "bandTitle": "Serving all 32 London boroughs"
+    "bandTitle": "Serving Kadıköy, Istanbul and nearby"
   },
   "why": {
-    "eyebrow": "WHY LONDON CHOOSES US",
-    "title": "We're here for you when you need us",
+    "eyebrow": "WHY CHOOSE BUZDOKTOR",
+    "title": "We're here for your fridge",
     "items": [
       {
-        "title": "24/7 Availability",
-        "text": "We're here, any time, day or night, ready to answer your call.",
+        "title": "Fridge Repair",
+        "text": "Fridges that stop cooling, run too long or make noise.",
         "image": "/repair/why-247.webp"
       },
       {
-        "title": "1-Hour Response",
-        "text": "With 230+ vans across London, we act quickly when it matters most.",
+        "title": "Leak Detection",
+        "text": "We find where the leak is before we start the repair.",
         "image": "/repair/why-response.webp"
       },
       {
-        "title": "Over 45 Years' Experience",
-        "text": "For over 45 years we've helped customers, delivering services they can rely on.",
+        "title": "Clear Diagnosis",
+        "text": "We tell you what the fault is and what needs doing.",
         "image": "/repair/why-experience.webp"
       },
       {
-        "title": "Same Prices, 7 Days a Week",
-        "text": "Rates to suit your schedule. No hidden costs or surcharges.",
+        "title": "7 Days a Week",
+        "text": "Call any day and we'll arrange a visit that suits you.",
         "image": "/repair/why-prices.webp"
       }
     ]
   },
   "offer": {
-    "title": "10% off bathroom installations",
-    "text": "Get your dream bathroom installed before the end of the month with 10% off installations. Limited time only.",
-    "note": "T&C's apply.",
-    "cta": "FIND OUT MORE",
+    "title": "Fridge not cooling?",
+    "text": "Don't wait for the food to spoil. Tell us the fault and book a visit.",
+    "note": "Kadıköy, İstanbul.",
+    "cta": "BOOK A VISIT",
     "badgeTop": "GET",
-    "badgeBig": "10%",
-    "badgeBottom": "OFF",
+    "badgeBig": "FIXED",
+    "badgeBottom": "FAST",
     "image": "/repair/offer-bathroom.webp",
-    "imageAlt": "A newly installed bathroom with a freestanding bath"
+    "imageAlt": "A fridge being repaired"
   },
   "blog": {
-    "title": "Latest news and updates",
-    "text": "Looking for advice? Read our helpful property maintenance hints and tips, and keep up to date with Meridian Plumbers.",
+    "title": "Fridge advice and updates",
+    "text": "Looking for advice? Read our hints on keeping your fridge running, and keep up to date with BuzDoktor.",
     "cta": "View all articles",
     "read": "Read Article",
     "readTime": "min read",
     "empty": "No articles yet."
   },
   "finalCta": {
-    "title": "We're here to help, 24/7",
-    "text": "With over 45 years' experience, you can trust us to get the job done. Call now to",
-    "textStrong": "book a service in minutes.",
+    "title": "We're here to help",
+    "text": "Fridge repair and leak detection in Kadıköy. Call now to",
+    "textStrong": "book a visit.",
     "image": "/repair/cta-help.webp",
-    "imageAlt": "A Meridian customer service advisor taking a call"
+    "imageAlt": "A BuzDoktor advisor taking a call"
   },
   "contact": {
     "label": "CONTACT",
-    "title": "Book an engineer",
-    "intro": "Tell us what is going on. We answer the phone 24 hours a day and usually confirm a visit within the hour.",
+    "title": "Book a fridge repair",
+    "intro": "Tell us what the fridge is doing. We answer the phone 7 days a week and confirm a visit that suits you.",
     "form": {
       "name": "Your name",
       "phone": "Phone number",
       "email": "Email address",
-      "postcode": "Postcode",
+      "postcode": "Address",
       "service": "What do you need help with?",
       "message": "Tell us a little more",
       "submit": "Send request",
@@ -259,81 +259,81 @@
     "details": [
       {
         "label": "Phone",
-        "value": "020 7946 0958"
+        "value": "Call us to book"
       },
       {
         "label": "Email",
-        "value": "hello@meridianplumbers.co.uk"
+        "value": "Send a request with the form"
       },
       {
         "label": "Office",
-        "value": "12 Vauxhall Bridge Road, London SW1V 1AA"
+        "value": "Kadıköy, İstanbul"
       },
       {
         "label": "Hours",
-        "value": "24 hours a day, 7 days a week"
+        "value": "7 days a week"
       }
     ]
   },
   "about": {
     "label": "ABOUT US",
-    "title": "Four decades of fixing London",
-    "intro": "We started with one van and a phone book. Today 230+ engineers cover every borough, and the promise has not changed: turn up when we say we will, fix it properly, and leave the place clean.",
+    "title": "Fridge repair in Kadıköy, done right",
+    "intro": "BuzDoktor is a fridge repair service in Kadıköy, İstanbul. We come to your home or shop, find the fault, tell you what it takes to fix it, and do the work on the spot where we can.",
     "image": "/repair/why-247.webp",
-    "imageAlt": "A Meridian engineer arriving for a call-out",
+    "imageAlt": "A BuzDoktor technician arriving for a call-out",
     "values": [
       {
-        "title": "One team, every trade",
-        "text": "Plumbing, heating, electrics, drainage, carpentry, roofing and building under one roof, so nobody is left chasing three companies for one job."
+        "title": "Fridge work only",
+        "text": "We do buzdolabı tamiri and kaçak tespiti, nothing else. One trade, done properly, instead of a van full of everything."
       },
       {
-        "title": "Quoted before we start",
-        "text": "You get the price on the phone and the same price on the invoice. No call-out surprises, no weekend surcharge."
+        "title": "Told before we start",
+        "text": "We explain what is wrong and what the repair involves before we touch anything, so there are no surprises at the end."
       },
       {
         "title": "Clean, tidy, respectful",
-        "text": "Dust sheets down, shoes off, rubbish taken away. Our engineers work in homes with children, pets and shift workers every day."
+        "text": "Dust sheets down, shoes off, old parts and packaging taken away. We work in family kitchens and busy shops every day."
       }
     ],
     "numbers": [
       {
-        "value": "1979",
-        "text": "The year the first van hit the road"
+        "value": "7",
+        "text": "Days a week we take calls"
       },
       {
-        "value": "230+",
-        "text": "Engineers across 32 boroughs"
+        "value": "2",
+        "text": "Services: fridge repair and leak detection"
       },
       {
-        "value": "100K+",
-        "text": "Jobs completed every year"
+        "value": "4",
+        "text": "Steps from your call to a cold fridge"
       },
       {
-        "value": "4.9",
-        "text": "Average rating from our customers"
+        "value": "1",
+        "text": "Visit to diagnose the fault"
       }
     ]
   },
   "pages": {
     "services": {
       "label": "OUR SERVICES",
-      "title": "All trades, under one roof",
-      "intro": "Every service is delivered by our own engineers, not subcontractors. Pick a trade to see what is covered, what it costs and how quickly we can get to you."
+      "title": "Fridge repair and leak detection",
+      "intro": "Two services, done by our own technicians. Pick one to see what is covered, how a visit works and what we check first."
     },
     "blog": {
       "label": "NEWS",
       "title": "News and updates",
-      "intro": "Property maintenance advice from the people who do the work."
+      "intro": "Fridge care advice from the people who do the work."
     },
     "about": {
       "label": "ABOUT US",
-      "title": "About Meridian Plumbers",
-      "intro": "A London repair company built on turning up on time."
+      "title": "About BuzDoktor",
+      "intro": "A Kadıköy fridge repair service built on turning up when we say we will."
     },
     "contact": {
       "label": "CONTACT",
       "title": "Contact us",
-      "intro": "Call, email or send the form and we will come back to you within the hour."
+      "intro": "Call, message or send the form and we will come back to you with a time for the visit."
     },
     "search": {
       "label": "SEARCH",
@@ -343,40 +343,40 @@
     "locations": {
       "label": "SERVICE AREAS",
       "title": "Areas we serve",
-      "intro": "Local engineers, local knowledge."
+      "intro": "Kadıköy and the streets around it."
     }
   },
   "footer": {
     "newsletterTitle": "Sign up to get the latest news, updates and special offers",
     "emailPlaceholder": "Email address",
     "subscribe": "Subscribe",
-    "address": "Meridian Plumbers Limited\nMeridian House\n1 Sail Street\nLondon",
+    "address": "BuzDoktor\nKadıköy\nİstanbul",
     "columns": [
       {
         "title": "Emergency Repairs",
         "links": [
           {
-            "label": "Emergency Plumber Service",
+            "label": "Emergency Fridge Repair",
             "href": "/services/plumbing/"
           },
           {
-            "label": "Drainage Emergency Services",
+            "label": "Fridge Not Cooling",
             "href": "/services/drains/"
           },
           {
-            "label": "Emergency Boiler Repairs",
+            "label": "Fridge Leaking Water",
             "href": "/services/heating/"
           },
           {
-            "label": "Emergency Heating Engineers",
+            "label": "Gas Leak Detection",
             "href": "/services/heating/"
           },
           {
-            "label": "Emergency Roofing Repairs",
+            "label": "Same-Day Call-Out",
             "href": "/services/roofing/"
           },
           {
-            "label": "Emergency Services",
+            "label": "All Services",
             "href": "/services/"
           }
         ]
@@ -385,47 +385,47 @@
         "title": "Our Services",
         "links": [
           {
-            "label": "Plumbing",
+            "label": "Fridge Repair",
             "href": "/services/plumbing/"
           },
           {
-            "label": "Heating",
+            "label": "Leak Detection",
             "href": "/services/heating/"
           },
           {
-            "label": "Electrics",
+            "label": "Compressor Repair",
             "href": "/services/electrics/"
           },
           {
-            "label": "Drainage",
+            "label": "Gas Refill",
             "href": "/services/drains/"
           },
           {
-            "label": "Carpentry",
+            "label": "Thermostat Repair",
             "href": "/services/carpentry/"
           },
           {
-            "label": "Roofing",
+            "label": "Door Seal Replacement",
             "href": "/services/roofing/"
           },
           {
-            "label": "Appliances",
+            "label": "Frost Build-Up",
             "href": "/services/appliances/"
           },
           {
-            "label": "Air Conditioning",
+            "label": "No-Frost Repair",
             "href": "/services/air-conditioning/"
           },
           {
-            "label": "Building",
+            "label": "Water Leak",
             "href": "/services/building/"
           },
           {
-            "label": "Handyman",
+            "label": "Gas Leak",
             "href": "/services/handyman/"
           },
           {
-            "label": "Pest Control",
+            "label": "Fault Diagnosis",
             "href": "/services/pest-control/"
           }
         ]
@@ -446,11 +446,11 @@
             "href": "/blog/"
           },
           {
-            "label": "Careers",
+            "label": "How a Visit Works",
             "href": "/about/"
           },
           {
-            "label": "Rates",
+            "label": "Service Details",
             "href": "/contact/"
           },
           {
@@ -462,419 +462,419 @@
             "href": "/locations/"
           },
           {
-            "label": "Landlord Services",
+            "label": "Home Appliance Care",
             "href": "/services/"
           }
         ]
       }
     ],
     "rights": "All Rights Reserved.",
-    "company": "Company Number: 01234567 | VAT Number: 000 0000 00",
-    "network": "Part of"
+    "company": "BuzDoktor | Kadıköy, İstanbul",
+    "network": "Based in"
   },
   "notFound": {
-    "title": "This page has sprung a leak",
+    "title": "This page has gone cold",
     "text": "The page you were looking for is not here. It may have moved, or the link may be out of date.",
     "home": "Back to the home page"
   },
   "mega": {
     "emergency": {
-      "title": "Emergency at home?",
-      "text": "Call now to prevent further damage. With all trades under one roof, we aim to be with you within the hour to resolve your emergency.",
-      "callLabel": "For Emergencies Call Us 24/7",
+      "title": "Fridge broken down?",
+      "text": "Call now before the food spoils. One team covers fridge repair and leak detection, and we aim to reach you the same day.",
+      "callLabel": "Emergency call-out line",
       "image": "/repair/cta-help.webp",
-      "imageAlt": "A Meridian advisor taking an emergency call",
+      "imageAlt": "A BuzDoktor advisor taking an emergency call",
       "items": [
         {
-          "label": "Plumbing Emergency",
+          "label": "Gas leak",
           "href": "/services/plumbing/",
           "icon": "lucide:droplets"
         },
         {
-          "label": "Heating Emergency",
+          "label": "Not cooling",
           "href": "/services/heating/",
           "icon": "lucide:flame"
         },
         {
-          "label": "Boiler Emergency",
+          "label": "Water leaking",
           "href": "/services/heating/",
           "icon": "lucide:thermometer"
         },
         {
-          "label": "Electrical Emergency",
+          "label": "Compressor fault",
           "href": "/services/electrics/",
           "icon": "lucide:zap"
         },
         {
-          "label": "Drainage Emergency",
+          "label": "Blocked drain",
           "href": "/services/drains/",
           "icon": "lucide:waves"
         },
         {
-          "label": "Roofing Emergency",
+          "label": "Circuit board fault",
           "href": "/services/roofing/",
           "icon": "lucide:home"
         },
         {
-          "label": "Pest Emergency",
+          "label": "Frost build-up",
           "href": "/services/pest-control/",
           "icon": "lucide:bug"
         }
       ]
     },
     "repairs": {
-      "label": "CORE SERVICES",
-      "cta": "Speak to an engineer",
+      "label": "WHAT WE FIX",
+      "cta": "Speak to a technician",
       "services": [
         {
-          "title": "Plumbing",
+          "title": "Fridge repair",
           "href": "/services/plumbing/",
           "image": "/repair/service-plumbing.webp",
           "subs": [
             {
-              "label": "Damp & leak detection",
+              "label": "Not cooling",
               "href": "/services/plumbing/"
             },
             {
-              "label": "Bathroom leak detection",
+              "label": "Frost build-up",
               "href": "/services/plumbing/"
             },
             {
-              "label": "Blocked showers",
+              "label": "Water leaking",
               "href": "/services/plumbing/"
             },
             {
-              "label": "Blocked sinks",
+              "label": "Compressor faults",
               "href": "/services/plumbing/"
             },
             {
-              "label": "Blocked toilets",
+              "label": "Fan motor faults",
               "href": "/services/plumbing/"
             },
             {
-              "label": "Plumbing installations",
+              "label": "Thermostat faults",
               "href": "/services/plumbing/"
             },
             {
-              "label": "Pre-purchase plumbing survey",
+              "label": "Circuit board faults",
               "href": "/services/plumbing/"
             },
             {
-              "label": "Plumbing repairs",
+              "label": "Door seal replacement",
               "href": "/services/plumbing/"
             },
             {
-              "label": "Tap repairs",
+              "label": "Fault finding at home",
               "href": "/services/plumbing/"
             }
           ]
         },
         {
-          "title": "Heating",
+          "title": "Leak detection",
           "href": "/services/heating/",
           "image": "/repair/service-heating.webp",
           "subs": [
             {
-              "label": "Boiler repairs",
+              "label": "Gas leak detection",
               "href": "/services/heating/"
             },
             {
-              "label": "Boiler servicing",
+              "label": "Water leak detection",
               "href": "/services/heating/"
             },
             {
-              "label": "Radiator repairs",
+              "label": "Drain line leaks",
               "href": "/services/heating/"
             },
             {
-              "label": "Power flushing",
+              "label": "Seal leaks",
               "href": "/services/heating/"
             },
             {
-              "label": "Thermostats & controls",
+              "label": "Pressure testing",
               "href": "/services/heating/"
             },
             {
-              "label": "Heat pump servicing",
+              "label": "Leak repair",
               "href": "/services/heating/"
             }
           ]
         },
         {
-          "title": "Electrical",
+          "title": "Circuit boards & thermostats",
           "href": "/services/electrics/",
           "image": "/repair/service-electrics.webp",
           "subs": [
             {
-              "label": "Fault finding",
+              "label": "Board repair",
               "href": "/services/electrics/"
             },
             {
-              "label": "Sockets & switches",
+              "label": "Board replacement",
               "href": "/services/electrics/"
             },
             {
-              "label": "Consumer unit upgrades",
+              "label": "Thermostat replacement",
               "href": "/services/electrics/"
             },
             {
-              "label": "EV charger installation",
+              "label": "Sensor faults",
               "href": "/services/electrics/"
             },
             {
-              "label": "Lighting installation",
+              "label": "Defrost heater parts",
               "href": "/services/electrics/"
             },
             {
-              "label": "EICR & certification",
+              "label": "Wiring checks",
               "href": "/services/electrics/"
             }
           ]
         },
         {
-          "title": "Drains",
+          "title": "Water leaks & drainage",
           "href": "/services/drains/",
           "image": "/repair/service-drains.webp",
           "subs": [
             {
-              "label": "Blocked drains",
+              "label": "Blocked drain line",
               "href": "/services/drains/"
             },
             {
-              "label": "CCTV drain surveys",
+              "label": "Drain line cleaning",
               "href": "/services/drains/"
             },
             {
-              "label": "High-pressure jetting",
+              "label": "Water leak repair",
               "href": "/services/drains/"
             },
             {
-              "label": "Root removal",
+              "label": "Drain tray replacement",
               "href": "/services/drains/"
             },
             {
-              "label": "Drain repairs",
+              "label": "Drain pipe repair",
               "href": "/services/drains/"
             },
             {
-              "label": "Soakaways & septic tanks",
+              "label": "On-site check",
               "href": "/services/drains/"
             }
           ]
         },
         {
-          "title": "Carpentry",
+          "title": "Door seals & closing",
           "href": "/services/carpentry/",
           "image": "/repair/service-carpentry.webp",
           "subs": [
             {
-              "label": "Doors & linings",
+              "label": "Seal replacement",
               "href": "/services/carpentry/"
             },
             {
-              "label": "Flooring",
+              "label": "Door alignment",
               "href": "/services/carpentry/"
             },
             {
-              "label": "Stair parts",
+              "label": "Hinge adjustment",
               "href": "/services/carpentry/"
             },
             {
-              "label": "Fitted wardrobes",
+              "label": "Door not closing",
               "href": "/services/carpentry/"
             },
             {
-              "label": "Shelving & alcoves",
+              "label": "Frost prevention",
               "href": "/services/carpentry/"
             },
             {
-              "label": "Skirting & trim",
+              "label": "On-site check",
               "href": "/services/carpentry/"
             }
           ]
         },
         {
-          "title": "Roofing",
+          "title": "No frost faults",
           "href": "/services/roofing/",
           "image": "/repair/service-roofing.webp",
           "subs": [
             {
-              "label": "Leak repairs",
+              "label": "Frost build-up",
               "href": "/services/roofing/"
             },
             {
-              "label": "Tile replacement",
+              "label": "Defrost faults",
               "href": "/services/roofing/"
             },
             {
-              "label": "Flat roofs",
+              "label": "Defrost heater replacement",
               "href": "/services/roofing/"
             },
             {
-              "label": "Chimney flashing",
+              "label": "Sensor replacement",
               "href": "/services/roofing/"
             },
             {
-              "label": "Gutter repairs",
+              "label": "Fan not running",
               "href": "/services/roofing/"
             },
             {
-              "label": "Storm damage",
+              "label": "Test after repair",
               "href": "/services/roofing/"
             }
           ]
         },
         {
-          "title": "Air Conditioning",
+          "title": "Compressor & cooling",
           "href": "/services/air-conditioning/",
           "image": "/repair/service-air-conditioning.webp",
           "subs": [
             {
-              "label": "Split systems",
+              "label": "Compressor replacement",
               "href": "/services/air-conditioning/"
             },
             {
-              "label": "Multi-room units",
+              "label": "Refrigerant recharge",
               "href": "/services/air-conditioning/"
             },
             {
-              "label": "Annual servicing",
+              "label": "Condenser cleaning",
               "href": "/services/air-conditioning/"
             },
             {
-              "label": "Repairs",
+              "label": "Pipe repair",
               "href": "/services/air-conditioning/"
             },
             {
-              "label": "Heat pumps",
+              "label": "Cooling test",
               "href": "/services/air-conditioning/"
             },
             {
-              "label": "Commercial cooling",
+              "label": "Pressure check",
               "href": "/services/air-conditioning/"
             }
           ]
         },
         {
-          "title": "Building",
+          "title": "Fridge servicing",
           "href": "/services/building/",
           "image": "/repair/service-building.webp",
           "subs": [
             {
-              "label": "Plastering & rendering",
+              "label": "General service",
               "href": "/services/building/"
             },
             {
-              "label": "Painting & decorating",
+              "label": "Inside and outside clean",
               "href": "/services/building/"
             },
             {
-              "label": "Tiling",
+              "label": "Seal care",
               "href": "/services/building/"
             },
             {
-              "label": "Extensions",
+              "label": "Cooling check",
               "href": "/services/building/"
             },
             {
-              "label": "Loft conversions",
+              "label": "Drain check",
               "href": "/services/building/"
             },
             {
-              "label": "Structural openings",
+              "label": "Annual check",
               "href": "/services/building/"
             }
           ]
         },
         {
-          "title": "Pest Control",
+          "title": "Motors & fans",
           "href": "/services/pest-control/",
           "image": "/repair/service-pest-control.webp",
           "subs": [
             {
-              "label": "Rats & mice",
+              "label": "Compressor motor",
               "href": "/services/pest-control/"
             },
             {
-              "label": "Wasps & hornets",
+              "label": "Fan motor",
               "href": "/services/pest-control/"
             },
             {
-              "label": "Bed bugs",
+              "label": "Condenser fan",
               "href": "/services/pest-control/"
             },
             {
-              "label": "Fleas",
+              "label": "Cabinet fan",
               "href": "/services/pest-control/"
             },
             {
-              "label": "Squirrels & birds",
+              "label": "Motor noise",
               "href": "/services/pest-control/"
             },
             {
-              "label": "Proofing & follow-ups",
+              "label": "Bearing noise",
               "href": "/services/pest-control/"
             }
           ]
         },
         {
-          "title": "Handyman",
+          "title": "Commercial fridges",
           "href": "/services/handyman/",
           "image": "/repair/service-handyman.webp",
           "subs": [
             {
-              "label": "Shelves & mirrors",
+              "label": "Commercial cooler",
               "href": "/services/handyman/"
             },
             {
-              "label": "Flat-pack assembly",
+              "label": "Under-counter fridge",
               "href": "/services/handyman/"
             },
             {
-              "label": "TV mounting",
+              "label": "Counter-top fridge",
               "href": "/services/handyman/"
             },
             {
-              "label": "Sealing & caulking",
+              "label": "Drinks fridge",
               "href": "/services/handyman/"
             },
             {
-              "label": "Door adjustments",
+              "label": "Glass-door cabinet",
               "href": "/services/handyman/"
             },
             {
-              "label": "Half-day job lists",
+              "label": "On-site service",
               "href": "/services/handyman/"
             }
           ]
         },
         {
-          "title": "Appliances",
+          "title": "Display fridges",
           "href": "/services/appliances/",
           "image": "/repair/service-appliances.webp",
           "subs": [
             {
-              "label": "Washing machines",
+              "label": "Display cabinet repair",
               "href": "/services/appliances/"
             },
             {
-              "label": "Dishwashers",
+              "label": "Glass door alignment",
               "href": "/services/appliances/"
             },
             {
-              "label": "Ovens & hobs",
+              "label": "Lighting faults",
               "href": "/services/appliances/"
             },
             {
-              "label": "Fridge freezers",
+              "label": "Not cooling",
               "href": "/services/appliances/"
             },
             {
-              "label": "Extractor fans",
+              "label": "On-site service",
               "href": "/services/appliances/"
             },
             {
-              "label": "Appliance repairs",
+              "label": "Cooling check",
               "href": "/services/appliances/"
             }
           ]
@@ -884,184 +884,184 @@
     "renovations": {
       "items": [
         {
-          "title": "Designer kitchens",
-          "button": "Kitchen installations",
+          "title": "Home fridges",
+          "button": "Fridge repair",
           "href": "/services/building/",
           "image": "/repair/mega-kitchen.webp"
         },
         {
-          "title": "Bespoke bathrooms",
-          "button": "Bathroom installations",
+          "title": "Commercial fridges",
+          "button": "Commercial service",
           "href": "/services/building/",
           "image": "/repair/mega-bathroom.webp"
         },
         {
-          "title": "Home renovations",
-          "button": "Home renovations",
+          "title": "Leak detection",
+          "button": "Find the leak",
           "href": "/services/building/",
           "image": "/repair/mega-renovation.webp"
         }
       ]
     },
     "landlords": {
-      "title": "Landlord Services",
-      "text": "Avoid unexpected breakdowns, remain compliant and protect your investment with our maintenance services for landlords.",
-      "quickLabel": "LANDLORD QUICKLINKS",
+      "title": "Landlords & agents",
+      "text": "A failed fridge means complaints and spoiled food. Book a repair or a leak check and keep the property running.",
+      "quickLabel": "QUICK LINKS",
       "quicklinks": [
         {
-          "label": "Boiler service",
+          "label": "Gas leak detection",
           "href": "/services/heating/"
         },
         {
-          "label": "Gas safety certificate",
+          "label": "Water leak detection",
           "href": "/services/heating/"
         },
         {
-          "label": "EICR reports",
+          "label": "Compressor faults",
+          "href": "/services/heating/"
+        },
+        {
+          "label": "Circuit board faults",
           "href": "/services/electrics/"
         },
         {
-          "label": "Fire doors",
+          "label": "No frost faults",
           "href": "/services/carpentry/"
         },
         {
-          "label": "Central heating leak detection",
-          "href": "/services/heating/"
-        },
-        {
-          "label": "NICEIC certification",
+          "label": "Blocked drain line",
           "href": "/services/electrics/"
         },
         {
-          "label": "Pre-purchase plumbing survey",
+          "label": "Door seal replacement",
           "href": "/services/plumbing/"
         },
         {
-          "label": "Pest control",
+          "label": "Fridge servicing",
           "href": "/services/pest-control/"
         }
       ],
-      "coreLabel": "CORE SERVICES",
+      "coreLabel": "WHAT WE FIX",
       "corelinks": [
         {
-          "label": "Plumbing",
+          "label": "Fridge repair",
           "href": "/services/plumbing/"
         },
         {
-          "label": "Heating",
+          "label": "Leak detection",
           "href": "/services/heating/"
         },
         {
-          "label": "Electrical",
+          "label": "Circuit boards & thermostats",
           "href": "/services/electrics/"
         },
         {
-          "label": "Drains",
+          "label": "Water leaks & drainage",
           "href": "/services/drains/"
         },
         {
-          "label": "Carpentry",
+          "label": "Door seals & closing",
           "href": "/services/carpentry/"
         },
         {
-          "label": "Roofing",
+          "label": "No frost faults",
           "href": "/services/roofing/"
         },
         {
-          "label": "Air Conditioning",
+          "label": "Compressor & cooling",
           "href": "/services/air-conditioning/"
         },
         {
-          "label": "Pest Control",
+          "label": "Fridge servicing",
           "href": "/services/pest-control/"
         },
         {
-          "label": "Handyman",
+          "label": "Motors & fans",
           "href": "/services/handyman/"
         }
       ]
     },
     "commercial": {
-      "title": "Commercial Services",
-      "text": "Planned maintenance, compliance and emergency cover for offices, shops, restaurants and managed buildings across London.",
-      "quickLabel": "COMMERCIAL QUICKLINKS",
+      "title": "Commercial service",
+      "text": "Repairs and leak detection for offices, shops, restaurants and managed buildings across Kadıköy, İstanbul.",
+      "quickLabel": "QUICK LINKS",
       "quicklinks": [
         {
-          "label": "Planned maintenance contracts",
+          "label": "Fridge repair call-out",
           "href": "/contact/"
         },
         {
-          "label": "Gas safety certificates",
+          "label": "Leak detection visit",
           "href": "/services/heating/"
         },
         {
-          "label": "Electrical maintenance",
+          "label": "Gas leak detection",
           "href": "/services/electrics/"
         },
         {
-          "label": "EICR & fixed wire testing",
+          "label": "Water leak detection",
           "href": "/services/electrics/"
         },
         {
-          "label": "Emergency call-out",
+          "label": "Compressor faults",
           "href": "/contact/"
         },
         {
-          "label": "Drainage & grease traps",
+          "label": "Circuit board faults",
           "href": "/services/drains/"
         },
         {
-          "label": "Air conditioning service",
+          "label": "Door seal replacement",
           "href": "/services/air-conditioning/"
         },
         {
-          "label": "Fire alarm systems",
+          "label": "Fridge servicing",
           "href": "/services/electrics/"
         }
       ],
-      "coreLabel": "CORE SERVICES",
+      "coreLabel": "WHAT WE FIX",
       "corelinks": [
         {
-          "label": "Plumbing",
+          "label": "Fridge repair",
           "href": "/services/plumbing/"
         },
         {
-          "label": "Heating",
+          "label": "Leak detection",
           "href": "/services/heating/"
         },
         {
-          "label": "Electrical",
+          "label": "Circuit boards & thermostats",
           "href": "/services/electrics/"
         },
         {
-          "label": "Drains",
+          "label": "Water leaks & drainage",
           "href": "/services/drains/"
         },
         {
-          "label": "Air Conditioning",
+          "label": "No frost faults",
           "href": "/services/air-conditioning/"
         },
         {
-          "label": "Building",
+          "label": "Commercial fridges",
           "href": "/services/building/"
         },
         {
-          "label": "Pest Control",
+          "label": "Display fridges",
           "href": "/services/pest-control/"
         }
       ]
     },
     "about": {
       "title": "About us",
-      "text": "We've been servicing London homes and businesses for over 45 years. See how our dedication to our customers and our workmanship has made us one of the city's most trusted maintenance companies.",
+      "text": "BuzDoktor repairs fridges and finds leaks across Kadıköy, İstanbul. We look for the cause, not just the symptom, so the repair lasts.",
       "label": "USEFUL LINKS",
       "links": [
         {
-          "label": "Contact Us",
+          "label": "Contact us",
           "href": "/contact/"
         },
         {
-          "label": "Locations",
+          "label": "Service areas",
           "href": "/locations/"
         },
         {
@@ -1069,15 +1069,15 @@
           "href": "/about/"
         },
         {
-          "label": "Become a franchisee",
+          "label": "How we work",
           "href": "/about/"
         },
         {
-          "label": "About Us",
+          "label": "About us",
           "href": "/about/"
         },
         {
-          "label": "News & Updates",
+          "label": "News & updates",
           "href": "/blog/"
         },
         {
@@ -1086,65 +1086,65 @@
         }
       ],
       "image": "/repair/cta-help.webp",
-      "imageAlt": "A Meridian advisor at the contact centre"
+      "imageAlt": "A BuzDoktor advisor at the contact centre"
     },
     "allTrades": {
-      "title": "All trades, under one roof",
-      "text": "Eleven trades, one team. Pick the service you need.",
+      "title": "All fridge faults, one team",
+      "text": "Fridge repair and leak detection. Pick what you need.",
       "cta": "View all our services",
       "items": [
         {
-          "label": "Plumbing",
+          "label": "Fridge repair",
           "href": "/services/plumbing/",
           "icon": "lucide:droplets"
         },
         {
-          "label": "Heating",
+          "label": "Leak detection",
           "href": "/services/heating/",
           "icon": "lucide:flame"
         },
         {
-          "label": "Electrical",
+          "label": "Circuit boards & thermostats",
           "href": "/services/electrics/",
           "icon": "lucide:zap"
         },
         {
-          "label": "Drains",
+          "label": "Water leaks & drainage",
           "href": "/services/drains/",
           "icon": "lucide:waves"
         },
         {
-          "label": "Carpentry",
+          "label": "Door seals & closing",
           "href": "/services/carpentry/",
           "icon": "lucide:hammer"
         },
         {
-          "label": "Roofing",
+          "label": "No frost faults",
           "href": "/services/roofing/",
           "icon": "lucide:home"
         },
         {
-          "label": "Air Conditioning",
+          "label": "Compressor & cooling",
           "href": "/services/air-conditioning/",
           "icon": "lucide:wind"
         },
         {
-          "label": "Building",
+          "label": "Fridge servicing",
           "href": "/services/building/",
           "icon": "lucide:building-2"
         },
         {
-          "label": "Pest Control",
+          "label": "Motors & fans",
           "href": "/services/pest-control/",
           "icon": "lucide:bug"
         },
         {
-          "label": "Handyman",
+          "label": "Commercial fridges",
           "href": "/services/handyman/",
           "icon": "lucide:wrench"
         },
         {
-          "label": "Appliances",
+          "label": "Display fridges",
           "href": "/services/appliances/",
           "icon": "lucide:washing-machine"
         }
@@ -1157,11 +1157,11 @@
     "placeholder": "Search services and articles",
     "label": "Search the site",
     "cta": "Search",
-    "empty": "Nothing matched that search. Try a trade name, like “boiler” or “drains”.",
+    "empty": "Nothing matched that search. Try a word like “fridge” or “leak”.",
     "kindService": "Service",
     "kindArticle": "Article"
   },
-  "tagline": "London's trusted repair and maintenance team.",
+  "tagline": "Fridge repair in Kadıköy, İstanbul.",
   "common": {
     "home": "Home",
     "services": "Services",

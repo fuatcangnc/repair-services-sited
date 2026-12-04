@@ -1,16 +1,24 @@
 ---
-title: "Services in Küçükçekmece"
-description: "Services for customers in Küçükçekmece, İstanbul."
+title: "Refrigerator Repair in Küçükçekmece"
+description: "Refrigerator repair and leak detection for homes and shops in Küçükçekmece, İstanbul."
 place: "Küçükçekmece"
-tldr: "We serve Küçükçekmece, İstanbul."
+tldr: "Fridge repair and leak detection in Küçükçekmece."
 order: 26
 areaType: ilce
 parent: "İstanbul"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Küçükçekmece?"
-    answer: "We serve customers in Küçükçekmece, İstanbul."
+  - question: "Do you repair refrigerators in Küçükçekmece?"
+    answer: "Yes. We repair fridges and trace leaks across Küçükçekmece."
+  - question: "Which neighbourhoods do you cover in Küçükçekmece?"
+    answer: "Atakent, Cennet, Fatih, Halkalı and the centre."
+  - question: "Can you find a leak in a fridge in Küçükçekmece?"
+    answer: "Yes. We test the circuit and locate the leak."
 ---
 
-This page is a draft for Küçükçekmece, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Küçükçekmece's tall apartment sites and older streets around the göl mean a lot of fridges in a small area. We repair refrigerators and trace leaks in Küçükçekmece, from the blocks in Atakent to the shops along Halkalı Caddesi. A fridge that runs constantly or a leak that keeps coming back gets a proper test.
+
+From Küçükçekmece Marmaray station, head toward the göl; we cover Atakent, Cennet, Fatih and the streets around Halkalı. We work with residents, site managers and small business owners.
+
+Tell us what the fridge is doing when you call. We find the fault, repair it, and check the temperature before we finish.

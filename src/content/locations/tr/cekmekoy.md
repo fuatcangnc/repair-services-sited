@@ -1,16 +1,20 @@
 ---
-title: "Services in Çekmeköy"
-description: "Services for customers in Çekmeköy, İstanbul."
+title: "Çekmeköy'de Buzdolabı Tamiri"
+description: "Çekmeköy'de buzdolabı tamiri ve kaçak tespiti. BuzDoktor, Kadıköy'den adrese gelir."
 place: "Çekmeköy"
-tldr: "We serve Çekmeköy, İstanbul."
+tldr: "Çekmeköy'de buzdolabı tamiri ve kaçak tespiti yapıyoruz."
 order: 15
 areaType: ilce
 parent: "İstanbul"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Çekmeköy?"
-    answer: "We serve customers in Çekmeköy, İstanbul."
+  - question: "Çekmeköy'de villa ve site dairelerine bakıyor musunuz?"
+    answer: "Evet. Çekmeköy'de villa, site dairesi ve apartmanlara randevu ile gelip buzdolabını yerinde kontrol ediyoruz."
+  - question: "Çekmeköy'de kaçak tespiti yerinde mi yapılıyor?"
+    answer: "Evet, Çekmeköy'de adrese gelip gaz ve elektrik hattını yerinde ölçüyoruz."
 ---
 
-This page is a draft for Çekmeköy, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Çekmeköy'de Alemdağ çevresindeki villalar ve yeni siteler geniş mutfaklı; buzdolabı çoğu evde ankastre ya da büyük hacimli. Bu tip cihazlarda arıza daha çok havalandırma ve tesisat kaynaklı çıkar. Kadıköy'den gelip yerinde bakıyor, kaçak tespiti yapıyoruz.
+
+Alemdağ Caddesi'nden Şile yoluna bağlanıp Çekmeköy merkez ve çevre sitelere ilerliyoruz. Çekmeköy'deki site yönetimleri, apartman görevlileri ve mahalle esnafıyla randevu üzerinden çalışıyoruz.

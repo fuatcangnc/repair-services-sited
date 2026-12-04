@@ -1,16 +1,26 @@
 ---
-title: "Services in Ayvacık"
-description: "Services for customers in Ayvacık, Samsun."
+title: "Ayvacık'ta Buzdolabı Tamiri"
+description: "Ayvacık, Samsun'daki müşteriler için buzdolabı tamiri ve kaçak tespiti."
 place: "Ayvacık"
-tldr: "We serve Ayvacık, Samsun."
+tldr: "Ayvacık'tan gelen buzdolabı arızalarına BuzDoktor çözümü."
 order: 44
 areaType: ilce
 parent: "Samsun"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Ayvacık?"
-    answer: "We serve customers in Ayvacık, Samsun."
+  - question: "Ayvacık'ta buzdolabı tamiri yapıyor musunuz?"
+    answer: "Ayvacık'tan gelen buzdolabı tamiri taleplerini randevu ile alıyor, arızayı dinleyip yapılacakları anlatıyoruz."
+  - question: "Ayvacık'ta kaçak tespiti nasıl yapılır?"
+    answer: "Ayvacık'taki müşterilerimize kayıp gaz ve soğutmama belirtilerini sorup kaçak tespitini cihazla yapıyoruz; sonucu açıkça söylüyoruz."
+  - question: "Ayvacık'tan ulaşım nasıl sağlanır?"
+    answer: "Ayvacık ilçe merkezinden Samsun yönüne karayoluyla, ardından şehirlerarası otobüsle İstanbul'a geçilir; Kadıköy adresi için bize danışın."
 ---
 
-This page is a draft for Ayvacık, Samsun. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Ayvacık, Samsun'un Çarşamba tarafında, Ayvacık Barajı çevresiyle bilinen bir ilçe. BuzDoktor olarak Ayvacık'tan gelen buzdolabı tamiri ve kaçak tespiti taleplerini randevu ile karşılıyoruz; ilçedeki ev ve iş yerlerinde buzdolabı çoğu zaman tek soğutucu olduğu için arızayı ertelememek gerekiyor.
+
+**Ne yapıyoruz?** Buzdolabı tamiri ve kaçak tespiti. Cihaz soğutmuyor, dondurucu tutmuyor ya da gaz kokusu geliyorsa önce kaçak ihtimaline bakıyoruz; tespit sonrası onarım planını anlatıyoruz.
+
+**Yol tarifi:** Ayvacık ilçe merkezinden Samsun yönüne karayolunu izleyin; Samsun'dan şehirlerarası otobüsle İstanbul'a, oradan Kadıköy'e geçilir. Gelmeden önce adresi teyit etmenizi öneririz.
+
+**Yerel çevre:** Ayvacık'taki esnaf, apartman yöneticileri ve köy kahvehaneleri çevresindeki işletmelerle iletişimdeyiz; arıza bilgisi çoğu zaman bu kanallardan geliyor. Ayvacık'ta buzdolabı tamiri veya kaçak tespiti için bize ulaşın.

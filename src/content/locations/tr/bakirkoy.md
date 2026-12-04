@@ -1,16 +1,22 @@
 ---
-title: "Services in Bakırköy"
-description: "Services for customers in Bakırköy, İstanbul."
+title: "Bakırköy Buzdolabı Tamiri"
+description: "Bakırköy'de buzdolabı tamiri ve kaçak tespiti. BuzDoktor sahilyolu ve merkezde randevuyla gelir."
 place: "Bakırköy"
-tldr: "We serve Bakırköy, İstanbul."
+tldr: "Bakırköy'de buzdolabı tamiri ve kaçak tespiti için randevuyla geliyoruz."
 order: 6
 areaType: ilce
 parent: "İstanbul"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Bakırköy?"
-    answer: "We serve customers in Bakırköy, İstanbul."
+  - question: "Bakırköy'de buzdolabı tamiri yerinde mi yapılıyor?"
+    answer: "Bakırköy'de tespit ve onarımı yerinde yapıyoruz. Parça gereken durumda size bilgi verip yeni randevu planlıyoruz."
+  - question: "Bakırköy'de kaçak tespiti hangi durumlarda gerekir?"
+    answer: "Bakırköy'de buzdolabı soğutmuyor veya gaz kokusu varsa kaçak tespiti yapılmalı. Cihazla kontrol edip kaçağın yerini gösteriyoruz."
+  - question: "Bakırköy'e Kadıköy'den nasıl geliyorsunuz?"
+    answer: "Kadıköy'den Boğaziçi Köprüsü ya da sahil yolunu kullanıyor, Bakırköy Meydanı ve Ataköy çevresine randevuyla geliyoruz."
 ---
 
-This page is a draft for Bakırköy, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Bakırköy'de buzdolabı tamiri ve kaçak tespiti için randevuyla geliyoruz. Bakırköy Meydanı, Ataköy ve sahilyolu çevresindeki evler ve iş yerleri için arızayı dinliyor, kaçak tespiti yapıyor ve onarımı aynı gelişte bitirmeye çalışıyoruz.
+
+Kadıköy'den Boğaziçi Köprüsü ya da sahil yolunu kullanarak Bakırköy istikametine geçiyoruz. Bakırköy Meydanı'ndan Ataköy ve sahilyolu yönüne gidiyoruz. Bakırköy Belediyesi, mahalle muhtarlıkları ve esnaf odaları çevresindeki iş yerleriyle randevu üzerinden çalışıyoruz. İlçede sağlık, turizm ve perakende çalışanları ile apartman sakinleri buzdolabı arızasında bize ulaşıyor.

@@ -1,28 +1,35 @@
 ---
 urlSlug: "isitma"
-title: "Isıtma"
-description: "Güvenilmez merkezi ısıtmanın sizi ısıtma veya sıcak su olmadan bırakmasına izin vermeyin. 7/24 hizmetinizdeyiz."
-badge: "Isıtma"
-heroTitle: "Isıtma mühendisleri günün her saati görevde"
-heroText: "Kazanlar, radyatörler, yer altı sistemleri ve ısı pompaları. Arızayı teşhis ediyoruz, seçenekleri açıklıyoruz ve ısıtmayı tekrar başlatıyoruz."
-icon: "lucide:flame"
+title: "Su akıtma ve tahliye"
+description: "Buzdolabı su akıtıyorsa tahliye tıkanmış, buzlanma artmış veya conta aralık bırakmış olabilir."
+badge: "Su akıtma"
+heroTitle: "Su akıtıyorsa nedeni tahliye olabilir"
+heroText: "Buzdolabının altında su birikmesi tahliye, buzlanma veya kapı contası kaynaklı olabilir. Kaynağı buluruz."
+icon: "lucide:droplets"
 image: "/repair/service-heating.webp"
-duration: "Aynı gün"
+duration: "Kontrol sonrası"
 order: 1
 ---
-Soğuk bir ev küçük bir rahatsızlık değildir. Bu bir boru patlaması riskidir, sağlık riskidir ve çocuklarınız veya yaşlı bir sakininiz varsa acil bir durumdur. Isıtma mühendislerimiz kombi arızalarını, basınç kayıplarını, arızalı vanaları, soğuk radyatörleri ve artık birbirleriyle konuşmayan kontrolleri kapsar.
+Buzdolabı su akıttığında ilk akla gelen tahliye tıkanıklığıdır. Ama suyun kaynağı her zaman aynı yer değildir. Yanlış müdahale, suyun içeriye daha çok yürümesine neden olur.
+
+## Neden olur
+
+- Arka tahliye kanalının tıkanması
+- Aşırı buzlanmanın eriyip suya dönüşmesi
+- Kapı contasının aralık bırakması
+- Su haznesinin çatlaması veya kayması
+- Buzdolabının eğimli zeminde durması
+- Tahliye hortumunun çıkması
 
 ## Ne yapıyoruz
 
-- Kazan arızaları ve yıllık bakımı
-- Radyatör dengeleme, hava alma ve değiştirme
-- Termostatlar, programlayıcılar ve akıllı kontroller
-- Elektrikle yıkama ve çamur giderme
-- Isı pompası bakımı ve onarımı
-- Ev sahibi gaz güvenlik sertifikaları (CP12)
+- Suyun kaynağını ayırma
+- Tahliye kanalı ve hortum kontrolü
+- Buzlanma ve defrost kontrolü
+- Kapı contası kontrolü
+- Su haznesi ve bağlantı kontrolü
+- Onarım sonrası sızdırmazlık kontrolü
 
-Ortak parçaları minibüste taşıyoruz, bu nedenle çoğu ısıtma arızası ilk ziyarette gideriliyor. Bir parçanın sipariş edilmesi gerektiğinde, sizi geri arama sözü değil, mühendis ayrılmadan önce tarihli bir zaman aralığı alırsınız.
+## Ne beklenebilir
 
-## Ne beklenebilir?
-
-Kazan ekonomik açıdan tamir edilemeyecek durumdaysa, tek bir al ya da bırak fiyatı yerine, seçeneklerin yan yana sıralandığı yazılı olarak aynı gün yazılı olarak değiştirme teklifi veriyoruz.
+Tahliyeyi sert tel ile açmak plastik hattı çizebilir. Çizik hat daha sık tıkanır. Doğru iş, hattı uygun şekilde açmak ve neden tıkandığını görmektir. BuzDoktor, Kadıköy'de buzdolabı tamiri yapar.

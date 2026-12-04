@@ -1,28 +1,34 @@
 ---
 urlSlug: "aletler"
-title: "Aletler"
-description: "Profesyonel kurulum ve onarım hizmetleriyle arızalı cihazlardan kaynaklanan kesintileri önleyin."
-badge: "Aletler"
-heroTitle: "Cihaz kurulumu ve onarımı"
-heroText: "Fırınlar, ocaklar, çamaşır makineleri, bulaşık makineleri ve aspiratörler güvenli bir şekilde monte edilmiş ve doğru şekilde bağlanmıştır."
-icon: "lucide:washing-machine"
+title: "Kaçak tespiti"
+description: "Buzdolabında soğutma kaybı, buzlanma veya sürekli çalışma varsa kaçak olabilir. Kaçağı tahminle değil, kontrolle buluruz."
+badge: "Kaçak tespiti"
+heroTitle: "Kaçak varsa soğutma tutmaz"
+heroText: "Gaz devresindeki kaçağı bulmadan yapılan dolum kalıcı olmaz. Önce kaçak noktası, sonra onarım."
+icon: "lucide:scan-search"
 image: "/repair/service-appliances.webp"
-duration: "Aynı gün"
+duration: "Kontrol sonrası"
 order: 9
 ---
-Çoğu cihaz arızası kurulumdan kaynaklanmaktadır: düz olmayan bir zemin üzerinde bulunan bir çamaşır makinesi, yanlış kapana akan bir bulaşık makinesi, hiçbir zaman uygun olmayan bir devreye bağlanmış bir fırın. Sadece cihazı değil kurulumu da kontrol ediyoruz.
+Buzdolabında gaz kokusu beklenmez. Kaçak çoğu zaman soğutmama, aşırı buzlanma, kompresörün sürekli çalışması veya borularda yağ iziyle kendini belli eder.
+
+## Kaçak nerede olur
+
+- Boru ek yerleri
+- Evaporatör ve kondenser
+- Vana ve bağlantı noktaları
+- Darbe görmüş veya korozyona uğramış hatlar
 
 ## Ne yapıyoruz
 
-- Çamaşır makinesi ve bulaşık makinesi montajı
-- Fırın, ocak ve aspiratör bağlantısı
-- Buzdolabı ve derin dondurucu kurulumu
-- Arıza teşhisi ve onarımı
-- Güvenli elektrik ve sıhhi tesisat bağlantıları
-- Eski cihazın çıkarılması
+- Gözle ve basınçla kaçak kontrolü
+- Kaçak noktasının yerini belirleme
+- Onarım planı çıkarma
+- Kaçak giderilmeden gaz dolumu yapmama
+- Onarım sonrası soğutma kontrolü
 
-Bir evin çalışmasını sağlayan günlük makinelerin kurulumunu, onarımını yapıyoruz ve ayrılmadan önce bunları tam bir döngü boyunca test ediyoruz.
+Kaçak tespiti, gazı basıp göndermek değildir. Kaçak bulunmadan yapılan dolum kısa sürede aynı arızaya döner.
 
-## Ne beklenebilir?
+## Ne beklenebilir
 
-Üretici garantisinin geçerli olduğu durumlarda, kapağın geçerli kalması için herhangi bir şeye dokunmadan önce bunu size bildiririz.
+Kaçak; boru, evaporatör veya kompresör kaynaklı olabilir. Yer belirlendikten sonra onarımın kapsamı ve süresi netleşir. BuzDoktor, Kadıköy'de kaçak tespiti ve buzdolabı tamiri yapar.

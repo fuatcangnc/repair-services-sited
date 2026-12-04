@@ -1,44 +1,42 @@
 ---
 urlSlug: "kendin-yap-korku-hikayeleri-ters-giden"
-title: "Kendin Yap korku hikayeleri: ters giden en komik ev onarımları"
-description: "Duvarla birlikte inen bir raf, aydınlatma devresine bağlanan bir duş: YouTube'da güven içinde geçen bir hafta sonundan sonra mühendislerimizin düzeltmeye çağrıldığı işler."
+title: "Kendin yap buzdolabı tamiri: sık görülen hatalar"
+description: "Buzdolabı arızalarında evde yapılan müdahaleler sorunu büyütebilir. Hangi işlerde durup kontrol ettirmek gerekir?"
 publishedAt: 2026-10-24
-category: "Evde bakım"
+category: "Buzdolabı bakımı"
 readingTime: "5 dakikalık okuma"
 image: "/repair/blog-1.webp"
 ---
 
-Her mühendisin muhtemelen müşterilere göstermemesi gereken fotoğraflardan oluşan bir klasörü vardır. Raf iki vidayla alçı panele tutturulmuştur. Duş pompası aydınlatma devresine bağlandı. Radyatör bilerek tavandan mutfağa boşaltılmıştı.
+Buzdolabı arızalarında ilk tepki çoğu zaman fişi çekip arkasını açmak olur. Oysa buzdolabı, elektrik ve gazın birlikte çalıştığı bir cihazdır. Evde yapılan küçük müdahaleler kısa süre işe yarar gibi görünür, sonra daha büyük bir arızaya dönüşür.
 
-Sonrasında bunlar çok komik. O zamanlar pahalıdırlar.
+Sonrasında bunlar komik gelir. O an pahalıdır.
 
-## Duvarı da yanında götüren raf
+## Arkayı açıp kompresöre vurmak
 
-Alçıpan tek başına çok az tutar. 12 kg'lık yemek kitabı sırasına sahip 5 kg'lık bir rafın, tahtanın arkasındaki keresteye ulaşması veya yüke uygun uygun boşluk sabitlemeleri kullanması gerekir.
+Kompresör çalışmıyorsa suçlu her zaman kompresör değildir. Termostat, röle, kart veya voltaj sorunu aynı belirtiyi verir. Kompresöre vurmak arızayı geciktirir, sesi artırır.
 
-Yaygın hata, sabitlemeyi duvarın neyden yapıldığına göre değil, alet kutusunda ne olduğuna göre seçmektir. Londra'da bir odada üç farklı malzeme var: tuğla, çıta ve alçı ve modern çivi.
+## Gaz kaçağını kendi başına aramak
 
-## Aydınlatma devresindeki duş
+Buzdolabında gaz kokusu beklenmez. Kaçak; yağ izi, buzlanma, soğutmama veya kompresörün sürekli çalışmasıyla kendini belli eder. Kaçak tespiti basınç ve sızıntı kontrolü ister. Evde yapılan kontrol çoğu zaman yanlış noktaya odaklanır.
 
-Kablo yolu ne kadar uygun görünürse görünsün, bir pompa ve bir ışık aynı devreye ait değildir. Aydınlatma devreleri aydınlatmaya uygun boyuttadır ve motor akım çekmeye başladığında koruyucu cihaz beklediğiniz şeyi yapmayacaktır.
+## Tahliye tıkanıklığını tel ile açmak
 
-Bu genellikle duş çalışırken yanıp sönen ışıklar olarak kendini duyurur. Eğer evinizde bu oluyorsa duşu kullanmayı bırakın ve kontrol ettirin.
+Arka tahliye tıkanınca su içeri akar. Tel veya sert cisim, plastik hattı çizebilir. Çizik hat daha kolay tıkanır. Doğru iş, hattı uygun şekilde açmak ve neden tıkandığını görmektir.
 
-## Radyatör mutfağa aktı
+## Contayı yapıştırmak
 
-Radyatörün değiştirilmesi, vana kapanmayana kadar basit bir iştir. Daha sonra sistem boşalır ve su yer çekiminin karar verdiği yere gider; bu da nadiren yere koyduğunuz kovadır.
+Kapı contası esnediyse yapıştırmak çözüm değildir. Aralık kalırsa buzdolabı sürekli çalışır, buzlanma artar. Conta değişimi gerekir.
 
-Çözüm, havlu ve iyimserlik değil, herhangi bir şeyin bağlantısı kesilmeden önce bir boşaltma vanası ve hortumdur.
+## Sensör ve karta dokunmak
 
-## Aslında yanlış giden ne
-
-- Duvara değil alete göre seçilen sabitlemeler
-- Hiçbir zaman kendileri için derecelendirilmemiş devrelerdeki cihazlar
-- Su gidere gitmeden tahliye ediliyor
-- Yasa dışı ve tehlikeli olan niteliksiz gaz işine teşebbüs
+Elektronik kart ve sensörler ölçüm ister. Yanlış müdahale sağlam parçayı da bozar.
 
 ## Ne zaman durmalı
 
-İş gaz, yeni bir devre, yapısal bir duvar veya fayanslı bir yüzeyin arkasında herhangi bir şey içeriyorsa durun. Bu dört kategori, küçük bir tasarrufun büyük bir faturaya dönüştüğü yerdir.
+- Gaz devresine müdahale gerekiyorsa
+- Kompresör, röle veya kart değişimi gerekiyorsa
+- Elektrik kablosu yanmış veya kokuyorsa
+- Buzdolabı su akıtıyorsa ve altına su birikiyorsa
 
-Geriye kalan her şey adil bir oyundur. İlk önce doğru sabitlemeleri satın alın.
+Bu noktalarda durun. Geri kalan her şey denenebilir gibi görünse de, doğru sıra önce nedeni bulmaktır. BuzDoktor, Kadıköy'de buzdolabı tamiri ve kaçak tespiti için çalışır.

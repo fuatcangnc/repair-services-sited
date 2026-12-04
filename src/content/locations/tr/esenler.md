@@ -1,16 +1,20 @@
 ---
-title: "Services in Esenler"
-description: "Services for customers in Esenler, İstanbul."
+title: "Esenler'de Buzdolabı Tamiri"
+description: "Esenler'de buzdolabı tamiri ve kaçak tespiti. BuzDoktor, Kadıköy'den gelir."
 place: "Esenler"
-tldr: "We serve Esenler, İstanbul."
+tldr: "Esenler'de buzdolabı tamiri ve kaçak tespiti yapıyoruz."
 order: 16
 areaType: ilce
 parent: "İstanbul"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Esenler?"
-    answer: "We serve customers in Esenler, İstanbul."
+  - question: "Esenler'de buzdolabı tamiri için eve nasıl geliyorsunuz?"
+    answer: "Telefonla arızayı dinliyor, Esenler'de adrese randevu veriyoruz. Dar merdivenli apartmanlarda da yerinde bakıyoruz."
+  - question: "Esenler'de kaçak tespiti için buzdolabı sökülüyor mu?"
+    answer: "Gerekirse yerinde ölçüm yapıyoruz; Esenler'de kaçağın yerini bulmadan parça değiştirmiyoruz."
 ---
 
-This page is a draft for Esenler, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Esenler'de apartmanlar sık, daireler küçük; buzdolabı çoğu evde mutfağın tek boş köşesinde durur ve hava akışı zayıftır. Bu yüzden motor çabuk ısınır, soğutma düşer. Kadıköy'den gelip yerinde bakıyor, kaçak tespiti için hattı ölçüyoruz.
+
+Esenler Otogarı ve Esenler Metro çevresinden D-100'e bağlanıp mahalle aralarına giriyoruz; dar sokaklarda adrese yürüyerek de ulaşıyoruz. Esenler'deki apartman yönetimleri, görevliler ve esnafla randevuyu telefonla netleştiriyoruz.

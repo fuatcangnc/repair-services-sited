@@ -1,28 +1,35 @@
 ---
 urlSlug: "sihhi-tesisat"
-title: "Sıhhi tesisat"
-description: "Sıhhi tesisat onarımları ve kurulumlarının ilk seferde doğru şekilde tamamlanmasıyla sızıntıları ve su hasarlarını önleyin."
-badge: "Sıhhi tesisat"
-heroTitle: "Dayanıklı sıhhi tesisat onarımları"
-heroText: "Sızıntılar, düşük basınç, akan musluklar, yeni banyolar ve mutfak boruları düzgün şekilde yapılmış ve imzalanmıştır."
-icon: "lucide:droplets"
+title: "Elektronik kart arızası"
+description: "Buzdolabı hata veriyor, tuşlar çalışmıyor veya kompresör devreye girmiyorsa kart ve sensör kontrol edilir."
+badge: "Elektronik kart"
+heroTitle: "Kart arızasında önce ölçüm"
+heroText: "Elektronik kart her belirtide değişmez. Sensör, besleme ve kompresör sinyali ayrı ayrı kontrol edilir."
+icon: "lucide:circuit-board"
 image: "/repair/service-plumbing.webp"
-duration: "Aynı gün"
+duration: "Kontrol sonrası"
 order: 2
 ---
-Su en kolay yolu bulur ki bu nadiren beklediğiniz yoldur. Tavan lekelendiğinde sızıntı haftalardır devam ediyor olabilir. Kesime başlamadan önce nem okumalarını ve boruların gizlendiği yerlerdeki termal görüntülemeyi kullanarak kaynağın izini sürüyoruz.
+Buzdolabında elektronik kart, sensörlerden gelen bilgiye göre kompresörü ve fanı yönetir. Kart arızası gibi görünen sorun bazen basit bir sensör veya besleme hatasıdır.
+
+## Belirtiler
+
+- Göstergede hata kodu
+- Tuşların tepki vermemesi
+- Kompresörün hiç devreye girmemesi
+- Fanın sürekli veya hiç çalışmaması
+- Soğutma bölmelerinin farklı davranması
+- Kart üzerinde yanık veya koku
 
 ## Ne yapıyoruz
 
-- Sızıntı tespiti ve onarımı
-- Musluklar, vanalar, musluklar ve taşmalar
-- Tuvaletler, sarnıçlar ve maseratörler
-- Banyo ve mutfak sıhhi tesisat tesisatları
-- Su basıncı ve akışında iyileştirmeler
-- Daldırma ısıtıcıları ve havalandırmasız silindirler
+- Hata kodunu not etme
+- Sensör ve besleme kontrolü
+- Kart üzerinde yanık, koku ve bağlantı kontrolü
+- Kompresör ve fan sinyali kontrolü
+- Onarım veya değişim gerekip gerekmediğini açıklama
+- Onarım sonrası çalışma kontrolü
 
-Küçük işler büyük işlerle aynı özeni görür. Bir çamaşır makinesi, bir vana veya tam bir banyonun onarımı aynı şekilde yapılır: basınç testi yapılır, damlama olup olmadığı kontrol edilir ve çalışma alanı kuru bırakılır.
+## Ne beklenebilir
 
-## Ne beklenebilir?
-
-Kurulumlar için boru tesisatını, tesisatı en kolay olanın değil, gerçekten istediğiniz odanın etrafında planlıyoruz. Düzenli bir bitiş ile istemediğiniz bir sıra boks arasındaki fark budur.
+Kart değişimi pahalı bir adımdır. Bu yüzden önce sensör, kablo ve besleme kontrol edilir. BuzDoktor, Kadıköy'de buzdolabı tamiri yapar.

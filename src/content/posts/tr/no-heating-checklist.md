@@ -1,41 +1,40 @@
 ---
 urlSlug: "isitma-veya-sicak-su-yok-mu"
-title: "Isıtma veya sıcak su yok mu? İlk önce ne kontrol edilmeli"
-description: "Bir mühendis çağırmadan önce, kazan arızalarının şaşırtıcı bir kısmını çözen beş kontrol ve durup birisini arayın anlamına gelen işaretleri öğrenin."
+title: "Buzdolabı soğutmuyor mu? İlk önce ne kontrol edilmeli"
+description: "Servis çağırmadan önce yapılabilecek birkaç kontrol var. Hangi durumda durup yardım istemek gerekir?"
 publishedAt: 2026-11-06
-category: "Isıtma"
+category: "Buzdolabı"
 readingTime: "4 dakikalık okuma"
 image: "/repair/blog-2.webp"
 ---
 
-Duran bir kazan genellikle arızalı bir kazan değildir. Başka bir şey tarafından durması söylenen bir kazandır: bir basınç şalteri, bir termostat, bir programlayıcı veya işini yapan bir güvenlik cihazı.
+Çalışmayan bir buzdolabı her zaman bozuk değildir. Bazen fiş, priz, derece ayarı veya kapı contası yüzünden soğutmuyor gibi görünür. İşte sırayla bakılacaklar.
 
-İşte üzerinde çalıştığımız sıra.
+## 1. Fişi ve prizi kontrol edin
 
-## 1. Basıncı kontrol edin
+Buzdolabı ayrı bir hatta mı? Prizde elektrik var mı? Uzatma kablosu veya çoklu priz ısınıyor mu? Isınan priz kullanmayı bırakın.
 
-Kapalı bir sistemde gösterge soğukken 1 ile 1,5 bar arasında bir değer göstermelidir. 0,5 barın altında çoğu kazan kendini korumak için kilitlenir.
+## 2. Derece ayarını kontrol edin
 
-Düşükse sistem bir yerden su kaybetmiş demektir. Eklemek ısıtmayı geri kazandırır ancak düşmesinin nedenini çözmez. Şuna dikkat edin: Sezonda iki kez doldurulması gereken bir sistemde sızıntı var.
+Termostat kış moduna alınmış, dijital ayar yükseltilmiş veya tatil modu açık kalmış olabilir. Kapı uzun süre açık kaldıysa cihazın toparlanması zaman alır.
 
-## 2. Termostatı ve programlayıcıyı kontrol edin
+## 3. Kapı contasına bakın
 
-Şaşırtıcı sayıda çağrı, termostatın 10 dereceye ayarlanmasıyla ve uygulamanın ısıtmayı "açık" olarak göstermesiyle sona eriyor. Her şeyden önce oda termostatını, silindir termostatını ve herhangi bir zamanlayıcıyı veya akıllı kontrolü kontrol edin.
+Conta ile gövde arasına bir kâğıt sıkıştırın. Kâğıt kolayca çekiliyorsa aralık var. Aralık varsa soğuk kaçar, buzlanma artar.
 
-## 3. Yoğuşma borusunu kontrol edin
+## 4. İç fanı dinleyin
 
-Dondurucu havalarda, asidik suyu yoğuşmalı kazandan uzaklaştıran plastik boru olan yoğuşma borusu donabilir. Kazan daha sonra bir arıza koduyla kilitlenir. Boruyu sıcak su şişesi veya ılık suya batırılmış bir bezle ısıtın, asla suyu kaynatmayın.
+Kapı kapalıyken fan sesi gelmiyor veya kesik kesik çalışıyorsa fan veya sensör kontrol edilmelidir. Fan durursa soğuk her yere dağılmaz.
 
-## 4. Pilotu veya arıza kodunu kontrol edin
+## 5. Tahliye ve buzlanmaya bakın
 
-Modern kazanlar bir arıza kodu gösterir. Herhangi bir şeyi sıfırlamadan önce bunu not edin, çünkü kod sıklıkla silinir ve geri gelmez.
-
-## 5. Açık olanı kontrol edin
-
-Sayaçta gaz açık mı? Muslukta su var mı? Kazan mahmuzda mı açıldı? Bunlar kulağa önemsiz geliyor ve acil durum ziyaretlerimizin gerçek bir kısmını oluşturuyor.
+Arka duvarda aşırı buz, alt tarafta su birikmesi varsa tahliye tıkanmış olabilir. Buzu kesici aletle kazımayın.
 
 ## Ne zaman durmalı
 
-Gaz kokusu alırsanız mülkü terk edin ve Ulusal Gaz Acil Durum hattını arayın. Kazan su sızdırıyorsa veya kasası hasar görmüşse, sürekli sıfırlama yapmayın.
+- Yanık kablo veya plastik kokusu varsa
+- Kompresör sürekli çalışıyor ama içerisi soğumuyorsa
+- Gaz kaçağından şüpheleniyorsanız
+- Buzdolabı su akıtıyorsa
 
-Diğer her şey için bir saat içinde yanınızda olabiliriz.
+Bu durumlarda fişi çekin ve kontrol ettirin. BuzDoktor, Kadıköy'de buzdolabı tamiri ve kaçak tespiti için çalışır.

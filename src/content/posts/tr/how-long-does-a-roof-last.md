@@ -1,48 +1,39 @@
 ---
 urlSlug: "bir-cati-ne-kadar-dayanir-degistirilmesi"
-title: "Bir çatı ne kadar dayanır? Değiştirilmesi gerekebileceğine dair işaretler"
-description: "Arduvaz, kiremit ve düz çatılar farklı hızlarda yaşlanır. Önemli olan, olmayan ve onarımın ne zaman yapılacağına dair işaretler satın almak daha iyidir."
+title: "Bir buzdolabı ne kadar dayanır? Değiştirme işaretleri"
+description: "Buzdolapları aynı hızda yaşlanmaz. Hangi arıza onarılır, hangisi değişim planı demektir?"
 publishedAt: 2026-11-18
-category: "Çatı kaplama"
+category: "Buzdolabı"
 readingTime: "6 dakikalık okuma"
 image: "/repair/blog-3.webp"
 ---
 
-Bir çatı bir programa göre arızalanmaz. Suyun bulunduğu, rüzgarın çektiği ve son onarımın kötü yapıldığı yerde arızalanır. Malzeme aralığı belirler, ancak ayrıntılar tarihi belirler.
-
-## Beklenen ömürler
-
-- Doğal kayrak taşı: Eğer sabitlemeler bu kadar uzun süre dayanırsa 75 ila 100 yıl arası
-- Beton kiremit: 40 ila 50 yıl
-- Kil kiremit: 50 ila 60 yıl
-- Asfalt kiremit: 15 ila 25 yıl
-- Düz çatı, tek katlı membran: 20 ila 30 yıl
-- Düz çatı, keçe: 10 ila 15 yıl
-
-Bunlar iyi kurulmuş bir çatı için aralıklardır. Yetersiz havalandırma veya kötü yanıp sönme, bunları yarıya indirebilir.
+Buzdolabı bir takvimle bozulmaz. Kapı contasının tutmadığı, tahliyenin tıkandığı veya kompresörün zorlandığı yerde bozulur. Kullanım, yerleşim ve yapılan bakım ömrü belirler.
 
 ## Hemen onarım anlamına gelen işaretler
 
-**Kaldırılan veya kaydırılan fayanslar.** Genellikle yereldir. Genellikle kırık bir klips veya paslanmış bir çivi.
+**Kapı contası aralık bırakıyor.** Conta esnekliğini kaybettiğinde soğuk kaçar, motor daha çok çalışır. Conta değişimi genellikle yerel bir iştir.
 
-**Oluktaki granüller.** Asfalt kiremitli çatıda bu, yüzeyin aşınmasıdır. Fırtınadan sonra birkaç granül normaldir. Her ay düzenli bir akış değildir.
+**İçeride su birikiyor.** Tahliye tıkanmış olabilir. Suyun yeri, arızanın yerini her zaman göstermez.
 
-**Tavandaki nemli lekeler.** Su hareket ediyor. Leke nadiren deliğin altında olur, bu yüzden tahmin etmek yerine araştırırız.
+**Aşırı buzlanma.** No-frost bir modelde buzlanma normal değildir. Defrost, sensör veya tahliye kontrol edilmelidir.
 
-**Çatı katında gün ışığı.** Görebiliyorsanız su içeri girebilir.
+**Ses ve titreşim.** Fan, kompresör veya zemin kaynaklı olabilir. Sesin kaynağı ayrılmadan parça değiştirilmez.
 
-## Değiştirme planı anlamına gelen işaretler
+**Soğutmama.** Termostat, fan, gaz kaçağı veya kompresör aynı belirtiyi verebilir. Önce neden bulunur.
 
-**Kirişler arasında sarkma.** Bu yüzey değil yapıdır ve düzelmez.
+## Değişim planı anlamına gelen işaretler
 
-**Bir alanda birden fazla onarım.** Çatıya üç kez yama yapıldıktan sonra dördüncü yama genellikle ödemeye değer son yamadır.
+**Kompresör sürekli çalışıyor ve soğutma yok.** Kaçak veya kompresör arızası birlikte olabilir. Onarımın kapsamı ölçülmeden karar verilmez.
 
-**Kaldırma kenarları olan yaygın yosun.** Yosun, suyu fayansın üzerinde tutar ve kökleri kucakların altında çalışır. Temizleme ancak alttaki yüzeyin hala sağlam olması durumunda yardımcı olur.
+**Gövde ve iç yüzeyde ağır pas.** Pas, yalıtımı ve hijyeni etkiler. Yerel onarım kalıcı olmayabilir.
 
-**Keçe düz çatıda 15 yılı aşkın süredir.** Keçe içten dışa doğru arızalanır. Yukarıdan yorgun göründüğünde, alttaki güvertenin zaten çalışmaya ihtiyacı olabilir.
+**Birden fazla arıza bir arada.** Soğutmama, su akıtma ve ses aynı anda varsa toplam maliyet önemlidir.
 
-## Onarın mı yoksa değiştirin mi?
+**Parça bulunamıyor.** Eski modelde parça yoksa zorlamak yerine seçenekler konuşulur.
 
-Dürüst cevap, beş değil on yıllık bir maliyet karşılaştırmasıdır. Maliyetin beşte biri karşılığında iki yıl süren bir onarım genellikle doğrudur. Üç yılda üç onarım, taksitle ödediğiniz bir değişimdir.
+## Onarın mı, değiştirin mi?
 
-Herhangi bir karar vermeden önce çatının fotoğraflarını isteyin. Bir çatı ustası çatıya çıkmıyorsa, çatı için teklif yapmıyor demektir.
+Dürüst cevap, beş yıllık değil on yıllık maliyet karşılaştırmasıdır. Küçük bir onarımın birkaç yıl kazandırması doğru olabilir. Aynı arıza kısa sürede tekrarlıyorsa, yapılan iş bitmemiş demektir.
+
+Karar vermeden önce arızanın nedenini ve yapılacak işi yazılı olarak isteyin. BuzDoktor, buzdolabı tamiri ve kaçak tespiti yapar; önce nedeni söyler.

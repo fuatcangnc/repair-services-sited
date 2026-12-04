@@ -1,16 +1,26 @@
 ---
-title: "Services in Alaçam"
-description: "Services for customers in Alaçam, Samsun."
+title: "Alaçam'da Buzdolabı Tamiri"
+description: "Alaçam, Samsun'daki müşteriler için buzdolabı tamiri ve kaçak tespiti."
 place: "Alaçam"
-tldr: "We serve Alaçam, Samsun."
+tldr: "Alaçam'dan gelen buzdolabı arızalarına BuzDoktor çözümü."
 order: 41
 areaType: ilce
 parent: "Samsun"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Alaçam?"
-    answer: "We serve customers in Alaçam, Samsun."
+  - question: "Alaçam'da buzdolabı tamiri yapıyor musunuz?"
+    answer: "Alaçam'dan gelen buzdolabı tamiri taleplerini randevu ile planlıyor, arızayı yerinde değerlendiriyoruz."
+  - question: "Alaçam'da kaçak tespiti için ne gerekiyor?"
+    answer: "Alaçam'daki müşterilerimize cihazın soğutma durumunu ve gaz belirtilerini soruyor, kaçak tespitini buna göre yapıyoruz."
+  - question: "Alaçam'dan nasıl randevu alırım?"
+    answer: "Alaçam için telefon veya mesaj yeterli; uygun günü birlikte belirliyoruz."
 ---
 
-This page is a draft for Alaçam, Samsun. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+BuzDoktor Kadıköy merkezli çalışıyor; Alaçam'dan gelen buzdolabı tamiri ve kaçak tespiti taleplerini de randevu ile karşılıyor. Alaçam, Samsun–Bafra hattının batısında, ilçe merkezi ve köyleriyle geniş bir alana yayıldığı için talepleri önceden planlamak gerekiyor.
+
+**Ne yapıyoruz?** Buzdolabı tamiri ve kaçak tespiti. Cihaz soğutmuyor, alt bölme ısınıyor ya da gaz kokusu geliyorsa önce kaçağın olup olmadığına bakıyoruz; sonra onarım yolunu anlatıyoruz.
+
+**Yol tarifi:** Alaçam ilçe merkezinden Samsun–Bafra karayoluna çıkın, Samsun yönüne ilerleyin. Şehirlerarası otobüsle İstanbul'a, oradan Kadıköy'e geçiş yapılabilir; gelmeden önce adresi teyit edin.
+
+**Yerel çevre:** Alaçam'daki esnaf, apartman yöneticileri ve site görevlileriyle iletişimdeyiz; arıza bilgisini onlar üzerinden de alıyoruz. Alaçam'da buzdolabı tamiri veya kaçak tespiti için bize yazın.

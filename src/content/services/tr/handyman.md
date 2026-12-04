@@ -1,28 +1,35 @@
 ---
 urlSlug: "tamirci"
-title: "Tamirci"
-description: "Küçük işlerinizi tamamlaması için güvenilir bir tamirci kiralayarak hafta sonunuzu kaybetmeden yapılacaklar listenizi işaretleyin."
-badge: "Tamirci"
-heroTitle: "Sonunda liste tamamlandı"
-heroText: "Raflar, perde rayları, demonte mobilyalar, yalıtım, rötuşlar ve hiçbir zaman tamamlanamayan tüm işler."
-icon: "lucide:wrench"
+title: "Buzlanma ve no-frost arızası"
+description: "No-frost buzdolabında buzlanma normal değildir. Defrost, sensör, tahliye ve conta kontrol edilir."
+badge: "Buzlanma"
+heroTitle: "Buzlanma kendi kendine geçmez"
+heroText: "No-frost bir modelde arka duvar buz tutuyorsa defrost sistemi, sensör veya tahliye kontrol edilmelidir."
+icon: "lucide:snowflake"
 image: "/repair/service-handyman.webp"
-duration: "Rezerve edilen slot"
+duration: "Arıza tespiti sonrası"
 order: 11
 ---
-Bazı işler bir uzman için çok küçük ve keyif alınamayacak kadar karmaşıktır. Tamirci hizmetimizin amacı da budur: yarım günlük, tek ziyarette görevlendirilen yetkin bir çift el.
+Buzlanma, buzdolabının normal çalışmasının bir parçası gibi görünse de no-frost modellerde aşırı buz bir arıza işaretidir. Buz, soğuk havanın dolaşmasını engeller.
+
+## Neden olur
+
+- Defrost rezistansı veya defrost sistemi arızası
+- Sıcaklık sensörünün yanlış okuması
+- Tahliye kanalının tıkanması
+- Kapı contasının aralık bırakması
+- Kapının uzun süre açık kalması
+- Fanın buz nedeniyle durması
 
 ## Ne yapıyoruz
 
-- Raflar, aynalar ve perde rayları
-- Düz paket mobilya montajı
-- Sızdırmazlık, doldurma ve küçük onarımlar
-- Resim asma ve TV montajı
-- Kapı ayarları ve donanımı
-- Yarım veya tam günlük iş listeleri
+- Buzlanmanın kaynağını ayırma
+- Defrost ve sensör kontrolü
+- Tahliye kanalı kontrolü
+- Kapı contası ve kapı kapanması kontrolü
+- Buzu kırmadan kontrollü çözme
+- Onarım sonrası tekrar buzlanma kontrolü
 
-Bir duvarın çıta ve sıva, mühendislik tuğlası veya yeni inşa edilmiş bir dikme olabileceği Londra konut stoğunda önemli olan, üzerinde çalıştığımız malzeme için bağlantı elemanlarını ve aletleri getiriyoruz.
+## Ne beklenebilir
 
-## Ne beklenebilir?
-
-Bir sabah veya öğleden sonra rezervasyon yaptırın ve bize listeyi verin. Bunu mantıklı olan sıraya göre inceliyoruz ve bunun yerine bir şeyin uzman bir ticarete ihtiyacı olup olmadığını size söylüyoruz.
+Buzu bıçak veya tornavidayla kazımak iç yüzeye zarar verir. Bu da yeni bir kaçak veya soğutma sorunu çıkarır. BuzDoktor, Kadıköy'de buzdolabı tamiri yapar.

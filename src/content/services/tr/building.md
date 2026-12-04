@@ -1,28 +1,36 @@
 ---
 urlSlug: "bina"
-title: "Bina"
-description: "Sıvadan boyamaya kadar, Londra'nın önde gelen inşaatçılarının inşaat işleriyle evinizi dönüştürün."
-badge: "Bina"
-heroTitle: "İnşaat işi, sorumlu bir ekip"
-heroText: "Bir proje yöneticisi tarafından koordine edilen sıvama, boyama, fayans, genişletme ve yapısal değişiklikler."
-icon: "lucide:building-2"
+title: "Soğutmama arızası"
+description: "Buzdolabı çalışıyor ama soğutmuyorsa neden termostat, fan, conta veya kaçak olabilir. Önce nedeni ayırırız."
+badge: "Soğutmama"
+heroTitle: "Çalışıyor ama soğutmuyor"
+heroText: "Motor sesi var diye sorun motor değildir. Soğutmayan buzdolabında önce hava akışı, conta ve gaz devresi kontrol edilir."
+icon: "lucide:thermometer-snowflake"
 image: "/repair/service-building.webp"
-duration: "Proje planlandı"
+duration: "Arıza tespiti sonrası"
 order: 7
 ---
-Esnaflar arasındaki bağlantının sahibi kimse olmadığında inşaat işleri ters gidiyor. Sıvacı elektrikçiyi suçluyor, elektrikçi planları suçluyor ve müşteri yarım kalmış bir odayla baş başa kalıyor. Tüm işi tek bir proje yöneticisinin altında yürütüyoruz, böylece aranacak tek bir kişi oluyor.
+Buzdolabı çalışıyor, ışığı yanıyor ama içerisi soğumuyorsa tek bir parçayı suçlamak yanlış olur. Aynı belirti birkaç farklı arızadan çıkabilir.
+
+## Olası nedenler
+
+- Kapı contasının aralık bırakması
+- İç fanın durması veya yavaşlaması
+- Termostat veya sensörün yanlış okuması
+- Tahliye tıkanıklığı ve buzlanma
+- Gaz kaçağı
+- Kompresör veya röle arızası
+- Elektronik kartın kompresörü devreye almaması
 
 ## Ne yapıyoruz
 
-- Sıvama, sıvama ve sıyırma
-- Boyama ve dekorasyon
-- Fayans, banyo ve mutfaklar
-- Saplama duvarları ve yapısal açıklıklar
-- Uzantılar ve çatı katı dönüşümleri
--İmar mevzuatı koordinasyonu
+- Kapı ve conta kontrolü
+- Fan ve hava akışı kontrolü
+- Derece ve sensör ölçümü
+- Buzlanma ve tahliye kontrolü
+- Kaçak şüphesinde kaçak tespiti
+- Kompresör ve elektrik devresi kontrolü
 
-Yazılı bir programla başlıyoruz: Hangi hafta ne olacak, su ve elektrik kesildiğinde, oda ne zaman tekrar kullanılabilir hale gelecek. Bu süre boyunca tek bir iletişim noktasına sahip olursunuz.
+## Ne beklenebilir
 
-## Ne beklenebilir?
-
-İnşaat yönetmeliklerinin geçerli olduğu durumlarda, bildirimi ve denetimleri biz hallederiz ve sonunda sertifikaları teslim ederiz.
+Soğutmama, kaçak varsa dolumla düzelmez. Önce kaçak bulunur. Parça gerekiyorsa onarım kapsamı ve süresi önceden söylenir. BuzDoktor, Kadıköy'de buzdolabı tamiri yapar.

@@ -1,16 +1,24 @@
 ---
-title: "Services in Havza"
-description: "Services for customers in Havza, Samsun."
+title: "Havza Buzdolabı Tamiri"
+description: "Havza'da buzdolabı tamiri ve gaz kaçağı tespiti."
 place: "Havza"
-tldr: "We serve Havza, Samsun."
+tldr: "Havza'da buzdolabı tamiri ve kaçak tespiti yapıyoruz."
 order: 47
 areaType: ilce
 parent: "Samsun"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Havza?"
-    answer: "We serve customers in Havza, Samsun."
+  - question: "Havza'da buzdolabı tamiri için nasıl ulaşıyorum?"
+    answer: "Havza'daki adresi ve arızayı telefonda anlatın; uygun servis saatini birlikte belirliyoruz."
+  - question: "Havza'da gaz kaçağı tespiti yapıyor musunuz?"
+    answer: "Evet. Havza'da buzdolabı gaz kaçağı tespiti yapıyor, kaçak noktasını yerinde gösteriyoruz."
+  - question: "Havza Kaplıcaları çevresindeki otel ve pansiyonlara geliyor musunuz?"
+    answer: "Evet. Havza'da kaplıca çevresindeki otel, pansiyon ve lokantalara buzdolabı tamiri için servis veriyoruz."
 ---
 
-This page is a draft for Havza, Samsun. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Havza'da buzdolabı soğutmuyor, ses yapıyor ya da gaz kokusu geliyorsa Kadıköy'den servis veriyoruz. Evlerde, apartmanlarda, otel ve pansiyonlarda buzdolabı tamiri ile kaçak tespiti yapıyoruz.
+
+Havza Kaplıcaları'nı referans alın: Samsun-Ankara karayolu üzerinden Kavak yönüne ilerleyen güzergâh Havza merkezine iner; kaplıca ve çevresindeki konaklama yerleri bu yol üzerindedir.
+
+İlçedeki otel, pansiyon ve lokantalar ile apartman sakinleri buzdolabı arızalarında bizi arıyor. Kaçak şüphesinde önce tespit yapıyor, ardından tamirin nasıl ilerleyeceğini anlatıyoruz.
