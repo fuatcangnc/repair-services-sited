@@ -12,7 +12,7 @@ order: 6
 ---
 Çatı işi iki kez satılması en kolay ticarettir. Bir tüp dolgu macunu bir kış boyunca sızıntıyı durduracak ve bir sonraki kış başarısız olacak, bu sırada kirişler ıslanacaktır. Giriş noktasını buluyoruz, fotoğrafını çekiyoruz ve sebebini onarıyoruz.
 
-## Ne yapıyoruz
+## Ne yaptık
 
 - Sızıntı takibi ve onarımı
 - Kaymış ve kırılmış fayanslar
