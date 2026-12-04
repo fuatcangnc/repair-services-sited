@@ -1,44 +1,39 @@
 ---
 urlSlug: "kendin-yap-korku-hikayeleri-ters-giden"
-title: "Kendin Yap korku hikayeleri: ters giden en komik ev onarımları"
-description: "Duvarla birlikte inen bir raf, aydınlatma devresine bağlanan bir duş: YouTube'da güven içinde geçen bir hafta sonundan sonra mühendislerimizin düzeltmeye çağrıldığı işler."
+title: "Buzdolabı tamirinde kendin yap: ters giden komik hatalar"
+description: "Fişi çekmeden yapılan kontrol, bıçakla buz kazımak, kaçak testi yapmadan gaz dolumu düşünmek: sonrasında komik, o an pahalı hatalar."
 publishedAt: 2026-10-24
-category: "Evde bakım"
+category: "Buzdolabı bakımı"
 readingTime: "5 dakikalık okuma"
 image: "/repair/blog-1.webp"
 ---
 
-Her mühendisin muhtemelen müşterilere göstermemesi gereken fotoğraflardan oluşan bir klasörü vardır. Raf iki vidayla alçı panele tutturulmuştur. Duş pompası aydınlatma devresine bağlandı. Radyatör bilerek tavandan mutfağa boşaltılmıştı.
+Buzdolabı tamirinde en pahalı hatalar genellikle iyi niyetle başlar. Fişi çekmeden yapılan kontrol, gazı kendi başına eklemeye çalışmak, buzları bıçakla kazımak... Sonrasında komik görünür, o an pahalıdır.
 
-Sonrasında bunlar çok komik. O zamanlar pahalıdırlar.
+## Fişi çekmeden başlamak
 
-## Duvarı da yanında götüren raf
+Buzdolabını temizlerken veya arkasına bakarken fişi çekmemek en sık yapılan hatadır. Elektrikle çalışan bir cihazda kapak açmak, lambayı sökmek veya düğmeye basmak güvenli değildir.
 
-Alçıpan tek başına çok az tutar. 12 kg'lık yemek kitabı sırasına sahip 5 kg'lık bir rafın, tahtanın arkasındaki keresteye ulaşması veya yüke uygun uygun boşluk sabitlemeleri kullanması gerekir.
+## Buzu bıçakla kazımak
 
-Yaygın hata, sabitlemeyi duvarın neyden yapıldığına göre değil, alet kutusunda ne olduğuna göre seçmektir. Londra'da bir odada üç farklı malzeme var: tuğla, çıta ve alçı ve modern çivi.
+Dondurucudaki buzu bıçak veya tornavidayla kazımak iç yüzeyi çizebilir, soğutma devresine zarar verebilir. Buzu kendi kendine eritmek daha güvenlidir.
 
-## Aydınlatma devresindeki duş
+## Gazı kendi başına eklemeye çalışmak
 
-Kablo yolu ne kadar uygun görünürse görünsün, bir pompa ve bir ışık aynı devreye ait değildir. Aydınlatma devreleri aydınlatmaya uygun boyuttadır ve motor akım çekmeye başladığında koruyucu cihaz beklediğiniz şeyi yapmayacaktır.
+Buzdolabı gazı kapalı devrede çalışır. Kaçak bulunmadan yapılan dolum kısa sürede tekrar boşalır. Gaz işi ölçüm ve kaçak kontrolü ister.
 
-Bu genellikle duş çalışırken yanıp sönen ışıklar olarak kendini duyurur. Eğer evinizde bu oluyorsa duşu kullanmayı bırakın ve kontrol ettirin.
+## Altındaki suyu sadece silmek
 
-## Radyatör mutfağa aktı
-
-Radyatörün değiştirilmesi, vana kapanmayana kadar basit bir iştir. Daha sonra sistem boşalır ve su yer çekiminin karar verdiği yere gider; bu da nadiren yere koyduğunuz kovadır.
-
-Çözüm, havlu ve iyimserlik değil, herhangi bir şeyin bağlantısı kesilmeden önce bir boşaltma vanası ve hortumdur.
+Su akıtıyorsa drenaj tıkalı olabilir, conta kapanmıyor olabilir veya buzlanma vardır. Suyu silmek belirtiyi gizler; nedeni bulmaz.
 
 ## Aslında yanlış giden ne
 
-- Duvara değil alete göre seçilen sabitlemeler
-- Hiçbir zaman kendileri için derecelendirilmemiş devrelerdeki cihazlar
-- Su gidere gitmeden tahliye ediliyor
-- Yasa dışı ve tehlikeli olan niteliksiz gaz işine teşebbüs
+- Fiş çekmeden müdahale
+- Buzu kesici aletle kazımak
+- Kaçak testi yapmadan gaz dolumu düşünmek
+- Su akıtmasını sadece silmek
+- Sürekli açıp kapatarak sorunu büyütmek
 
 ## Ne zaman durmalı
 
-İş gaz, yeni bir devre, yapısal bir duvar veya fayanslı bir yüzeyin arkasında herhangi bir şey içeriyorsa durun. Bu dört kategori, küçük bir tasarrufun büyük bir faturaya dönüştüğü yerdir.
-
-Geriye kalan her şey adil bir oyundur. İlk önce doğru sabitlemeleri satın alın.
+İş gaz, elektrik, kompresör veya kapalı devreye giriyorsa durun. Buzdolabını fişten çekin ve servis çağırın. Geri kalan temizlik ve düzen işleri güvenle yapılabilir.

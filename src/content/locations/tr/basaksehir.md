@@ -1,16 +1,22 @@
 ---
-title: "Services in Başakşehir"
-description: "Services for customers in Başakşehir, İstanbul."
+title: "Başakşehir'de Buzdolabı Tamiri ve Gaz Dolumu"
+description: "Başakşehir'de buzdolabı tamiri ve gaz dolumu: gaz, kompresör ve termostat sorunları yerinde çözülür."
 place: "Başakşehir"
-tldr: "We serve Başakşehir, İstanbul."
+tldr: "Başakşehir'de buzdolabı tamiri ve gaz dolumu yapıyoruz."
 order: 7
 areaType: ilce
 parent: "İstanbul"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Başakşehir?"
-    answer: "We serve customers in Başakşehir, İstanbul."
+  - question: "Başakşehir'de site içindeki daireye geliyor musunuz?"
+    answer: "Evet. Başakşehir'deki sitelerde daire, güvenlik kulübesi ve ortak mutfak dolaplarına yerinde servis veriyoruz."
+  - question: "Başakşehir'de gaz dolumu kompresör arızasıyla birlikte olur mu?"
+    answer: "Önce kompresör ve termostat kontrol edilir; gaz dolumu gerekiyorsa kaçak kapatıldıktan sonra yapılır."
 ---
 
-This page is a draft for Başakşehir, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Başakşehir'de yüksek bloklar, siteler ve İkitelli OSB'ye giden bir hat var. Daire buzdolabı, site ortak mutfağı ve atölye dolabı için buzdolabı tamiri ve gaz dolumu yapıyoruz.
+
+Başakşehir Metrokent çevresinden Fatih Terim Stadyumu yönüne giden yol ile İkitelli OSB bağlantısı servis güzergâhımızda. Çam ve Sakura Şehir Hastanesi çevresindeki kafeler, OSB'deki atölyeler ve site yönetimleri de arıyor.
+
+Randevuda blok ve daire numarasını yazın; güvenlikten geçiş için de haber verin.

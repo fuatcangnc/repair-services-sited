@@ -1,28 +1,28 @@
 ---
 urlSlug: "bina"
-title: "Bina"
-description: "Sıvadan boyamaya kadar, Londra'nın önde gelen inşaatçılarının inşaat işleriyle evinizi dönüştürün."
-badge: "Bina"
-heroTitle: "İnşaat işi, sorumlu bir ekip"
-heroText: "Bir proje yöneticisi tarafından koordine edilen sıvama, boyama, fayans, genişletme ve yapısal değişiklikler."
-icon: "lucide:building-2"
+title: "Kompresör tamiri"
+description: "Buzdolabının motoru ses yapıyor veya hiç çalışmıyorsa kompresör ve çevresindeki parçalar kontrol edilir."
+badge: "Kompresör"
+heroTitle: "Kompresör arızası yerinde incelenir"
+heroText: "Ses, ısınma ve soğutmama şikayetlerinde kompresörün yanı sıra röle, termostat ve besleme kontrol edilir."
+icon: "lucide:cog"
 image: "/repair/service-building.webp"
-duration: "Proje planlandı"
+duration: "Yerinde kontrol"
 order: 7
 ---
-Esnaflar arasındaki bağlantının sahibi kimse olmadığında inşaat işleri ters gidiyor. Sıvacı elektrikçiyi suçluyor, elektrikçi planları suçluyor ve müşteri yarım kalmış bir odayla baş başa kalıyor. Tüm işi tek bir proje yöneticisinin altında yürütüyoruz, böylece aranacak tek bir kişi oluyor.
+Kompresör buzdolabının kalbi gibidir. Ancak kompresör denince akla gelen her arıza gerçekten kompresörden çıkmaz; röle, termostat veya elektrik beslemesi de aynı belirtiyi verebilir.
 
-## Ne yapıyoruz
+## Hangi durumlarda bakılır
 
-- Sıvama, sıvama ve sıyırma
-- Boyama ve dekorasyon
-- Fayans, banyo ve mutfaklar
-- Saplama duvarları ve yapısal açıklıklar
-- Uzantılar ve çatı katı dönüşümleri
--İmar mevzuatı koordinasyonu
+- Buzdolabı hiç soğutmuyor
+- Motor çalışıyor ama soğutma yok
+- Sürekli çalışıp duruyor
+- Aşırı ses veya titreşim
+- Kompresör çok ısınıyor
+- Elektrik kesintisi sonrası çalışmıyor
 
-Yazılı bir programla başlıyoruz: Hangi hafta ne olacak, su ve elektrik kesildiğinde, oda ne zaman tekrar kullanılabilir hale gelecek. Bu süre boyunca tek bir iletişim noktasına sahip olursunuz.
+Önce ölçüm yapar, arızanın kompresörden mi yoksa çevresindeki parçadan mı geldiğini ayırırız. Gereksiz parça değişimi önermeyiz.
 
 ## Ne beklenebilir?
 
-İnşaat yönetmeliklerinin geçerli olduğu durumlarda, bildirimi ve denetimleri biz hallederiz ve sonunda sertifikaları teslim ederiz.
+Yapılacak işi ve değişecek parçayı açıkça söyleriz. Onayınız olmadan işleme başlamayız.

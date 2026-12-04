@@ -1,27 +1,28 @@
 ---
-title: "Pest Control"
-description: "Protect your home from infestations with discreet pest control treatments carried out by licensed professionals."
-badge: "Pest control"
-heroTitle: "Discreet pest control"
-heroText: "Rats, mice, wasps, bed bugs and squirrels, treated by licensed technicians with follow-up visits included."
-icon: "lucide:bug"
+title: "No-Frost Fridge Repair"
+description: "Ice build-up, a fan that will not stop or a warm fridge? We check the defrost cycle, fan, heater and drain."
+badge: "No-frost repair"
+heroTitle: "Ice build-up has a cause"
+heroText: "Defrost heaters, timers, fans and drains checked on no-frost fridges."
+icon: "lucide:snowflake"
 image: "/repair/service-pest-control.webp"
-duration: "Same day"
+duration: "On-site visit"
 order: 10
 ---
-Pests rarely announce themselves. What you notice is the noise, the droppings or the bites, and by then the colony is established. We survey the property, identify the species and treat the actual problem rather than the symptom.
+
+A no-frost fridge has a fan, a heater, a timer and a drain. When one of them fails, ice builds up where it should not. Clearing the ice without fixing the cause brings it back.
 
 ## What we do
 
-- Rat and mouse treatment
-- Wasp and hornet nest removal
-- Bed bug and flea treatment
-- Squirrel and bird proofing
-- Cockroach and ant treatment
-- Proofing and follow-up visits
+- No-frost cooling faults
+- Defrost heater and timer checks
+- Fan motor faults
+- Ice build-up diagnosis
+- Drain blockage clearing
+- Temperature test after repair
 
-Treatments are discreet and safe for children and pets when used as directed. We tell you how long to keep a room clear and what to expect afterwards.
+We check the defrost cycle, not just the ice. A blocked drain can look like a defrost fault, and a failed fan can look like a gas fault.
 
 ## What to expect
 
-Follow-up visits are included, because a single treatment that is never checked is not a finished job.
+We test the fridge after the repair and explain how to keep the drain clear. If the fault is in the sealed gas circuit, we tell you before starting.

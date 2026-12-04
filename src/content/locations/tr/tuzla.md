@@ -1,16 +1,24 @@
 ---
-title: "Services in Tuzla"
-description: "Services for customers in Tuzla, İstanbul."
+title: "Tuzla'da Buzdolabı Tamiri"
+description: "Tuzla'da buzdolabı tamiri ve gaz dolumu. Gaz, kompresör ve termostat sorunlarına yerinde çözüm."
 place: "Tuzla"
-tldr: "We serve Tuzla, İstanbul."
+tldr: "Tuzla'da tersane, lojistik ve site mutfaklarına randevu ile gidiyoruz."
 order: 36
 areaType: ilce
 parent: "İstanbul"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Tuzla?"
-    answer: "We serve customers in Tuzla, İstanbul."
+  - question: "Tuzla'da buzdolabı tamiri yerinde mi yapılıyor?"
+    answer: "Evet. Gaz dolumu, kompresör ve termostat işlerini yerinde yapıyoruz; cihazı taşımanız gerekmiyor."
+  - question: "Tuzla Tersanesi ve Şifa Mahallesi'ne geliyor musunuz?"
+    answer: "Tuzla'nın tamamına geliyoruz: merkez, Şifa, Aydınlı, tersane çevresi ve sahil. Adresi telefonda netleştiriyoruz."
+  - question: "Tuzla'da gaz dolumu ne zaman gerekir?"
+    answer: "Buzdolabı soğutmuyor, motor sürekli çalışıyor ya da arka panelde buzlanma varsa gaz ve kaçak kontrolü gerekiyor. Bakıp söylüyoruz."
 ---
 
-This page is a draft for Tuzla, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Tuzla, İstanbul'un doğusunda tersaneleri, lojistik depoları ve büyük siteleriyle yoğun bir ilçe. Buradaki mutfaklar sabah erken açılıyor, bu yüzden buzdolabı arızası beklemez. Kadıköy'den Tuzla'ya randevu ile gidiyoruz; gaz, kompresör ve termostat sorununu yerinde çözüyoruz.
+
+Yol tarifi: D100 üzerinden Tuzla'ya girip İDO iskelesi yönüne dönüyoruz; Tuzla Belediyesi, tersane girişi ve sahil hattı bizim için tanıdık. Şifa ve Aydınlı tarafına giderken E80 bağlantısını kullanıyoruz.
+
+Çalıştığımız yerler: site ve apartman yönetimleri, tersane çevresindeki esnaf lokantaları, lojistik depolarının personel mutfakları. Randevuyu vardiya saatine göre de ayarlıyoruz.

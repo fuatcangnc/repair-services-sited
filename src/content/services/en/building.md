@@ -1,27 +1,28 @@
 ---
-title: "Building"
-description: "From plastering to painting, transform your home with building works from London's leading builders."
-badge: "Building"
-heroTitle: "Building work, one accountable team"
-heroText: "Plastering, painting, tiling, extensions and structural alterations, coordinated by one project manager."
-icon: "lucide:building-2"
+title: "Compressor Repair"
+description: "Clicking, humming or a fridge that will not start? We test the start parts first, then the compressor, before replacing anything."
+badge: "Compressor"
+heroTitle: "Compressor faults tested, not guessed"
+heroText: "Start relay, capacitor and compressor checks, with replacement only when the test says so."
+icon: "lucide:cog"
 image: "/repair/service-building.webp"
-duration: "Project planned"
+duration: "On-site visit"
 order: 7
 ---
-Building work goes wrong when nobody owns the join between trades. The plasterer blames the electrician, the electrician blames the plans, and the customer is left holding a half-finished room. We run the whole job under one project manager so there is one person to call.
+
+The compressor is the pump that moves refrigerant around the circuit. When it fails, the fridge may click, hum, run hot or not start at all. But a clicking fridge does not always need a compressor.
 
 ## What we do
 
-- Plastering, rendering and skimming
-- Painting and decorating
-- Tiling, bathrooms and kitchens
-- Stud walls and structural openings
-- Extensions and loft conversions
-- Building regulations coordination
+- Compressor start and run tests
+- Relay and capacitor checks
+- Clicking or humming diagnosis
+- Compressor replacement
+- System check after fitting
+- Advice when repair is not economic
 
-We start with a written programme: what happens in which week, when the water and power go off, and when the room is usable again. You get a single point of contact for the duration.
+We test the start components first. A relay or capacitor is cheaper than a compressor, and it is often the real fault.
 
 ## What to expect
 
-Where building regulations apply, we handle the notice and the inspections and hand over the certificates at the end.
+Compressor work touches the sealed gas circuit, so it is not a DIY job. We test pressures and temperatures after the repair and explain what was found.

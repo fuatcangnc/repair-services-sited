@@ -1,27 +1,28 @@
 ---
-title: "Appliances"
-description: "Prevent disruption from faulty appliances with professional installation and repair services."
-badge: "Appliances"
-heroTitle: "Appliance installation and repair"
-heroText: "Ovens, hobs, washing machines, dishwashers and extractors, installed safely and connected properly."
-icon: "lucide:washing-machine"
+title: "Door Seal Replacement"
+description: "A torn fridge gasket lets cold air out and damp air in. We replace the seal, check the door and test the temperature."
+badge: "Door seal"
+heroTitle: "A seal that keeps the cold in"
+heroText: "Fridge and freezer door seals replaced, doors aligned and condensation checked."
+icon: "lucide:door-closed"
 image: "/repair/service-appliances.webp"
-duration: "Same day"
+duration: "Booked visit"
 order: 9
 ---
-Most appliance faults come down to installation: a washer on an uneven floor, a dishwasher draining into the wrong trap, an oven wired to a circuit that was never rated for it. We check the setup, not just the appliance.
+
+A warm fridge, condensation on the frame, ice in a corner: the door seal is often the cause. A torn gasket lets cold air out and damp air in, so the fridge works harder and the food suffers.
 
 ## What we do
 
-- Washing machine and dishwasher installation
-- Oven, hob and extractor fitting
-- Fridge and freezer installation
-- Fault diagnosis and repair
-- Safe electrical and plumbing connections
-- Old appliance removal
+- Door seal and gasket replacement
+- Door alignment
+- Condensation and ice checks
+- Fridge and freezer seals
+- Seal fit test
+- Advice on care
 
-We install and repair the everyday machines that keep a household running, and we test them through a full cycle before we leave.
+We check the seal with a simple paper test and look at the hinges. A door that hangs low will not seal, even with a new gasket.
 
 ## What to expect
 
-Where a manufacturer's warranty applies, we tell you before we touch anything so the cover stays valid.
+A poor seal can restore temperature without touching the gas circuit. If the gas circuit also needs work, we tell you before starting.

@@ -1,47 +1,50 @@
 ---
-title: "How long does a roof last? Signs it may need replacing"
-description: "Slate, tile and flat roofs age at different speeds. The signs that matter, the ones that do not, and when a repair is the better buy."
+title: "How long does a fridge last? Signs that mean repair, not replacement"
+description: "A fridge does not fail on a schedule. The signs that matter, the ones that do not, and when a repair is the better buy."
 publishedAt: 2026-11-18
-category: "Roofing"
+category: "Fridge care"
 readingTime: "6 min read"
 image: "/repair/blog-3.webp"
 ---
 
-A roof does not fail on a schedule. It fails where water sits, where the wind pulls, and where the last repair was done badly. The material sets the range, but the details decide the date.
+A fridge does not fail on a schedule. It fails where heat cannot escape, where a seal leaks, or where a part has been working without rest. Use and placement matter more than age alone.
 
-## Expected lifespans
+## Signs that mean check now
 
-- Natural slate: 75 to 100 years, if the fixings last that long
-- Concrete tile: 40 to 50 years
-- Clay tile: 50 to 60 years
-- Asphalt shingle: 15 to 25 years
-- Flat roof, single-ply membrane: 20 to 30 years
-- Flat roof, felt: 10 to 15 years
+**Warm fridge, cold freezer.** Airflow, defrost or thermostat. Usually repairable.
 
-These are ranges for a well-installed roof. Poor ventilation or a bad flashing can halve them.
+**Condensation or ice in the corner.** A seal, a blocked drain or a defrost fault.
 
-## Signs that mean repair now
+**Door seal torn or loose.** Cold air leaves, damp air enters, the fridge works harder.
 
-**Lifted or slipped tiles.** Usually local. Usually a broken clip or a nail that has rusted through.
+**Running all the time.** A thermostat, a seal or a blocked condenser.
 
-**Granules in the gutter.** On an asphalt shingle roof this is the surface wearing down. A few granules after a storm is normal. A steady stream every month is not.
+**Clicking or humming.** Start relay, capacitor or compressor. Test before replacing.
 
-**Damp patches on the ceiling.** Water travels. The stain is rarely under the hole, which is why we survey rather than guess.
-
-**Daylight in the loft.** If you can see it, water can get in.
+**Water on the floor.** A blocked defrost drain or a split pipe.
 
 ## Signs that mean plan for replacement
 
-**Sagging between rafters.** This is structure, not surface, and it does not improve.
+**Repeat repairs in the same area.** Once a sealed system has been opened several times, the next repair may not be worth paying for.
 
-**Multiple repairs in one area.** Once a roof has been patched three times, the fourth patch is usually the last one worth paying for.
+**Compressor replaced and the fault returns.** The cause may be elsewhere, and the cabinet may not be worth more work.
 
-**Widespread moss with lifting edges.** Moss holds water against the tile and its roots work under the laps. Cleaning helps only if the surface underneath is still sound.
+**Rust through the cabinet.** This is structure, not surface. It does not improve.
 
-**Over 15 years on a felt flat roof.** Felt fails from the inside out. By the time it looks tired from above, the deck underneath may already need work.
+**Parts no longer available.** A good fridge with no parts is a cupboard.
 
 ## Repair or replace?
 
-The honest answer is a cost comparison over ten years, not five. A repair that buys two years for a fifth of the cost is usually right. Three repairs in three years is a replacement you are paying for in instalments.
+The honest answer is a cost comparison over a few years, not one. A repair that buys two years for a fifth of the cost is usually right. Three repairs in three years is a replacement you are paying for in instalments.
 
-Ask for photographs of the roof before any decision. If a roofer will not get on the roof, they are not quoting for the roof.
+Ask for the diagnosis before any part is ordered. If a repairer will not test the gas circuit and the controls, they are guessing.
+
+## What not to worry about
+
+A little noise when starting, warmth at the sides, and a small water tray are normal. Know your fridge, and notice when it changes.
+
+## When to stop
+
+Do not open the sealed gas circuit. Do not bypass the thermostat. If the fridge smells of burning or trips the power, unplug it and call.
+
+Soğuk Usta repairs gas, compressor and thermostat faults on site in Kadıköy, İstanbul.

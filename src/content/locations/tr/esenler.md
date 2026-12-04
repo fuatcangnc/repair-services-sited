@@ -1,16 +1,22 @@
 ---
-title: "Services in Esenler"
-description: "Services for customers in Esenler, İstanbul."
+title: "Esenler Buzdolabı Tamiri"
+description: "Esenler'de buzdolabı tamiri ve gaz dolumu; otogar çevresi ve apartmanlarda yerinde servis."
 place: "Esenler"
-tldr: "We serve Esenler, İstanbul."
+tldr: "Esenler'de buzdolabı tamiri ve gaz dolumu için yerinde servis."
 order: 16
 areaType: ilce
 parent: "İstanbul"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Esenler?"
-    answer: "We serve customers in Esenler, İstanbul."
+  - question: "Esenler'de buzdolabı tamiri otogar çevresinde yapılır mı?"
+    answer: "Evet. Esenler Otogarı çevresindeki iş yerlerine ve apartmanlara randevuyla geliyoruz; adresi önceden teyit ediyoruz."
+  - question: "Esenler'de gaz dolumu için kaçak kontrolü yapılır mı?"
+    answer: "Gaz dolumundan önce Esenler'deki adreste kaçak kontrolü yapılır. Kaçak yoksa gaz dolumu, kompresör ve termostat kontrolüyle birlikte planlanır."
 ---
 
-This page is a draft for Esenler, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Esenler'de otogar çevresi ve sık apartmanlar buzdolabı arızalarının yoğun olduğu yerler. Soğuk Usta, Esenler'e randevuyla gelir; gaz, kompresör ve termostat sorununu yerinde kontrol eder, buzdolabı tamiri ve gaz dolumu için plan yapar.
+
+Yön: TEM (O-3) üzerinden Esenler Otogarı çıkışına girin; otogarın karşısındaki Fevzi Çakmak ve Kazım Karabekir mahallelerine bu çıkıştan ulaşılır. Esenler Metro çevresinde ve Menderes Caddesi tarafında adresi önceden alıyoruz.
+
+Esenler'de otogar esnafı, apartman yönetimleri ve mahalle bakkallarıyla telefon üzerinden randevu kuruyoruz.

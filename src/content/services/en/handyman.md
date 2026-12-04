@@ -1,27 +1,28 @@
 ---
-title: "Handyman"
-description: "Tick off your to-do list without losing your weekend by booking a trusted handyman to complete your odd jobs."
-badge: "Handyman"
-heroTitle: "The list, finally done"
-heroText: "Shelves, curtain rails, flat-pack furniture, sealing, touching up and all the jobs that never quite get finished."
-icon: "lucide:wrench"
+title: "Fridge Maintenance"
+description: "A routine fridge check can catch a tired seal, dusty coils or a small gas fault before the food is at risk."
+badge: "Maintenance"
+heroTitle: "A fridge check before the breakdown"
+heroText: "Seals, hinges, ventilation, temperature and gas pressure checked in one visit."
+icon: "lucide:clipboard-check"
 image: "/repair/service-handyman.webp"
-duration: "Booked slot"
+duration: "Booked visit"
 order: 11
 ---
-Some jobs are too small for a specialist and too fiddly to enjoy. That is what our handyman service is for: a competent pair of hands for a half-day, booked in one visit.
+
+A fridge works quietly for years. Then one day the food is warm and the kitchen smells of trouble. A routine check can catch the small faults first: a tired seal, dusty coils, a blocked vent or a gas pressure that is not where it should be.
 
 ## What we do
 
-- Shelves, mirrors and curtain rails
-- Flat-pack furniture assembly
-- Sealing, caulking and small repairs
-- Picture hanging and TV mounting
-- Door adjustments and hardware
-- Job lists for a half or full day
+- Fridge check
+- Door seal and hinge check
+- Ventilation and condenser cleaning
+- Temperature check
+- Gas pressure check
+- Early fault advice
 
-We bring the fixings and tools for the material we are working with, which matters in London housing stock where a wall may be lath and plaster, engineering brick or a new-build stud.
+We look at how the fridge is installed as well as how it runs. A fridge with no space to breathe will never be efficient.
 
 ## What to expect
 
-Book a morning or an afternoon and give us the list. We work through it in the order that makes sense and tell you if something needs a specialist trade instead.
+Maintenance does not replace repair. If we find a fault, we explain the options and what happens next.

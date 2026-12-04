@@ -1,82 +1,82 @@
 {
   "meta": {
-    "title": "Meridian Plumbers | Londra'da Sıhhi Tesisat, Isıtma ve Elektrik Onarımı",
-    "description": "Londra'nın ısıtma, sıhhi tesisat, elektrik, kanalizasyon, marangozluk, çatı kaplama ve daha fazlası için onarım ve bakım ekibi. Bir saatlik acil müdahale, 7/24, tüm işlemler tek çatı altında.",
+    "title": "Soğuk Usta | Kadıköy'de Buzdolabı Tamiri ve Gaz Dolumu",
+    "description": "Kadıköy ve çevresinde buzdolabı tamiri ve gaz dolumu. Gaz, kompresör ve termostat sorunlarını yerinde çözer; arızanın nedenini anlatır, işi temiz bırakır.",
     "locale": "tr_TR"
   },
   "topbar": {
-    "notice": "24 saat ve acil durumlar",
-    "hours": "Haftanın 7 günü 24 saat açık"
+    "notice": "Buzdolabınız mı bozuldu?",
+    "hours": "Kadıköy ve çevresinde yerinde servis"
   },
   "nav": {
-    "emergency": "Acil Durum Onarımları",
-    "repairs": "Onarımlar ve Kurulumlar",
-    "renovations": "Tadilatlar",
-    "landlords": "Ev sahipleri",
-    "commercial": "Ticari",
+    "emergency": "Acil Onarımlar",
+    "repairs": "Onarımlar",
+    "renovations": "Gaz Dolumu",
+    "landlords": "Ev Sahipleri",
+    "commercial": "İş Yerleri",
     "about": "Hakkımızda",
-    "allTrades": "Tüm İşlemler",
+    "allTrades": "Tüm Hizmetler",
     "openMenu": "Menüyü aç",
     "primary": "Birincil"
   },
   "promo": {
-    "strong": "Banyo kurulumlarında %10 indirim.",
-    "text": "Ay sonundan önce banyo onarımınızı yaptırın"
+    "strong": "Buzdolabınız soğutmuyorsa sebebi belli olabilir.",
+    "text": "Gaz, kompresör veya termostat: gelip bakalım, ne olduğunu anlatalım"
   },
   "actions": {
     "call": "Bizi arayın",
-    "booking": "Rezervasyon talep et",
+    "booking": "Servis talep et",
     "viewServices": "Tüm hizmetlerimizi görüntüleyin",
-    "readArticle": "Makaleyi Oku",
-    "viewAllArticles": "Tüm makaleleri görüntüle",
+    "readArticle": "Yazıyı Oku",
+    "viewAllArticles": "Tüm yazıları görüntüle",
     "subscribe": "Abone ol",
     "contact": "Bize ulaşın",
     "backHome": "Ana sayfaya geri dön",
-    "sendRequest": "İstek gönder",
+    "sendRequest": "Talep gönder",
     "whatsapp": "WhatsApp"
   },
   "hero": {
-    "title": "Meridian Plumbers.\nLondra için kuruldu.",
-    "text": "Isıtma, sıhhi tesisat, elektrik, drenaj, marangozluk, çatı kaplama ve daha fazlası.",
+    "title": "Soğuk Usta.\nKadıköy'de buzdolabı tamiri.",
+    "text": "Gaz dolumu, kompresör ve termostat sorunları. Yerinde çözüm.",
     "image": "/repair/hero-desktop.webp",
     "mobileImage": "/repair/hero-mobile.webp",
-    "formLabel": "Şu konuda yardım istiyorum",
-    "formValue": "klima",
-    "formCta": "Rezervasyon talep et",
+    "formLabel": "Ne için yardım istiyorsunuz",
+    "formValue": "buzdolabı tamiri",
+    "formCta": "Servis talep et",
     "features": [
       {
-        "label": "1 saat Yanıt Süresi*"
+        "label": "Yerinde Onarım"
       },
       {
-        "label": "7/24 Ulaşılabilirlik"
+        "label": "Gaz Dolumu"
       },
       {
-        "label": "45 Yılı Aşkın Deneyim"
+        "label": "Kompresör ve Termostat"
       },
       {
-        "label": "Tüm İşlemler Tek Çatı Altında"
+        "label": "Kadıköy ve Çevresi"
       }
     ]
   },
   "services": {
-    "label": "İŞLERİMİZ",
-    "title": "Her ev hizmeti için yerel uzmanlar",
-    "intro": "Damlayan bir musluktan tamamen yeniden kablolamaya kadar, bir evin size sunduğu işler için tek bir ekip.",
-    "explore": "Keşfet",
+    "label": "HİZMETLERİMİZ",
+    "title": "Buzdolabınız için yerinde çözümler",
+    "intro": "Buzdolabı soğutmuyorsa, ses yapıyorsa ya da hiç çalışmıyorsa: gaz, kompresör ve termostat sorunlarına bakıyoruz.",
+    "explore": "İncele",
     "empty": "Aradığınız hizmeti göremiyor musunuz?",
     "emptyCta": "Tüm hizmetlerimizi görüntüleyin",
     "badge": "Hizmet",
     "whatWeDo": "ne yapıyoruz",
     "whatToExpect": "Ne beklenebilir?",
-    "bookTitle": "Ziyaret rezervasyonu yapın",
-    "bookText": "Bize neler olduğunu anlatın; biz de genellikle bir saat içinde bir mühendisi onaylayacağız."
+    "bookTitle": "Servis randevusu alın",
+    "bookText": "Buzdolabınızın ne yaptığını anlatın; gelip bakalım, sorunu yerinde söyleyelim."
   },
   "emergency": {
-    "title": "Acil bir durum mu var? biz müsaitiz\n7/24",
-    "text": "Acil bir durumda 1 saat içinde varmayı hedefliyoruz. Şimdi arayın",
-    "textStrong": "dakikalar içinde rezervasyon yapın.",
+    "title": "Buzdolabı bozuldu mu? yanınızdayız\ngün içinde",
+    "text": "Yiyecekleriniz bozulmadan gelip bakalım. Şimdi arayın",
+    "textStrong": "hemen randevu alın.",
     "image": "/repair/cta-van.webp",
-    "imageAlt": "Geceleri Londra caddesinde bir Meridian minibüsü"
+    "imageAlt": "Soğuk Usta servis aracı"
   },
   "testimonials": {
     "label": "YORUMLAR",
@@ -123,260 +123,260 @@
     ]
   },
   "stats": {
-    "title": "Rakamlarımız kendi adına konuşuyor...",
+    "title": "Buzdolabınızda olabilecek üç şey...",
     "items": [
       {
-        "value": "85%",
-        "text": "İlk seferde düzeltme oranı. Tüm onarımları aynı gün içinde çözmeyi hedefliyoruz.",
+        "value": "3",
+        "text": "Gaz, kompresör ve termostat. Sorunun hangisi olduğunu yerinde söylüyoruz.",
         "image": "/repair/stats-tools.webp"
       },
       {
-        "value": "100.000+",
-        "text": "Her yıl Londra genelinde tamamlanan işler.",
+        "value": "2",
+        "text": "Buzdolabı tamiri ve gaz dolumu. İkisi de aynı serviste.",
         "image": "/repair/stats-van.webp"
       },
       {
-        "value": "230+",
-        "text": "Esnaf Londra'nın 32 ilçesinin tamamında görev yaptı.",
+        "value": "1",
+        "text": "Adres: Kadıköy, İstanbul. Çevresine de geliyoruz.",
         "image": "/repair/stats-engineer.webp"
       }
     ],
     "accreditations": [
       {
-        "name": "GÜZEL",
-        "note": "Onaylandı\nYüklenici"
+        "name": "Buzdolabı\nTamiri",
+        "note": "Kompresör\nTermostat"
       },
       {
-        "name": "Gaz Kasası",
-        "note": "Kayıtlı"
+        "name": "Gaz\nDolumu",
+        "note": "Yerinde"
       },
       {
-        "name": "Güvenli Yüklenici",
-        "note": "Onaylandı"
+        "name": "Yerinde\nServis",
+        "note": "Kadıköy"
       },
       {
-        "name": "ŞAS",
-        "note": "Akredite"
+        "name": "Arıza\nTespiti",
+        "note": "Sebebi anlatılır"
       },
       {
-        "name": "NFRC",
-        "note": "Çatı kaplama mükemmelliğinde lider"
+        "name": "Temiz\nİş",
+        "note": "Bıraktığımız gibi"
       },
       {
-        "name": "FMB",
-        "note": "Usta İnşaatçılar"
+        "name": "Ulaşım",
+        "note": "İstanbul"
       }
     ]
   },
   "locations": {
-    "wordmark": "İçin tasarlandı\nLondra",
-    "title": "Hizmet verdiğimiz alanlar",
-    "text": "Başlamaya hazır mısınız? Posta kodunuzu girin veya",
+    "wordmark": "Kadıköy\nİstanbul",
+    "title": "Hizmet verdiğimiz yerler",
+    "text": "Buzdolabınız için servis mi gerekiyor? Adresinizi yazın veya",
     "linkLabel": "tüm konumları görüntüle",
     "linkHref": "/locations/",
-    "placeholder": "Posta kodunuzu girin",
+    "placeholder": "Adresinizi veya mahallenizi yazın",
     "cta": "Ara",
     "image": "/repair/london-van.webp",
-    "imageAlt": "Meridian minibüsü ve Londra silueti",
+    "imageAlt": "Soğuk Usta servis aracı ve Kadıköy",
     "badge": "Hizmet alanları",
-    "intro": "Şehrin dört bir yanına konuşlanmış mühendislerimizle Londra'nın her ilçesini kapsıyoruz. Yerel müdahale süreleri, yol tarifleri ve orada en çok yaptığımız onarımlar için bölgenizi seçin.",
+    "intro": "Kadıköy merkezliyiz; çevredeki mahallelere de gidiyoruz. Bölgenizi seçin, yerinde servis ve yol tarifi bilgisi alın.",
     "areas": "Hizmet alanları",
     "servicesIn": "{place}'da sunduğumuz hizmetler",
-    "whereWeOffer": "{service}'yi nerede sunuyoruz?",
+    "whereWeOffer": "{service} hizmetini nerede veriyoruz?",
     "faq": "Sık sorulan sorular",
-    "directions": "Yol tarifleri ve yerel ayrıntılar",
+    "directions": "Yol tarifi ve yerel bilgiler",
     "all": "Tüm alanları görüntüle",
-    "postcode": "Posta kodunuzu girin",
+    "postcode": "Adresinizi yazın",
     "search": "Ara",
-    "bandTitle": "Londra'nın 32 ilçesinin tamamına hizmet veriyor"
+    "bandTitle": "Kadıköy ve çevresine yerinde servis"
   },
   "why": {
-    "eyebrow": "LONDRA NEDEN BİZİ SEÇTİ?",
-    "title": "Bize ihtiyacınız olduğunda yanınızdayız",
+    "eyebrow": "NEDEN SOĞUK USTA?",
+    "title": "Buzdolabınız için doğru adres",
     "items": [
       {
-        "title": "7/24 Ulaşılabilirlik",
-        "text": "Gece veya gündüz her zaman buradayız ve çağrınıza cevap vermeye hazırız.",
+        "title": "Yerinde Servis",
+        "text": "Buzdolabını taşımanıza gerek yok; gelip yerinde bakıyoruz.",
         "image": "/repair/why-247.webp"
       },
       {
-        "title": "1 Saatlik Yanıt",
-        "text": "Londra genelinde 230'dan fazla minibüsle en önemli anlarda hızlı hareket ediyoruz.",
+        "title": "Sebebi Anlatılır",
+        "text": "Ne olduğunu sade bir dille söylüyoruz, değişen parçayı gösteriyoruz.",
         "image": "/repair/why-response.webp"
       },
       {
-        "title": "45 Yılı Aşkın Deneyim",
-        "text": "45 yılı aşkın süredir müşterilerimize güvenebilecekleri hizmetler sunarak yardımcı oluyoruz.",
+        "title": "Gaz Dolumu",
+        "text": "Gaz eksiğini yerinde tamamlıyoruz. Buzdolabı tamirini de aynı serviste yapıyoruz.",
         "image": "/repair/why-experience.webp"
       },
       {
-        "title": "Haftanın 7 Günü Aynı Fiyatlar",
-        "text": "Programınıza uygun fiyatlar. Hiçbir gizli maliyet veya ek ücret yoktur.",
+        "title": "Temiz Bırakırız",
+        "text": "Çalıştığımız yeri toplar, mutfağınızı bulduğumuz gibi bırakırız.",
         "image": "/repair/why-prices.webp"
       }
     ]
   },
   "offer": {
-    "title": "Banyo kurulumlarında %10 indirim",
-    "text": "Ay sonundan önce %10 indirimli kurulumlarla hayalinizdeki banyonun kurulumunu yaptırın. Yalnızca sınırlı süre.",
-    "note": "Şartlar ve Koşullar geçerlidir.",
-    "cta": "DAHA FAZLA BİLGİ EDİNİN",
-    "badgeTop": "AL",
-    "badgeBig": "10%",
-    "badgeBottom": "KAPALI",
+    "title": "Buzdolabı soğutmuyorsa",
+    "text": "Buzdolabınızın soğutmaması gaz eksiğinden de kompresör veya termostat arızasından da olabilir. Gelip bakalım, sebebini söyleyelim.",
+    "note": "Yerinde servis.",
+    "cta": "BİLGİ ALIN",
+    "badgeTop": "GAZ",
+    "badgeBig": "DOLUM",
+    "badgeBottom": "YERİNDE",
     "image": "/repair/offer-bathroom.webp",
-    "imageAlt": "Bağımsız küvetli yeni kurulmuş bir banyo"
+    "imageAlt": "Servis sırasında açılmış buzdolabı"
   },
   "blog": {
-    "title": "En son haberler ve güncellemeler",
-    "text": "Tavsiye mi arıyorsunuz? Yararlı mülk bakımı ipuçlarımızı ve ipuçlarımızı okuyun ve Meridian Plumbers ile güncel kalın.",
-    "cta": "Tüm makaleleri görüntüle",
-    "read": "Makaleyi Oku",
+    "title": "Son yazılar ve bilgiler",
+    "text": "Buzdolabı bakımı için küçük ipuçları mı arıyorsunuz? Yazılarımızı okuyun, Soğuk Usta ile güncel kalın.",
+    "cta": "Tüm yazıları görüntüle",
+    "read": "Yazıyı Oku",
     "readTime": "dk okuma",
-    "empty": "Henüz makale yok."
+    "empty": "Henüz yazı yok."
   },
   "finalCta": {
-    "title": "7/24 yardım etmek için buradayız",
-    "text": "45 yılı aşkın tecrübemizle işi bitirmek için bize güvenebilirsiniz. Şimdi arayın",
-    "textStrong": "dakikalar içinde servis rezervasyonu yapın.",
+    "title": "Buzdolabınız için buradayız",
+    "text": "Gaz, kompresör, termostat: yerinde bakıp sorunu söylüyoruz. Şimdi arayın",
+    "textStrong": "hemen servis randevusu alın.",
     "image": "/repair/cta-help.webp",
-    "imageAlt": "Bir Meridian müşteri hizmetleri danışmanı aramayı yanıtlıyor"
+    "imageAlt": "Soğuk Usta danışmanı telefonu yanıtlıyor"
   },
   "contact": {
     "label": "İLETİŞİM",
-    "title": "Bir mühendise rezervasyon yaptırın",
-    "intro": "Bize neler olduğunu anlat. Telefona günün 24 saati cevap veriyoruz ve genellikle bir saat içinde ziyareti onaylıyoruz.",
+    "title": "Servis randevusu alın",
+    "intro": "Buzdolabınızın ne yaptığını anlatın. Arayın ya da formu doldurun; gelip yerinde bakalım.",
     "form": {
       "name": "Adınız",
       "phone": "Telefon numarası",
       "email": "E-posta adresi",
-      "postcode": "Posta kodu",
-      "service": "Hangi konuda yardıma ihtiyacınız var?",
-      "message": "Bize biraz daha fazlasını anlat",
-      "submit": "İstek gönder",
-      "note": "Bu ayrıntıları yalnızca ziyaretinizi düzenlemek için kullanırız."
+      "postcode": "İlçe / mahalle",
+      "service": "Hangi konuda yardım istiyorsunuz?",
+      "message": "Biraz daha anlatın",
+      "submit": "Talep gönder",
+      "note": "Bu bilgileri yalnızca servisinizi planlamak için kullanırız."
     },
     "details": [
       {
         "label": "Telefon",
-        "value": "020 7946 0958"
+        "value": "Bizi arayın"
       },
       {
         "label": "E-posta",
-        "value": "merhaba@meridianplumbers.co.uk"
+        "value": "E-posta gönderin"
       },
       {
         "label": "Ofis",
-        "value": "12 Vauxhall Köprüsü Yolu, Londra SW1V 1AA"
+        "value": "Kadıköy, İstanbul"
       },
       {
         "label": "Saatler",
-        "value": "Haftanın 7 günü, günün 24 saati"
+        "value": "Haftanın 7 günü"
       }
     ]
   },
   "about": {
     "label": "HAKKIMIZDA",
-    "title": "Londra'yı tamir etmekle geçen kırk yıl",
-    "intro": "Bir minibüs ve bir telefon rehberiyle başladık. Bugün 230'dan fazla mühendis her ilçede çalışıyor ve söz değişmedi: Yapacağımızı söylediğimizde gelin, gerektiği gibi onarın ve mekanı temiz bırakın.",
+    "title": "Buzdolabınız için yerinde çözüm",
+    "intro": "Gaz, kompresör ve termostat sorunlarını yerinde çözeriz. Ararsınız, geliriz, arızayı buluruz ve buzdolabınızı çalıştırırız; iş bitince mutfak toplu kalır.",
     "image": "/repair/why-247.webp",
-    "imageAlt": "Bir çağrı için gelen Meridian mühendisi",
+    "imageAlt": "Soğuk Usta ustası buzdolabı tamirinde",
     "values": [
       {
-        "title": "Bir takım, her takas",
-        "text": "Sıhhi tesisat, ısıtma, elektrik, drenaj, marangozluk, çatı kaplama ve inşaat işleri tek çatı altında; böylece kimse tek bir iş için üç şirketi kovalamak zorunda kalmıyor."
+        "title": "Tek usta, tek çağrı",
+        "text": "Gaz dolumu, kompresör ve termostat işleri aynı elden çıkar; kimse tek bir arıza için üç ayrı usta aramak zorunda kalmaz."
       },
       {
-        "title": "Başlamadan önce alıntılandı",
-        "text": "Telefonda fiyatı alırsınız ve faturada da aynı fiyatı alırsınız. Çağrı sürprizleri yok, hafta sonu ek ücreti yok."
+        "title": "İşe başlamadan konuşulur",
+        "text": "Telefonda arızayı anlatırsınız, usta yerinde bakar; ne yapılacağını ve neyin değişeceğini işe başlamadan söyler."
       },
       {
         "title": "Temiz, düzenli, saygılı",
-        "text": "Toz çarşafları indirildi, ayakkabılar çıkarıldı, çöpler götürüldü. Mühendislerimiz her gün çocukların, evcil hayvanların ve vardiyalı çalışanların bulunduğu evlerde çalışıyor."
+        "text": "Örtü serilir, ayakkabı çıkarılır, eski parça ve çöp götürülür. Ustalarımız her gün çocuklu, evcil hayvanlı ve vardiyalı çalışan evlerde çalışır."
       }
     ],
     "numbers": [
       {
-        "value": "1979",
-        "text": "İlk minibüsün yola çıktığı yıl"
+        "value": "7",
+        "text": "Haftanın her günü ulaşılabilir"
       },
       {
-        "value": "230+",
-        "text": "32 ilçedeki mühendisler"
+        "value": "3",
+        "text": "Yerinde bakılan sorun: gaz, kompresör, termostat"
       },
       {
-        "value": "100.000+",
-        "text": "Her yıl tamamlanan işler"
+        "value": "1",
+        "text": "Tek çağrı, tek usta"
       },
       {
-        "value": "4.9",
-        "text": "Müşterilerimizden gelen ortalama puan"
+        "value": "4",
+        "text": "Adımda tamir: ara, gel, bak, çalıştır"
       }
     ]
   },
   "pages": {
     "services": {
       "label": "HİZMETLERİMİZ",
-      "title": "Tüm işlemler tek çatı altında",
-      "intro": "Her hizmet taşeronlarımız tarafından değil, kendi mühendislerimiz tarafından verilmektedir. Neyin kapsam dahilinde olduğunu, maliyetinin ne kadar olduğunu ve size ne kadar çabuk ulaşabileceğimizi görmek için bir işlem seçin."
+      "title": "Buzdolabı tamiri ve gaz dolumu",
+      "intro": "İşler taşeronla değil, kendi ustamızla yapılır. Neyin kapsamda olduğunu ve nasıl ilerleyeceğimizi görmek için bir hizmet seçin."
     },
     "blog": {
       "label": "HABER",
       "title": "Haberler ve güncellemeler",
-      "intro": "İşi yapan kişilerden mülk bakımı tavsiyesi."
+      "intro": "İşi yapan ustadan buzdolabı bakımı tavsiyesi."
     },
     "about": {
       "label": "HAKKIMIZDA",
-      "title": "Meridian Plumbers Hakkında",
-      "intro": "Londra'da zamanında onarım üzerine kurulu bir onarım şirketi."
+      "title": "Soğuk Usta Hakkında",
+      "intro": "Kadıköy'de buzdolabı tamiri ve gaz dolumu."
     },
     "contact": {
       "label": "İLETİŞİM",
       "title": "Bize ulaşın",
-      "intro": "Arayın, e-posta gönderin veya formu gönderin; bir saat içinde size geri döneceğiz."
+      "intro": "Arayın veya formu doldurun; en kısa sürede size döneriz."
     },
     "search": {
       "label": "ARA",
       "title": "Ara",
-      "intro": "Bir hizmet, bir rehber veya bir sayfa bulun."
+      "intro": "Bir hizmet veya bir sayfa bulun."
     },
     "locations": {
       "label": "HİZMET ALANLARI",
       "title": "Hizmet verdiğimiz alanlar",
-      "intro": "Yerel mühendisler, yerel bilgi."
+      "intro": "Yerinde servis, yerel bilgi."
     }
   },
   "footer": {
-    "newsletterTitle": "En son haberleri, güncellemeleri ve özel teklifleri almak için kaydolun",
+    "newsletterTitle": "Haberleri ve güncellemeleri almak için kaydolun",
     "emailPlaceholder": "E-posta adresi",
     "subscribe": "Abone ol",
-    "address": "Meridian Plumbers Limited\nMeridian House\n1 Sail Street\nLondon",
+    "address": "Soğuk Usta\nKadıköy\nİstanbul",
     "columns": [
       {
-        "title": "Acil Durum Onarımları",
+        "title": "Acil Buzdolabı Tamiri",
         "links": [
           {
-            "label": "Acil Tesisatçı Hizmeti",
+            "label": "Acil buzdolabı tamiri",
             "href": "/services/plumbing/"
           },
           {
-            "label": "Drenaj Acil Durum Hizmetleri",
+            "label": "Acil gaz dolumu",
             "href": "/services/drains/"
           },
           {
-            "label": "Acil Kazan Onarımları",
+            "label": "Kompresör arızası",
             "href": "/services/heating/"
           },
           {
-            "label": "Acil Durum Isıtma Mühendisleri",
+            "label": "Termostat arızası",
             "href": "/services/heating/"
           },
           {
-            "label": "Acil Çatı Kaplama Onarımları",
+            "label": "Buzdolabı soğutmuyor",
             "href": "/services/roofing/"
           },
           {
-            "label": "Acil Servisler",
+            "label": "Tüm servisler",
             "href": "/services/"
           }
         ]
@@ -385,47 +385,47 @@
         "title": "Hizmetlerimiz",
         "links": [
           {
-            "label": "Sıhhi tesisat",
+            "label": "Buzdolabı tamiri",
             "href": "/services/plumbing/"
           },
           {
-            "label": "Isıtma",
+            "label": "Gaz dolumu",
             "href": "/services/heating/"
           },
           {
-            "label": "Elektrik",
+            "label": "Kompresör onarımı",
             "href": "/services/electrics/"
           },
           {
-            "label": "Drenaj",
+            "label": "Termostat onarımı",
             "href": "/services/drains/"
           },
           {
-            "label": "Marangozluk",
+            "label": "Gaz kaçağı kontrolü",
             "href": "/services/carpentry/"
           },
           {
-            "label": "Çatı kaplama",
+            "label": "Soğutmama sorunu",
             "href": "/services/roofing/"
           },
           {
-            "label": "Aletler",
+            "label": "Yerinde servis",
             "href": "/services/appliances/"
           },
           {
-            "label": "Klima",
+            "label": "Buzdolabı bakımı",
             "href": "/services/air-conditioning/"
           },
           {
-            "label": "Bina",
+            "label": "No-frost arızası",
             "href": "/services/building/"
           },
           {
-            "label": "Tamirci",
+            "label": "Su tahliye sorunu",
             "href": "/services/handyman/"
           },
           {
-            "label": "Haşere Kontrolü",
+            "label": "Servis talebi",
             "href": "/services/pest-control/"
           }
         ]
@@ -446,11 +446,11 @@
             "href": "/blog/"
           },
           {
-            "label": "Kariyer",
+            "label": "Çalışma Saatleri",
             "href": "/about/"
           },
           {
-            "label": "Oranlar",
+            "label": "Servis Talebi",
             "href": "/contact/"
           },
           {
@@ -462,7 +462,7 @@
             "href": "/locations/"
           },
           {
-            "label": "Ev Sahibi Hizmetleri",
+            "label": "Buzdolabı Hizmetleri",
             "href": "/services/"
           }
         ]
@@ -470,53 +470,53 @@
     ],
     "rights": "Tüm Hakları Saklıdır.",
     "company": "Şirket Numarası: 01234567 | KDV Numarası: 000 0000 00",
-    "network": "Bir kısmı"
+    "network": "Bir parçası"
   },
   "notFound": {
-    "title": "Bu sayfa sızıntıya neden oldu",
+    "title": "Bu sayfa soğudu",
     "text": "Aradığınız sayfa burada değil. Taşınmış olabilir veya bağlantı güncelliğini kaybetmiş olabilir.",
     "home": "Ana sayfaya geri dön"
   },
   "mega": {
     "emergency": {
-      "title": "Evde acil durum mu var?",
-      "text": "Daha fazla hasarı önlemek için hemen arayın. Tüm işlemleri tek bir çatı altında toplayarak, acil durumunuzu çözmek için bir saat içinde yanınızda olmayı hedefliyoruz.",
-      "callLabel": "Acil Durumlarda Bizi 7/24 Arayın",
+      "title": "Buzdolabınız mı bozuldu?",
+      "text": "Yiyecekleriniz bozulmadan hemen arayın. Kadıköy ve çevresinde yerinde servis yapıyoruz; arızayı aynı gün tespit edip çözüyoruz.",
+      "callLabel": "7/24 Buzdolabı Arıza Hattı",
       "image": "/repair/cta-help.webp",
-      "imageAlt": "Bir Meridyen danışmanı acil durum çağrısı alıyor",
+      "imageAlt": "Soğuk Usta teknisyeni buzdolabı arıza çağrısı alıyor",
       "items": [
         {
-          "label": "Sıhhi Tesisat Acil Durum",
+          "label": "Buzdolabı Tamiri",
           "href": "/services/plumbing/",
           "icon": "lucide:droplets"
         },
         {
-          "label": "Isıtma Acil Durumu",
+          "label": "Gaz Dolumu",
           "href": "/services/heating/",
           "icon": "lucide:flame"
         },
         {
-          "label": "Kazan Acil Durumu",
+          "label": "Kompresör Arızası",
           "href": "/services/heating/",
           "icon": "lucide:thermometer"
         },
         {
-          "label": "Elektriksel Acil Durum",
+          "label": "Termostat Arızası",
           "href": "/services/electrics/",
           "icon": "lucide:zap"
         },
         {
-          "label": "Drenaj Acil Durumu",
+          "label": "Su Akıtma",
           "href": "/services/drains/",
           "icon": "lucide:waves"
         },
         {
-          "label": "Çatı Acil Durum",
+          "label": "Soğutmama Sorunu",
           "href": "/services/roofing/",
           "icon": "lucide:home"
         },
         {
-          "label": "Haşere Acil Durumu",
+          "label": "Buzlanma",
           "href": "/services/pest-control/",
           "icon": "lucide:bug"
         }
@@ -524,357 +524,357 @@
     },
     "repairs": {
       "label": "TEMEL HİZMETLER",
-      "cta": "Bir mühendisle konuş",
+      "cta": "Usta ile konuş",
       "services": [
         {
-          "title": "Sıhhi tesisat",
+          "title": "Buzdolabı tamiri",
           "href": "/services/plumbing/",
           "image": "/repair/service-plumbing.webp",
           "subs": [
             {
-              "label": "Nem ve sızıntı tespiti",
+              "label": "Buzdolabı tamiri",
               "href": "/services/plumbing/"
             },
             {
-              "label": "Banyo sızıntısı tespiti",
+              "label": "Yerinde arıza tespiti",
               "href": "/services/plumbing/"
             },
             {
-              "label": "Engellenen duşlar",
+              "label": "Soğutmama sorunu",
               "href": "/services/plumbing/"
             },
             {
-              "label": "Tıkanmış lavabolar",
+              "label": "Buzlanma ve donma",
               "href": "/services/plumbing/"
             },
             {
-              "label": "Engellenen tuvaletler",
+              "label": "Su akıtma",
               "href": "/services/plumbing/"
             },
             {
-              "label": "Sıhhi tesisat kurulumları",
+              "label": "Motor ve fan arızası",
               "href": "/services/plumbing/"
             },
             {
-              "label": "Satın alma öncesi sıhhi tesisat araştırması",
+              "label": "Elektronik kart arızası",
               "href": "/services/plumbing/"
             },
             {
-              "label": "Sıhhi tesisat onarımı",
+              "label": "Kapı ve conta değişimi",
               "href": "/services/plumbing/"
             },
             {
-              "label": "Onarımlara dokunun",
+              "label": "Kontrol ve bakım",
               "href": "/services/plumbing/"
             }
           ]
         },
         {
-          "title": "Isıtma",
+          "title": "Gaz dolumu",
           "href": "/services/heating/",
           "image": "/repair/service-heating.webp",
           "subs": [
             {
-              "label": "Kazan onarımları",
+              "label": "Gaz dolumu",
               "href": "/services/heating/"
             },
             {
-              "label": "Kazan servisi",
+              "label": "Gaz kaçağı tespiti",
               "href": "/services/heating/"
             },
             {
-              "label": "Radyatör onarımları",
+              "label": "Gaz basıncı kontrolü",
               "href": "/services/heating/"
             },
             {
-              "label": "Güçle yıkama",
+              "label": "Kompresör değişimi",
               "href": "/services/heating/"
             },
             {
-              "label": "Termostatlar ve kontroller",
+              "label": "Termostat değişimi",
               "href": "/services/heating/"
             },
             {
-              "label": "Isı pompası servisi",
+              "label": "Soğutma sistemi kontrolü",
               "href": "/services/heating/"
             }
           ]
         },
         {
-          "title": "Elektrik",
+          "title": "Kompresör",
           "href": "/services/electrics/",
           "image": "/repair/service-electrics.webp",
           "subs": [
             {
-              "label": "Arıza bulma",
+              "label": "Kompresör arızası",
               "href": "/services/electrics/"
             },
             {
-              "label": "Soketler ve anahtarlar",
+              "label": "Kompresör değişimi",
               "href": "/services/electrics/"
             },
             {
-              "label": "Tüketici birimi yükseltmeleri",
+              "label": "Motor arızası",
               "href": "/services/electrics/"
             },
             {
-              "label": "EV şarj cihazı kurulumu",
+              "label": "Röle ve sigorta",
               "href": "/services/electrics/"
             },
             {
-              "label": "Aydınlatma kurulumu",
+              "label": "Kablo ve bağlantı",
               "href": "/services/electrics/"
             },
             {
-              "label": "EICR ve sertifikasyon",
+              "label": "Elektrik besleme kontrolü",
               "href": "/services/electrics/"
             }
           ]
         },
         {
-          "title": "Kanalizasyonlar",
+          "title": "Termostat",
           "href": "/services/drains/",
           "image": "/repair/service-drains.webp",
           "subs": [
             {
-              "label": "Tıkanmış kanalizasyonlar",
+              "label": "Termostat arızası",
               "href": "/services/drains/"
             },
             {
-              "label": "CCTV drenaj araştırmaları",
+              "label": "Termostat değişimi",
               "href": "/services/drains/"
             },
             {
-              "label": "Yüksek basınçlı püskürtme",
+              "label": "Isı ayarı tutmuyor",
               "href": "/services/drains/"
             },
             {
-              "label": "Kök kaldırma",
+              "label": "Sürekli çalışma",
               "href": "/services/drains/"
             },
             {
-              "label": "Drenaj onarımları",
+              "label": "Hiç soğutmama",
               "href": "/services/drains/"
             },
             {
-              "label": "Soğutucular ve septik tanklar",
+              "label": "Dijital gösterge arızası",
               "href": "/services/drains/"
             }
           ]
         },
         {
-          "title": "Marangozluk",
+          "title": "Soğutma sorunu",
           "href": "/services/carpentry/",
           "image": "/repair/service-carpentry.webp",
           "subs": [
             {
-              "label": "Kapılar ve kaplamalar",
+              "label": "Buzdolabı soğutmuyor",
               "href": "/services/carpentry/"
             },
             {
-              "label": "Döşeme",
+              "label": "Dondurucu eriyor",
               "href": "/services/carpentry/"
             },
             {
-              "label": "Merdiven parçaları",
+              "label": "Alt bölüm ılık",
               "href": "/services/carpentry/"
             },
             {
-              "label": "Gömme dolaplar",
+              "label": "Gaz eksikliği",
               "href": "/services/carpentry/"
             },
             {
-              "label": "Raflar ve girintiler",
+              "label": "Hava akışı kontrolü",
               "href": "/services/carpentry/"
             },
             {
-              "label": "Süpürgelik ve döşeme",
+              "label": "Soğutma testi",
               "href": "/services/carpentry/"
             }
           ]
         },
         {
-          "title": "Çatı kaplama",
+          "title": "Buzlanma",
           "href": "/services/roofing/",
           "image": "/repair/service-roofing.webp",
           "subs": [
             {
-              "label": "Sızıntı onarımı",
+              "label": "Aşırı buzlanma",
               "href": "/services/roofing/"
             },
             {
-              "label": "Fayans değişimi",
+              "label": "No-frost arızası",
               "href": "/services/roofing/"
             },
             {
-              "label": "Düz çatılar",
+              "label": "Buz çözme sistemi",
               "href": "/services/roofing/"
             },
             {
-              "label": "Baca yanıp sönüyor",
+              "label": "Rezistans kontrolü",
               "href": "/services/roofing/"
             },
             {
-              "label": "Oluk onarımları",
+              "label": "Drenaj kanalı tıkanıklığı",
               "href": "/services/roofing/"
             },
             {
-              "label": "Fırtına hasarı",
+              "label": "Kapı contası kontrolü",
               "href": "/services/roofing/"
             }
           ]
         },
         {
-          "title": "Klima",
+          "title": "Su akıtma",
           "href": "/services/air-conditioning/",
           "image": "/repair/service-air-conditioning.webp",
           "subs": [
             {
-              "label": "Bölünmüş sistemler",
+              "label": "Alt kısımda su",
               "href": "/services/air-conditioning/"
             },
             {
-              "label": "Çok odalı üniteler",
+              "label": "Tahliye borusu tıkanıklığı",
               "href": "/services/air-conditioning/"
             },
             {
-              "label": "Yıllık servis",
+              "label": "Su haznesi kontrolü",
               "href": "/services/air-conditioning/"
             },
             {
-              "label": "Onarımlar",
+              "label": "Drenaj temizliği",
               "href": "/services/air-conditioning/"
             },
             {
-              "label": "Isı pompaları",
+              "label": "Conta ve fitil",
               "href": "/services/air-conditioning/"
             },
             {
-              "label": "Ticari soğutma",
+              "label": "Zemine su verme",
               "href": "/services/air-conditioning/"
             }
           ]
         },
         {
-          "title": "Bina",
+          "title": "Motor ve fan",
           "href": "/services/building/",
           "image": "/repair/service-building.webp",
           "subs": [
             {
-              "label": "Sıva ve sıvama",
+              "label": "Fan motoru",
               "href": "/services/building/"
             },
             {
-              "label": "Boyama ve dekorasyon",
+              "label": "Ses ve titreşim",
               "href": "/services/building/"
             },
             {
-              "label": "Döşeme",
+              "label": "Fan pervanesi",
               "href": "/services/building/"
             },
             {
-              "label": "Uzantılar",
+              "label": "Rulman değişimi",
               "href": "/services/building/"
             },
             {
-              "label": "Çatı katı dönüşümleri",
+              "label": "Kondenser temizliği",
               "href": "/services/building/"
             },
             {
-              "label": "Yapısal açıklıklar",
+              "label": "Havalandırma kontrolü",
               "href": "/services/building/"
             }
           ]
         },
         {
-          "title": "Haşere Kontrolü",
+          "title": "Kapı ve conta",
           "href": "/services/pest-control/",
           "image": "/repair/service-pest-control.webp",
           "subs": [
             {
-              "label": "Sıçanlar ve fareler",
+              "label": "Kapı contası değişimi",
               "href": "/services/pest-control/"
             },
             {
-              "label": "Yaban arıları ve eşekarısı",
+              "label": "Kapı kapanmıyor",
               "href": "/services/pest-control/"
             },
             {
-              "label": "Yatak hataları",
+              "label": "Menteşe ayarı",
               "href": "/services/pest-control/"
             },
             {
-              "label": "Pireler",
+              "label": "Raf ve çekmece",
               "href": "/services/pest-control/"
             },
             {
-              "label": "Sincaplar ve kuşlar",
+              "label": "İç aydınlatma",
               "href": "/services/pest-control/"
             },
             {
-              "label": "Prova ve takipler",
+              "label": "Kapı fitili kontrolü",
               "href": "/services/pest-control/"
             }
           ]
         },
         {
-          "title": "Tamirci",
+          "title": "Elektronik kart",
           "href": "/services/handyman/",
           "image": "/repair/service-handyman.webp",
           "subs": [
             {
-              "label": "Raflar ve aynalar",
+              "label": "Kart arızası",
               "href": "/services/handyman/"
             },
             {
-              "label": "Düz paket montajı",
+              "label": "Gösterge çalışmıyor",
               "href": "/services/handyman/"
             },
             {
-              "label": "TV montajı",
+              "label": "Sesli uyarı",
               "href": "/services/handyman/"
             },
             {
-              "label": "Sızdırmazlık ve doldurma",
+              "label": "Düğme ve panel",
               "href": "/services/handyman/"
             },
             {
-              "label": "Kapı ayarları",
+              "label": "Sensör kontrolü",
               "href": "/services/handyman/"
             },
             {
-              "label": "Yarım günlük iş listeleri",
+              "label": "Kablo tesisatı",
               "href": "/services/handyman/"
             }
           ]
         },
         {
-          "title": "Aletler",
+          "title": "Yerinde servis",
           "href": "/services/appliances/",
           "image": "/repair/service-appliances.webp",
           "subs": [
             {
-              "label": "Çamaşır makineleri",
+              "label": "Yerinde arıza tespiti",
               "href": "/services/appliances/"
             },
             {
-              "label": "Bulaşık makineleri",
+              "label": "Aynı gün servis",
               "href": "/services/appliances/"
             },
             {
-              "label": "Fırınlar ve ocaklar",
+              "label": "Gaz dolumu",
               "href": "/services/appliances/"
             },
             {
-              "label": "Buzdolabı dondurucuları",
+              "label": "Kompresör değişimi",
               "href": "/services/appliances/"
             },
             {
-              "label": "Aspiratör fanları",
+              "label": "Termostat değişimi",
               "href": "/services/appliances/"
             },
             {
-              "label": "Cihaz onarımı",
+              "label": "Kontrol ve bakım",
               "href": "/services/appliances/"
             }
           ]
@@ -884,176 +884,176 @@
     "renovations": {
       "items": [
         {
-          "title": "Tasarımcı mutfakları",
-          "button": "Mutfak tesisatları",
+          "title": "Gaz dolumu",
+          "button": "Gaz dolumu",
           "href": "/services/building/",
           "image": "/repair/mega-kitchen.webp"
         },
         {
-          "title": "Özel banyolar",
-          "button": "Banyo tesisatları",
+          "title": "Kompresör değişimi",
+          "button": "Kompresör değişimi",
           "href": "/services/building/",
           "image": "/repair/mega-bathroom.webp"
         },
         {
-          "title": "Ev tadilatları",
-          "button": "Ev tadilatları",
+          "title": "Yerinde arıza tespiti",
+          "button": "Yerinde arıza tespiti",
           "href": "/services/building/",
           "image": "/repair/mega-renovation.webp"
         }
       ]
     },
     "landlords": {
-      "title": "Ev Sahibi Hizmetleri",
-      "text": "Ev sahiplerine yönelik bakım hizmetlerimizle beklenmedik arızalardan kaçının, uyumluluğu koruyun ve yatırımınızı koruyun.",
-      "quickLabel": "EV SAHİBİ HIZLI BAĞLANTILAR",
+      "title": "İşletmelere Servis",
+      "text": "Soğutmanız bozulmasın. Kafe, restoran ve marketlerde buzdolabı arızalarını yerinde gideriyoruz; gaz ve kompresör sorunlarını aynı gün çözüyoruz.",
+      "quickLabel": "HIZLI BAĞLANTILAR",
       "quicklinks": [
         {
-          "label": "Kazan servisi",
+          "label": "Gaz dolumu",
           "href": "/services/heating/"
         },
         {
-          "label": "Gaz güvenlik sertifikası",
+          "label": "Kompresör değişimi",
           "href": "/services/heating/"
         },
         {
-          "label": "EICR raporları",
+          "label": "Termostat arızası",
           "href": "/services/electrics/"
         },
         {
-          "label": "Yangın kapıları",
+          "label": "Soğutmama sorunu",
           "href": "/services/carpentry/"
         },
         {
-          "label": "Merkezi ısıtma kaçak tespiti",
+          "label": "Su akıtma",
           "href": "/services/heating/"
         },
         {
-          "label": "NICEIC sertifikası",
+          "label": "Buzlanma",
           "href": "/services/electrics/"
         },
         {
-          "label": "Satın alma öncesi sıhhi tesisat araştırması",
+          "label": "Yerinde arıza tespiti",
           "href": "/services/plumbing/"
         },
         {
-          "label": "Haşere kontrolü",
+          "label": "Acil servis",
           "href": "/services/pest-control/"
         }
       ],
       "coreLabel": "TEMEL HİZMETLER",
       "corelinks": [
         {
-          "label": "Sıhhi tesisat",
+          "label": "Buzdolabı tamiri",
           "href": "/services/plumbing/"
         },
         {
-          "label": "Isıtma",
+          "label": "Gaz dolumu",
           "href": "/services/heating/"
         },
         {
-          "label": "Elektrik",
+          "label": "Kompresör",
           "href": "/services/electrics/"
         },
         {
-          "label": "Kanalizasyonlar",
+          "label": "Termostat",
           "href": "/services/drains/"
         },
         {
-          "label": "Marangozluk",
+          "label": "Soğutma sorunu",
           "href": "/services/carpentry/"
         },
         {
-          "label": "Çatı kaplama",
+          "label": "Kapı contası",
           "href": "/services/roofing/"
         },
         {
-          "label": "Klima",
+          "label": "Motor ve fan",
           "href": "/services/air-conditioning/"
         },
         {
-          "label": "Haşere Kontrolü",
+          "label": "Elektronik kart",
           "href": "/services/pest-control/"
         },
         {
-          "label": "Tamirci",
+          "label": "Kontrol ve bakım",
           "href": "/services/handyman/"
         }
       ]
     },
     "commercial": {
-      "title": "Ticari Hizmetler",
-      "text": "Londra genelindeki ofisler, mağazalar, restoranlar ve yönetimli binalar için planlı bakım, uyumluluk ve acil durum koruması.",
+      "title": "Ticari Servis",
+      "text": "Kadıköy ve çevresindeki kafe, restoran ve marketlere buzdolabı tamiri ve gaz dolumu yapıyoruz. Yerinde servis, aynı gün arıza tespiti.",
       "quickLabel": "TİCARİ HIZLI BAĞLANTILAR",
       "quicklinks": [
         {
-          "label": "Planlı bakım sözleşmeleri",
+          "label": "Bakım anlaşması",
           "href": "/contact/"
         },
         {
-          "label": "Gaz güvenliği sertifikaları",
+          "label": "Gaz dolumu",
           "href": "/services/heating/"
         },
         {
-          "label": "Elektrik bakımı",
+          "label": "Kompresör değişimi",
           "href": "/services/electrics/"
         },
         {
-          "label": "EICR ve sabit tel testi",
+          "label": "Termostat arızası",
           "href": "/services/electrics/"
         },
         {
-          "label": "Acil durum çağrısı",
+          "label": "Acil servis",
           "href": "/contact/"
         },
         {
-          "label": "Drenaj ve yağ tutucular",
+          "label": "Su akıtma",
           "href": "/services/drains/"
         },
         {
-          "label": "Klima servisi",
+          "label": "Buzlanma",
           "href": "/services/air-conditioning/"
         },
         {
-          "label": "Yangın alarm sistemleri",
+          "label": "Soğutma testi",
           "href": "/services/electrics/"
         }
       ],
       "coreLabel": "TEMEL HİZMETLER",
       "corelinks": [
         {
-          "label": "Sıhhi tesisat",
+          "label": "Buzdolabı tamiri",
           "href": "/services/plumbing/"
         },
         {
-          "label": "Isıtma",
+          "label": "Gaz dolumu",
           "href": "/services/heating/"
         },
         {
-          "label": "Elektrik",
+          "label": "Kompresör",
           "href": "/services/electrics/"
         },
         {
-          "label": "Kanalizasyonlar",
+          "label": "Termostat",
           "href": "/services/drains/"
         },
         {
-          "label": "Klima",
+          "label": "Soğutma sorunu",
           "href": "/services/air-conditioning/"
         },
         {
-          "label": "Bina",
+          "label": "Yerinde servis",
           "href": "/services/building/"
         },
         {
-          "label": "Haşere Kontrolü",
+          "label": "Kontrol ve bakım",
           "href": "/services/pest-control/"
         }
       ]
     },
     "about": {
       "title": "Hakkımızda",
-      "text": "45 yılı aşkın süredir Londra'daki ev ve işyerlerine hizmet vermekteyiz. Müşterilerimize olan bağlılığımızın ve işçiliğimizin bizi nasıl şehrin en güvenilir bakım şirketlerinden biri haline getirdiğini görün.",
+      "text": "Soğuk Usta, Kadıköy ve çevresinde buzdolabı tamiri ve gaz dolumu yapar. Gaz, kompresör ve termostat sorunlarını yerinde çözer; arızayı tespit edip aynı gün sonuç veririz.",
       "label": "FAYDALI BAĞLANTILAR",
       "links": [
         {
@@ -1086,65 +1086,65 @@
         }
       ],
       "image": "/repair/cta-help.webp",
-      "imageAlt": "İletişim merkezinde bir Meridian danışmanı"
+      "imageAlt": "Soğuk Usta çağrı merkezinde buzdolabı arıza kaydı alınıyor"
     },
     "allTrades": {
-      "title": "Tüm işlemler tek çatı altında",
-      "text": "On bir takas, bir takım. İhtiyacınız olan hizmeti seçin.",
+      "title": "Tüm arızalar tek usta",
+      "text": "Buzdolabınızdaki sorunu seçin, yerinde bakalım.",
       "cta": "Tüm hizmetlerimizi görüntüleyin",
       "items": [
         {
-          "label": "Sıhhi tesisat",
+          "label": "Buzdolabı tamiri",
           "href": "/services/plumbing/",
           "icon": "lucide:droplets"
         },
         {
-          "label": "Isıtma",
+          "label": "Gaz dolumu",
           "href": "/services/heating/",
           "icon": "lucide:flame"
         },
         {
-          "label": "Elektrik",
+          "label": "Kompresör arızası",
           "href": "/services/electrics/",
           "icon": "lucide:zap"
         },
         {
-          "label": "Kanalizasyonlar",
+          "label": "Termostat arızası",
           "href": "/services/drains/",
           "icon": "lucide:waves"
         },
         {
-          "label": "Marangozluk",
+          "label": "Soğutmama",
           "href": "/services/carpentry/",
           "icon": "lucide:hammer"
         },
         {
-          "label": "Çatı kaplama",
+          "label": "Buzlanma",
           "href": "/services/roofing/",
           "icon": "lucide:home"
         },
         {
-          "label": "Klima",
+          "label": "Su akıtma",
           "href": "/services/air-conditioning/",
           "icon": "lucide:wind"
         },
         {
-          "label": "Bina",
+          "label": "Motor ve fan",
           "href": "/services/building/",
           "icon": "lucide:building-2"
         },
         {
-          "label": "Haşere Kontrolü",
+          "label": "Kapı contası",
           "href": "/services/pest-control/",
           "icon": "lucide:bug"
         },
         {
-          "label": "Tamirci",
+          "label": "Elektronik kart",
           "href": "/services/handyman/",
           "icon": "lucide:wrench"
         },
         {
-          "label": "Aletler",
+          "label": "Kontrol ve bakım",
           "href": "/services/appliances/",
           "icon": "lucide:washing-machine"
         }
@@ -1153,21 +1153,21 @@
   },
   "search": {
     "title": "Ara",
-    "intro": "Bir hizmet, bir rehber veya bir sayfa bulun.",
-    "placeholder": "Hizmetleri ve makaleleri arayın",
+    "intro": "Hizmet veya sayfa bulun.",
+    "placeholder": "Hizmetlerde arayın",
     "label": "Sitede arama yapın",
     "cta": "Ara",
-    "empty": "Bu aramayla eşleşen hiçbir şey yok. \"Kazan\" veya \"drenaj\" gibi bir ticari adı deneyin.",
+    "empty": "Sonuç yok. \"Gaz dolumu\" veya \"kompresör\" gibi bir terim deneyin.",
     "kindService": "Hizmet",
-    "kindArticle": "Makale"
+    "kindArticle": "Sayfa"
   },
-  "tagline": "Londra'nın güvenilir tamir ve bakım ekibi.",
+  "tagline": "Kadıköy'de yerinde buzdolabı tamiri.",
   "common": {
     "home": "Ana sayfa",
     "services": "Hizmetler",
     "allServices": "Tüm hizmetler",
     "allOurServices": "Tüm hizmetlerimiz",
-    "repairsIn": "{place} bölgesinde onarım",
+    "repairsIn": "{place} bölgesinde tamir",
     "inPlace": "{place} bölgesinde",
     "allOf": "Tüm {service} hizmetleri",
     "somethingElse": "Başka bir şey",

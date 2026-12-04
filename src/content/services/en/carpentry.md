@@ -1,27 +1,28 @@
 ---
-title: "Carpentry"
-description: "Keep your home looking its best with repairs and installations completed by London's leading carpenters."
-badge: "Carpentry"
-heroTitle: "Carpentry that fits the room"
-heroText: "Doors, floors, stair parts, fitted shelving and bespoke joinery, measured twice and fitted once."
-icon: "lucide:hammer"
+title: "Thermostat and Sensor Repair"
+description: "Fridge too cold, too warm or running non-stop? We test the thermostat, sensor and controls before replacing parts."
+badge: "Thermostat"
+heroTitle: "Controls that read the temperature right"
+heroText: "Thermostat, sensor and control faults checked, replaced and tested after fitting."
+icon: "lucide:thermometer"
 image: "/repair/service-carpentry.webp"
-duration: "Booked slot"
+duration: "Booked visit"
 order: 5
 ---
-Most carpentry complaints are really measuring complaints. A door that sticks, a floor with a visible lip, a shelf that sags: all of them come from a dimension that was assumed rather than checked. We measure on site, in the room, against the actual walls.
+
+A fridge that freezes the salad or never switches off may have a thermostat or sensor fault. The control is telling the fridge the wrong thing, so the compressor runs too long or not enough.
 
 ## What we do
 
-- Internal and external doors
-- Door linings and architraves
-- Laminate, engineered and solid flooring
-- Stair parts, spindles and handrails
-- Fitted wardrobes and alcove shelving
-- Skirting, architrave and trim
+- Thermostat replacement
+- Temperature sensor checks
+- Control dial and module faults
+- Fridge cycling problems
+- Ice build-up linked to controls
+- Test after fitting
 
-We take on everything from a single sticking door to a full run of fitted wardrobes, and we finish on site rather than promising to come back for the last 5%.
+We check the door seal and airflow too, because a thermostat can be blamed for a seal problem. A new part will not fix a door that lets cold air out.
 
 ## What to expect
 
-Where the work touches an older building, we match profiles and mouldings rather than replacing a whole run to hide the difference.
+We test the fridge at working temperature before we leave. If the fault is elsewhere, we tell you rather than fitting a part that will not help.

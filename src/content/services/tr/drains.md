@@ -1,28 +1,28 @@
 ---
 urlSlug: "kanalizasyonlar"
-title: "Kanalizasyonlar"
-description: "Kanalizasyonlar tıkalı mı? Tuvalet taşıyor mu? Deneyimli drenaj mühendisleri tarafından yapılan drenaj onarımları ile aksamaları ve maliyetli onarımları önleyin."
-badge: "Kanalizasyonlar"
-heroTitle: "Tıkalı giderler temizlendi, nedenleri düzeltildi"
-heroText: "Tıkanmaya gerçekte neyin sebep olduğunu gösteren görüntülerle birlikte CCTV araştırmaları, yüksek basınçlı püskürtme ve yama onarımları."
-icon: "lucide:waves"
+title: "Buzdolabı soğutmuyor"
+description: "Buzdolabı soğutmuyorsa neden gaz, kompresör, termostat veya havalandırma olabilir; önce doğru neden bulunur."
+badge: "Soğutmuyor"
+heroTitle: "Soğutmama sorunu tek belirti, çok neden"
+heroText: "Buzdolabı çalışıyor ama soğutmuyorsa gaz, kompresör, termostat, kapı contası ve havalandırma sırayla kontrol edilir."
+icon: "lucide:snowflake"
 image: "/repair/service-drains.webp"
-duration: "1 saat içinde"
+duration: "Yerinde inceleme"
 order: 4
 ---
-Tıkalı bir drenaj nadiren sadece bir tıkanıklıktır. Yağ, kökler, çökmüş bir eklem veya borudaki kötü bir düşüş, hepsi dışarıdan aynı görünür ve hepsinin farklı bir düzeltmeye ihtiyacı vardır. Hattı, uçmadan önce CCTV ile inceliyoruz, böylece tekrar ziyaret etmek yerine doğru onarım için ödeme yaparsınız.
+Buzdolabının soğutmaması tek bir arıza değildir. Gaz eksikliği, kompresör sorunu, termostat arızası, tıkalı hava yolu veya bozuk kapı contası aynı şekilde görünebilir.
 
-## Ne yapıyoruz
+## İlk kontrol edilenler
 
-- Tıkanmış tuvaletler, lavabolar, banyolar ve dış kanalizasyonlar
-- Yüksek basınçlı püskürtme
-- Görüntülerle birlikte CCTV drenaj araştırmaları
-- Kök kaldırma
-- Yama astarı ve lokal onarımlar
-- Su tahliyesi ve fosseptik çalışmaları
+- Fiş, priz ve elektrik beslemesi
+- Isı ayarı ve termostat
+- Kapı contasının kapanması
+- Buzdolabının arkasındaki havalandırma
+- Buzlanma ve drenaj
+- Gaz devresi ve kompresör
 
-Tıkanıklığın ortak veya halka açık bir kanalizasyonda olması durumunda, bunun sahibinin kim olduğunu size söyleriz ve elimizden geldiğince sizin adınıza su şirketiyle anlaşırız.
+Buzdolabını hemen doldurup kapatmak yerine fişten çekip dinlendirmek bazen ilk adımdır. Yine de sorun tekrarlıyorsa yerinde bakmak gerekir.
 
 ## Ne beklenebilir?
 
-Tekrarlanan sorunlar için, ev sahibine, sigortacıya veya yönetici acenteye gönderebileceğiniz anket görüntülerini ve yazılı bir raporu sağlıyoruz.
+Kadıköy'de buzdolabınızı yerinde inceler, arızanın nedenini ve çözümünü anlatırız.
