@@ -1,27 +1,26 @@
 ---
-title: "Drains"
-description: "Blocked drains? Toilet overflowing? Avoid disruption and costly repairs with drain repairs by experienced drainage engineers."
-badge: "Drains"
-heroTitle: "Blocked drains cleared, causes fixed"
-heroText: "CCTV surveys, high-pressure jetting and patch repairs, with the footage to show what actually caused the blockage."
+title: "Frost and Ice Build-up"
+description: "Heavy ice in the freezer or frost on the back wall points to a defrost fault, a seal problem or a blocked drain."
+badge: "Frost and ice"
+heroTitle: "Stop the ice coming back"
+heroText: "We check the defrost system, door seals and drainage, then repair the part that is causing the ice."
 icon: "lucide:waves"
 image: "/repair/service-drains.webp"
-duration: "Within 1 hour"
+duration: "Diagnosis first"
 order: 4
 ---
-A blocked drain is rarely just a blockage. Fat, roots, a collapsed joint or a bad fall in the pipe all look the same from the outside, and all need a different fix. We survey the line with CCTV before we jet it, so you pay for the right repair rather than a repeat visit.
+Some frost is normal. A thick layer of ice, ice on the back wall or a freezer door that will not close is not. It usually means the defrost system is not clearing moisture, or warm air is getting in.
 
 ## What we do
 
-- Blocked toilets, sinks, baths and external drains
-- High-pressure jetting
-- CCTV drain surveys with footage
-- Root removal
-- Patch lining and localised repairs
-- Soakaway and septic tank work
+- Check the defrost timer, heater and sensor
+- Check the door seals and door alignment
+- Clear a blocked defrost drain
+- Check the fan and airflow
+- Repair or replace the faulty defrost part
 
-Where the blockage is in a shared or public sewer, we tell you who owns it and deal with the water company on your behalf where we can.
+Do not chip ice with a knife. It can puncture the circuit and turn a repair into a bigger job. Switch off and let it thaw if you need to use the fridge.
 
 ## What to expect
 
-For recurring problems we provide the survey footage and a written report you can send to a landlord, insurer or managing agent.
+We find out why the ice formed, not just remove it. If the fault returns after a manual defrost, the defrost system needs testing.

@@ -1,47 +1,44 @@
 ---
-title: "How long does a roof last? Signs it may need replacing"
-description: "Slate, tile and flat roofs age at different speeds. The signs that matter, the ones that do not, and when a repair is the better buy."
+title: "Why your fridge is leaking water, and what to check first"
+description: "Water inside the fridge or a puddle under it usually has a findable cause. The checks to make before you call a repair service."
 publishedAt: 2026-11-18
-category: "Roofing"
+category: "Fridge care"
 readingTime: "6 min read"
 image: "/repair/blog-3.webp"
 ---
 
-A roof does not fail on a schedule. It fails where water sits, where the wind pulls, and where the last repair was done badly. The material sets the range, but the details decide the date.
+Water on the fridge floor is rarely a mystery for long. It usually comes from a blocked drain, a door seal that is letting warm air in, or a fridge that is not sitting level. Find the source before you move the fridge or switch it off.
 
-## Expected lifespans
+## First, decide where the water is
 
-- Natural slate: 75 to 100 years, if the fixings last that long
-- Concrete tile: 40 to 50 years
-- Clay tile: 50 to 60 years
-- Asphalt shingle: 15 to 25 years
-- Flat roof, single-ply membrane: 20 to 30 years
-- Flat roof, felt: 10 to 15 years
+Water inside the fridge is a different fault from water under it. Inside usually means a blocked defrost drain or condensation. Underneath can mean a blocked drain, a cracked tray or a leak from the pipework.
 
-These are ranges for a well-installed roof. Poor ventilation or a bad flashing can halve them.
+## 1. Check the defrost drain
 
-## Signs that mean repair now
+Most fridges have a small hole at the back that carries defrost water to a tray. Food, ice and debris block it. Water then collects at the bottom of the fridge or runs out under the door.
 
-**Lifted or slipped tiles.** Usually local. Usually a broken clip or a nail that has rusted through.
+Clear the hole gently with a soft item if you can reach it. Do not push a sharp object through it. If the water comes back, the drain needs clearing properly.
 
-**Granules in the gutter.** On an asphalt shingle roof this is the surface wearing down. A few granules after a storm is normal. A steady stream every month is not.
+## 2. Check the door seals
 
-**Damp patches on the ceiling.** Water travels. The stain is rarely under the hole, which is why we survey rather than guess.
+A seal that does not close lets warm air into the fridge. That air meets the cold surfaces and turns into water. Close the door on a sheet of paper: if it slides out easily, the seal is suspect.
 
-**Daylight in the loft.** If you can see it, water can get in.
+## 3. Check the fridge level
 
-## Signs that mean plan for replacement
+A fridge that leans forward can let water run out of the door instead of back to the drain. Check the feet and the instructions for your model. Do not tilt a fridge more than the maker allows.
 
-**Sagging between rafters.** This is structure, not surface, and it does not improve.
+## 4. Check for condensation
 
-**Multiple repairs in one area.** Once a roof has been patched three times, the fourth patch is usually the last one worth paying for.
+In warm, humid weather, moisture can form on the outside or around the door. Keep the fridge away from direct heat and make sure the room is ventilated. If the water is inside and constant, it is not just humidity.
 
-**Widespread moss with lifting edges.** Moss holds water against the tile and its roots work under the laps. Cleaning helps only if the surface underneath is still sound.
+## 5. Check the drain tray
 
-**Over 15 years on a felt flat roof.** Felt fails from the inside out. By the time it looks tired from above, the deck underneath may already need work.
+The tray at the back collects defrost water and lets it evaporate. If it is cracked, moved or full of debris, water ends up on the floor. Check it only when the fridge is safe to move.
 
-## Repair or replace?
+## 6. Check for a cracked or loose part
 
-The honest answer is a cost comparison over ten years, not five. A repair that buys two years for a fifth of the cost is usually right. Three repairs in three years is a replacement you are paying for in instalments.
+Water under the fridge can come from a damaged drain pipe, a loose joint or a tray that has split. If you see water near the pipework, switch off and call a technician.
 
-Ask for photographs of the roof before any decision. If a roofer will not get on the roof, they are not quoting for the roof.
+## When to call
+
+Call Buz Doktor if the water returns after clearing the drain, if the fridge is not cooling properly, or if you see water near the back where the pipework runs. We work in Kadıköy, İstanbul, find the cause and carry out the repair.

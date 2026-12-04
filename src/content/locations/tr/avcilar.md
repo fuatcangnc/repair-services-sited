@@ -1,16 +1,18 @@
 ---
-title: "Services in Avcılar"
-description: "Services for customers in Avcılar, İstanbul."
-place: "Avcılar"
-tldr: "We serve Avcılar, İstanbul."
+title: Avcılar'da Buzdolabı Tamiri
+description: Avcılar'da buzdolabı tamiri, gaz dolumu ve kompresör değişimi için arıza tespiti ve tamir.
+place: Avcılar
+tldr: Avcılar'da buzdolabı arızası için tespit ve tamir.
 order: 3
 areaType: ilce
-parent: "İstanbul"
+parent: İstanbul
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Avcılar?"
-    answer: "We serve customers in Avcılar, İstanbul."
+  - question: Avcılar'da buzdolabı tamiri için nereye başvurulur?
+    answer: Avcılar'daki adresinizi ve arızayı bildirin; Buz Doktor arızayı tespit edip tamir sürecini yürütür.
+  - question: Avcılar'da gaz dolumu ve kompresör değişimi yapılıyor mu?
+    answer: Avcılar'da buzdolabı tamiri, gaz dolumu ve kompresör değişimi taleplerini alıyoruz.
 ---
 
-This page is a draft for Avcılar, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Avcılar'da buzdolabı tamiri için Avcılar sahili, İÜ-Cerrahpaşa Avcılar Kampüsü ve E-5 çevresindeki adresleri randevuyla planlıyoruz. Kadıköy'den E-5 batı yönünde Avcılar merkez çıkışına gidilir; Avcılar Belediyesi yakınındaki mahallelerde ve kampüs çevresinde arıza tespiti yapılır. Üniversite öğrencileri, sanayi siteleri çalışanları, site yönetimleri ve ilçe esnafı buzdolabını günlük kullanıyor. Buz Doktor arızayı tespit eder; tamir, gaz dolumu ve kompresör değişimi sürecini yürütür.

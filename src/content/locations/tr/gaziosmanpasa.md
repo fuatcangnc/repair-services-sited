@@ -1,16 +1,20 @@
 ---
-title: "Services in Gaziosmanpaşa"
-description: "Services for customers in Gaziosmanpaşa, İstanbul."
+title: "Gaziosmanpaşa Buzdolabı Tamiri"
+description: "Gaziosmanpaşa'da buzdolabı tamiri, gaz dolumu ve kompresör değişimi."
 place: "Gaziosmanpaşa"
-tldr: "We serve Gaziosmanpaşa, İstanbul."
+tldr: "Gaziosmanpaşa'da buzdolabı için arıza tespiti ve tamir."
 order: 20
 areaType: ilce
 parent: "İstanbul"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Gaziosmanpaşa?"
-    answer: "We serve customers in Gaziosmanpaşa, İstanbul."
+  - question: "Gaziosmanpaşa'da buzdolabı tamiri için kimi aramalıyım?"
+    answer: "Buz Doktor'u arayın; Gaziosmanpaşa'daki adresinizde arızayı tespit edip tamir sürecini yürütürüz."
+  - question: "Gaziosmanpaşa'da gaz dolumu yapıyor musunuz?"
+    answer: "Evet; Gaziosmanpaşa'da buzdolabı tamiri, gaz dolumu ve kompresör değişimi hizmetlerimiz var."
 ---
 
-This page is a draft for Gaziosmanpaşa, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Buz Doktor, Gaziosmanpaşa'da buzdolabı tamiri, gaz dolumu ve kompresör değişimi için hizmet verir. Gaziosmanpaşa Meydanı, Karadeniz Mahallesi ve Sarıgöl çevresindeki apartman, esnaf ve iş yerlerinden gelen arızalarda buzdolabınızdaki sorunu tespit eder, tamir sürecini yürütür.
+
+Kadıköy yönünden gelenler TEM üzerinden Gaziosmanpaşa çıkışını kullanır; Gaziosmanpaşa Meydanı'ndan Karadeniz Mahallesi'ne devam eden yol ilçenin yoğun konut bölgelerine ulaşır. Gaziosmanpaşa Belediyesi çevresi, mahalle esnafı ve apartman yönetimleri buzdolabı arızalarında Buz Doktor'a başvurabilir.

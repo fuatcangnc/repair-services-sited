@@ -1,27 +1,26 @@
 ---
-title: "Handyman"
-description: "Tick off your to-do list without losing your weekend by booking a trusted handyman to complete your odd jobs."
-badge: "Handyman"
-heroTitle: "The list, finally done"
-heroText: "Shelves, curtain rails, flat-pack furniture, sealing, touching up and all the jobs that never quite get finished."
+title: "Compressor Diagnosis and Testing"
+description: "We test the compressor and start components before recommending replacement, so you pay for the right repair."
+badge: "Compressor testing"
+heroTitle: "Test before replacing"
+heroText: "Checks on the compressor, start relay and electrical supply to confirm whether replacement is really needed."
 icon: "lucide:wrench"
 image: "/repair/service-handyman.webp"
-duration: "Booked slot"
+duration: "Test first"
 order: 11
 ---
-Some jobs are too small for a specialist and too fiddly to enjoy. That is what our handyman service is for: a competent pair of hands for a half-day, booked in one visit.
+A warm fridge does not always mean a failed compressor. The start relay, the thermostat or a refrigerant leak can cause the same symptom. Testing tells the difference.
 
 ## What we do
 
-- Shelves, mirrors and curtain rails
-- Flat-pack furniture assembly
-- Sealing, caulking and small repairs
-- Picture hanging and TV mounting
-- Door adjustments and hardware
-- Job lists for a half or full day
+- Test the compressor windings and start components
+- Check the electrical supply and relay
+- Check the sealed system for a leak
+- Confirm whether the compressor is the cause
+- Explain repair options before replacement
 
-We bring the fixings and tools for the material we are working with, which matters in London housing stock where a wall may be lath and plaster, engineering brick or a new-build stud.
+We do not replace a compressor on a guess. If the compressor is fine, we keep looking for the fault that is stopping the cooling.
 
 ## What to expect
 
-Book a morning or an afternoon and give us the list. We work through it in the order that makes sense and tell you if something needs a specialist trade instead.
+If replacement is needed, we explain why and what else should be checked at the same time. If it is not needed, we tell you that too.

@@ -1,28 +1,28 @@
 ---
 urlSlug: "bina"
-title: "Bina"
-description: "Sıvadan boyamaya kadar, Londra'nın önde gelen inşaatçılarının inşaat işleriyle evinizi dönüştürün."
-badge: "Bina"
-heroTitle: "İnşaat işi, sorumlu bir ekip"
-heroText: "Bir proje yöneticisi tarafından koordine edilen sıvama, boyama, fayans, genişletme ve yapısal değişiklikler."
-icon: "lucide:building-2"
+title: "Ses ve titreşim, fan arızası"
+description: "Yeni başlayan uğultu, tıkırtı veya gece duyulan sürekli titreşim: sesin kaynağını tahminle değil, dinleyip ölçerek buluyoruz."
+badge: "Ses ve titreşim"
+heroTitle: "Sesi değil sebebini buluyoruz"
+heroText: "Fan motoru, buz birikmesi, kompresör titreşimi ve zemin ayarı: buzdolabından gelen rahatsız edici seslerin kaynağı yerinde tespit edilir."
+icon: "lucide:volume-2"
 image: "/repair/service-building.webp"
-duration: "Proje planlandı"
+duration: "Yerinde tespit"
 order: 7
 ---
-Esnaflar arasındaki bağlantının sahibi kimse olmadığında inşaat işleri ters gidiyor. Sıvacı elektrikçiyi suçluyor, elektrikçi planları suçluyor ve müşteri yarım kalmış bir odayla baş başa kalıyor. Tüm işi tek bir proje yöneticisinin altında yürütüyoruz, böylece aranacak tek bir kişi oluyor.
+Her ses arıza değil: kompresör çalışırken uğuldar, gaz borularda akar. Ama yeni başlayan, tekrarlayan ya da gece duyulan bir sesin sebebi genellikle bulunur.
 
 ## Ne yapıyoruz
 
-- Sıvama, sıvama ve sıyırma
-- Boyama ve dekorasyon
-- Fayans, banyo ve mutfaklar
-- Saplama duvarları ve yapısal açıklıklar
-- Uzantılar ve çatı katı dönüşümleri
--İmar mevzuatı koordinasyonu
+- Fan motoru ve pervane kontrolü
+- Buz birikmesinden kaynaklanan seslerin tespiti
+- Kompresör titreşimi ve ayak kontrolü
+- Boru teması ve gövde titreşimi
+- Zemin ve yerleşim ayarı
+- Ses kesildikten sonra soğutma kontrolü
 
-Yazılı bir programla başlıyoruz: Hangi hafta ne olacak, su ve elektrik kesildiğinde, oda ne zaman tekrar kullanılabilir hale gelecek. Bu süre boyunca tek bir iletişim noktasına sahip olursunuz.
+Buzlanan buzdolabında fan pervaneye çarpar; ses bir süre sonra kendiliğinden kesilir ve arıza sanılır. Asıl sorun buz çözme sistemindedir.
 
-## Ne beklenebilir?
+## Ne beklenebilir
 
-İnşaat yönetmeliklerinin geçerli olduğu durumlarda, bildirimi ve denetimleri biz hallederiz ve sonunda sertifikaları teslim ederiz.
+Sesi yerinde dinleyip kaynağını gösteriyoruz. Bir parça değişimi gerekiyorsa hangisi olduğunu, gerekmiyorsa neyi ayarladığımızı söylüyoruz.

@@ -1,28 +1,28 @@
 ---
 urlSlug: "elektrik"
-title: "Elektrik"
-description: "NICEIC onaylı elektrikçilerin 7/24 hizmetinizde olması sayesinde güvenli, uyumlu elektrik işleri sağlamamız için bize güvenin."
-badge: "Elektrik"
-heroTitle: "Güvenli, sertifikalı elektrik işleri"
-heroText: "Ölü bir prizden tam tüketici ünitesi yükseltmesine kadar her iş, mevcut düzenlemelere göre test edilir ve onaylanır."
-icon: "lucide:zap"
+title: "Kompresör değişimi"
+description: "Kompresör buzdolabının motorudur. Arızalıysa cihaz fişe takılı olsa da soğutmaz; değişim öncesi röle ve kart kontrol edilir."
+badge: "Kompresör"
+heroTitle: "Kompresör değişimi, doğru devreye alma"
+heroText: "Arıza tespiti, röle ve kondansatör kontrolü, değişim, vakum ve gaz dolumu; cihaz soğutma testinden geçmeden bırakılmaz."
+icon: "lucide:cog"
 image: "/repair/service-electrics.webp"
-duration: "Aynı gün"
+duration: "Arıza tespiti sonrası"
 order: 3
 ---
-Elektrik, düzenli görünen bir işin hâlâ tehlikeli olabileceği tek meslektir. Elektrikçilerimiz NICEIC onaylıdır ve yalnızca çağrıldıkları devreyi değil, dokundukları her devreyi test ederler.
+Buzdolabının arkasındaki siyah kutu, sistemi çalıştıran kompresördür. Çalışmıyorsa cihaz fişe takılı olsa da soğutmaz.
 
 ## Ne yapıyoruz
 
-- Arıza bulma ve açma devreleri
-- Priz, anahtar ve aydınlatma tesisatları
-- Tüketici ünitesi ve sigorta panosu yükseltmeleri
-- EV şarj cihazı kurulumu
-- Duman ve ısı alarm sistemleri
-- Ticari tesisler için acil durum aydınlatması
+- Kompresör arızası tespiti
+- Röle ve kondansatör kontrolü
+- Kompresör değişimi
+- Değişim sonrası vakum ve gaz dolumu
+- Devre temizliği ve filtre kontrolü
+- Soğutma ve akım testi
 
-Kullanılmış evlerde, kiralık dairelerde ve küçük ticari tesislerde çalışıyoruz ve kaybedemeyeceğiniz gücü planlıyoruz: buzdolapları, sunucular, tıbbi ekipman ve evde çalışma kurulumları.
+Değişim kararı vermeden önce röle, kondansatör ve kart kontrol edilir; "kompresör gitti" denilen arızaların bir kısmı bu küçük parçalarda çıkar.
 
-## Ne beklenebilir?
+## Ne beklenebilir
 
-Kısım P kapsamına giren her iş bildirilir ve sertifikalandırılır. Sertifikayı aynı hafta e-posta yoluyla alırsınız; bu tam olarak bir alıcının, kiracının veya sigortacının daha sonra isteyeceği bir şeydir.
+Değişim şartsa nedenini ve cihazın bundan sonraki durumunu anlatıyoruz. Yeni kompresörün sisteme uygun olması ve doğru gazla devreye alınması gerekir.

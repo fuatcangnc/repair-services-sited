@@ -1,44 +1,38 @@
 ---
 urlSlug: "kendin-yap-korku-hikayeleri-ters-giden"
-title: "Kendin Yap korku hikayeleri: ters giden en komik ev onarımları"
-description: "Duvarla birlikte inen bir raf, aydınlatma devresine bağlanan bir duş: YouTube'da güven içinde geçen bir hafta sonundan sonra mühendislerimizin düzeltmeye çağrıldığı işler."
+title: "Buzdolabı tamirinde kendin yap: nerede durmalı"
+description: "Gazı kendin doldurmak, kompresöre vurmak, kartı söküp takmak: bir hafta sonu denemesinden sonra cihazı tamamen susturan işler ve durmanız gereken yerler."
 publishedAt: 2026-10-24
-category: "Evde bakım"
+category: "Buzdolabı bakımı"
 readingTime: "5 dakikalık okuma"
 image: "/repair/blog-1.webp"
 ---
 
-Her mühendisin muhtemelen müşterilere göstermemesi gereken fotoğraflardan oluşan bir klasörü vardır. Raf iki vidayla alçı panele tutturulmuştur. Duş pompası aydınlatma devresine bağlandı. Radyatör bilerek tavandan mutfağa boşaltılmıştı.
+Buzdolabı arızalarında en pahalı fatura, yarım kalan kendin yap denemesinden çıkar. Kapak sökülür, gaz eklenir, kompresöre vurulur; sonra cihaz tamamen susar.
 
-Sonrasında bunlar çok komik. O zamanlar pahalıdırlar.
+Sonrasında komik gelir. O an cihazın tamamı risktedir.
 
-## Duvarı da yanında götüren raf
+## Arkadan gazı kendin doldurmak
 
-Alçıpan tek başına çok az tutar. 12 kg'lık yemek kitabı sırasına sahip 5 kg'lık bir rafın, tahtanın arkasındaki keresteye ulaşması veya yüke uygun uygun boşluk sabitlemeleri kullanması gerekir.
+Buzdolabı kapalı bir devredir. Gaz eksildiyse bir yerde kaçak vardır ve dolum tek başına o kaçağı kapatmaz. Devre açılıp gaz eklendiğinde içeri hava ve nem girer; birkaç hafta sonra soğutma yine düşer, bu kez kompresör de yorulmuş olur.
 
-Yaygın hata, sabitlemeyi duvarın neyden yapıldığına göre değil, alet kutusunda ne olduğuna göre seçmektir. Londra'da bir odada üç farklı malzeme var: tuğla, çıta ve alçı ve modern çivi.
+## Kompresöre vurmak
 
-## Aydınlatma devresindeki duş
+Çalışmayan kompresöre tornavida sapıyla vurmak, internette en çok anlatılan yöntem. Motorun içi mekanik olarak zarar görür ve küçük bir parçayla çözülecek arıza komple değişime döner.
 
-Kablo yolu ne kadar uygun görünürse görünsün, bir pompa ve bir ışık aynı devreye ait değildir. Aydınlatma devreleri aydınlatmaya uygun boyuttadır ve motor akım çekmeye başladığında koruyucu cihaz beklediğiniz şeyi yapmayacaktır.
+## Kartı ve termostatı söküp takmak
 
-Bu genellikle duş çalışırken yanıp sönen ışıklar olarak kendini duyurur. Eğer evinizde bu oluyorsa duşu kullanmayı bırakın ve kontrol ettirin.
-
-## Radyatör mutfağa aktı
-
-Radyatörün değiştirilmesi, vana kapanmayana kadar basit bir iştir. Daha sonra sistem boşalır ve su yer çekiminin karar verdiği yere gider; bu da nadiren yere koyduğunuz kovadır.
-
-Çözüm, havlu ve iyimserlik değil, herhangi bir şeyin bağlantısı kesilmeden önce bir boşaltma vanası ve hortumdur.
+Elektronik kart, fiş çekilmeden söküldüğünde hem karta hem size zarar verebilir. Sensör kabloları karıştığında cihaz yanlış sıcaklıkta çalışır; tek arıza yerine birkaç arıza olarak geri döner.
 
 ## Aslında yanlış giden ne
 
-- Duvara değil alete göre seçilen sabitlemeler
-- Hiçbir zaman kendileri için derecelendirilmemiş devrelerdeki cihazlar
-- Su gidere gitmeden tahliye ediliyor
-- Yasa dışı ve tehlikeli olan niteliksiz gaz işine teşebbüs
+- Kaçak aranmadan yapılan gaz dolumu
+- Zorlanan kompresör ve yanan röle
+- Fiş çekilmeden sökülen kart
+- Buzu bıçakla kırmak: iç paneli delip gazı boşaltmak
 
 ## Ne zaman durmalı
 
-İş gaz, yeni bir devre, yapısal bir duvar veya fayanslı bir yüzeyin arkasında herhangi bir şey içeriyorsa durun. Bu dört kategori, küçük bir tasarrufun büyük bir faturaya dönüştüğü yerdir.
+Gaz devresi, kompresör, elektronik kart ve elektrik bağlantısı söz konusuysa durun. Bu dört başlık, küçük bir tasarrufun büyük bir onarıma dönüştüğü yerdir.
 
-Geriye kalan her şey adil bir oyundur. İlk önce doğru sabitlemeleri satın alın.
+Geri kalanı denenebilir: fişi ve prizi kontrol etmek, kapıyı iyi kapatmak, arka bölmeyi tozdan temizlemek.

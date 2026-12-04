@@ -1,28 +1,28 @@
 ---
 urlSlug: "tamirci"
-title: "Tamirci"
-description: "Küçük işlerinizi tamamlaması için güvenilir bir tamirci kiralayarak hafta sonunuzu kaybetmeden yapılacaklar listenizi işaretleyin."
-badge: "Tamirci"
-heroTitle: "Sonunda liste tamamlandı"
-heroText: "Raflar, perde rayları, demonte mobilyalar, yalıtım, rötuşlar ve hiçbir zaman tamamlanamayan tüm işler."
-icon: "lucide:wrench"
+title: "Kapı contası ve kapanma sorunu"
+description: "Kapı tam kapanmıyor, conta arasından soğuk kaçıyorsa cihaz boşuna çalışır. Conta değişimi ve menteşe ayarıyla çözülür."
+badge: "Conta ve kapı"
+heroTitle: "Sızdıran kapı, boşa çalışan motor"
+heroText: "Conta kontrolü, menteşe ve kapı ayarı: içeri giren sıcak hava, buzlanma ve yüksek tüketim birlikte kesilir."
+icon: "lucide:door-closed"
 image: "/repair/service-handyman.webp"
-duration: "Rezerve edilen slot"
+duration: "Randevu ile"
 order: 11
 ---
-Bazı işler bir uzman için çok küçük ve keyif alınamayacak kadar karmaşıktır. Tamirci hizmetimizin amacı da budur: yarım günlük, tek ziyarette görevlendirilen yetkin bir çift el.
+Kapı contası, buzdolabının en çok yorulan parçası. Sızdırdığında içeri sıcak hava girer, kompresör daha çok çalışır ve iç panelde buzlanma başlar.
 
 ## Ne yapıyoruz
 
-- Raflar, aynalar ve perde rayları
-- Düz paket mobilya montajı
-- Sızdırmazlık, doldurma ve küçük onarımlar
-- Resim asma ve TV montajı
-- Kapı ayarları ve donanımı
-- Yarım veya tam günlük iş listeleri
+- Conta kontrolü ve değişimi
+- Menteşe ve kapı ayarı
+- Kapı eğimi ve kapanma kontrolü
+- Gövde ve raf kontrolü
+- Buzlanma ve nem kontrolü
+- Değişim sonrası kapanma testi
 
-Bir duvarın çıta ve sıva, mühendislik tuğlası veya yeni inşa edilmiş bir dikme olabileceği Londra konut stoğunda önemli olan, üzerinde çalıştığımız malzeme için bağlantı elemanlarını ve aletleri getiriyoruz.
+Contanın sağlam olup olmadığını anlamanın basit yolu: kapıya bir kâğıt sıkıştırıp çekmek. Kâğıt kolayca çıkıyorsa o noktada conta tutmuyor demektir.
 
-## Ne beklenebilir?
+## Ne beklenebilir
 
-Bir sabah veya öğleden sonra rezervasyon yaptırın ve bize listeyi verin. Bunu mantıklı olan sıraya göre inceliyoruz ve bunun yerine bir şeyin uzman bir ticarete ihtiyacı olup olmadığını size söylüyoruz.
+Conta değişimi gerekiyorsa modelinize uygun parçayı takıyoruz. Menteşe ayarıyla çözülecek bir sorunda contayı boşuna değiştirmiyoruz.

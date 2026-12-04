@@ -1,16 +1,22 @@
 ---
-title: "Services in Kartal"
-description: "Services for customers in Kartal, İstanbul."
+title: "Kartal'da Buzdolabı Tamiri"
+description: "Kartal'da buzdolabı tamiri, gaz dolumu ve kompresör değişimi."
 place: "Kartal"
-tldr: "We serve Kartal, İstanbul."
+tldr: "Kartal'da buzdolabınızın arızasını tespit edip tamir sürecini yürütüyoruz."
 order: 25
 areaType: ilce
 parent: "İstanbul"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Kartal?"
-    answer: "We serve customers in Kartal, İstanbul."
+  - question: "Kartal'da buzdolabı tamiri için nereye geliyorsunuz?"
+    answer: "Kartal'da Kartal Meydanı, sahil boyu ve D-100 çevresindeki konutlara ve iş yerlerine geliyoruz."
+  - question: "Kartal'da kompresör değişimi yapıyor musunuz?"
+    answer: "Kartal'da kompresör arızası tespit edersek değişim öncesi seçenekleri anlatıyor, onayınızla değişimi yapıyoruz."
 ---
 
-This page is a draft for Kartal, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Kartal'da buzdolabı tamiri için Kadıköy'den sahile paralel güzergâhı kullanıyoruz. Kartal Meydanı çevresindeki apartmanlarda, sahil boyunca uzanan sitelerde ve D-100'e yakın iş yerlerinde buzdolabı arızasına bakıyoruz. Tespit sonrası gaz dolumu, kompresör değişimi veya tamir seçeneklerini net biçimde anlatırız.
+
+Yön: M4 Kartal istasyonundan Kartal Meydanı'na çıkın; sahile inen sokaklarda ve Kartal İDO iskelesi tarafındaki konutlarda randevuyla çalışıyoruz.
+
+Kartal'daki site yönetimleri, mahalle muhtarlıkları ve sanayi sitelerindeki esnaf, buzdolabı arızasında bize ulaşanlar arasında.

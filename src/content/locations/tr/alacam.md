@@ -1,16 +1,18 @@
 ---
-title: "Services in Alaçam"
-description: "Services for customers in Alaçam, Samsun."
-place: "Alaçam"
-tldr: "We serve Alaçam, Samsun."
+title: Alaçam'da Buzdolabı Tamiri
+description: Alaçam'da buzdolabı tamiri, gaz dolumu ve kompresör değişimi için arıza tespiti ve tamir süreci.
+place: Alaçam
+tldr: Alaçam'da buzdolabı arızası için tespit ve tamir.
 order: 41
 areaType: ilce
-parent: "Samsun"
+parent: Samsun
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Alaçam?"
-    answer: "We serve customers in Alaçam, Samsun."
+  - question: Alaçam'da buzdolabı tamiri için nereye başvurulur?
+    answer: Alaçam'daki adresinizi ve arızayı bildirin; Buz Doktor arızayı tespit edip tamir sürecini yürütür.
+  - question: Alaçam'da kompresör değişimi ve gaz dolumu yapılıyor mu?
+    answer: Alaçam'da buzdolabı tamiri, gaz dolumu ve kompresör değişimi taleplerini alıyoruz.
 ---
 
-This page is a draft for Alaçam, Samsun. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Alaçam'da buzdolabı tamiri için ilçe merkezi, Yakakent kavşağı ve D010 Samsun-Sinop karayolu çevresinden gelen talepleri randevuyla planlıyoruz. Alaçam Belediyesi önünden geçen ana yol, ilçeyi Samsun merkeze ve batıdaki kıyı yerleşimlerine bağlar; bu güzergâhtaki evlerde arıza tespiti yapılır. Fındık ve süt üreticileri, Alaçam Ziraat Odası çevresi ve ilçe esnafı buzdolabını yoğun kullanıyor. Buz Doktor arızayı tespit eder; tamir, gaz dolumu ve kompresör değişimi sürecini yürütür.

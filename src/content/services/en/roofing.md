@@ -1,27 +1,26 @@
 ---
-title: "Roofing"
-description: "Prevent leaks and structural damage with roof repairs and installations completed by NFRC-accredited roofers."
-badge: "Roofing"
-heroTitle: "Roof repairs before the ceiling stains"
-heroText: "Leaks, slipped tiles, flat roofs, gutters and storm damage, made watertight and documented with photographs."
+title: "Door Seal Replacement"
+description: "A torn or loose door seal lets cold air out and warm air in. We replace the seal so the door closes properly."
+badge: "Door seals"
+heroTitle: "A door that closes properly"
+heroText: "Replacement of worn fridge and freezer door gaskets, checked for a tight seal after fitting."
 icon: "lucide:home"
 image: "/repair/service-roofing.webp"
-duration: "Within 1 hour"
+duration: "Booked visit"
 order: 6
 ---
-Roof work is the easiest trade to sell twice. A tube of sealant will stop a leak for one winter and fail the next, by which time the joists are wet. We find the entry point, photograph it, and repair the cause.
+A door seal that no longer grips is easy to ignore and expensive to keep. Cold air escapes, the compressor runs longer, and water or ice can form inside.
 
 ## What we do
 
-- Leak tracing and repair
-- Slipped and broken tiles
-- Flat roof repair and replacement
-- Chimney flashing and leadwork
-- Gutter cleaning, repair and replacement
-- Storm damage and emergency make-safe
+- Check the door seal and door alignment
+- Replace worn or torn gaskets
+- Check the door closes tightly after fitting
+- Check the hinge and door movement
+- Advise on the cause if the seal keeps failing
 
-For storm damage we make the roof safe first and agree the permanent repair afterwards, so you are not paying emergency rates for a job that could be done properly in daylight.
+A seal can fail because of age, a damaged door or a fridge that is not level. Replacing the seal without checking the door can lead to the same problem again.
 
 ## What to expect
 
-Flat roofs, leadwork, valleys and chimney flashings are all covered, and we provide a written guarantee on the work.
+We check the new seal with the door closed and explain how to keep it clean without damaging it.

@@ -1,48 +1,35 @@
 ---
 urlSlug: "bir-cati-ne-kadar-dayanir-degistirilmesi"
-title: "Bir çatı ne kadar dayanır? Değiştirilmesi gerekebileceğine dair işaretler"
-description: "Arduvaz, kiremit ve düz çatılar farklı hızlarda yaşlanır. Önemli olan, olmayan ve onarımın ne zaman yapılacağına dair işaretler satın almak daha iyidir."
+title: "Buzdolabı ne kadar dayanır? Tamir mi, değişim mi?"
+description: "Buzdolabının ömrünü kullanım belirler. Hangi arıza tamirle çözülür, hangi durumda değişim konuşulur: karar vermeden önce bakılacak işaretler."
 publishedAt: 2026-11-18
-category: "Çatı kaplama"
+category: "Beyaz eşya"
 readingTime: "6 dakikalık okuma"
 image: "/repair/blog-3.webp"
 ---
 
-Bir çatı bir programa göre arızalanmaz. Suyun bulunduğu, rüzgarın çektiği ve son onarımın kötü yapıldığı yerde arızalanır. Malzeme aralığı belirler, ancak ayrıntılar tarihi belirler.
+Bir buzdolabı takvimle değil, kullanımla yaşlanır. Kapı her gün kaç kez açılıyor, conta ne kadar sızdırıyor, arka bölme ne kadar tozlu: ömrü bunlar belirler.
 
-## Beklenen ömürler
+## Tamirle çözülen arızalar
 
-- Doğal kayrak taşı: Eğer sabitlemeler bu kadar uzun süre dayanırsa 75 ila 100 yıl arası
-- Beton kiremit: 40 ila 50 yıl
-- Kil kiremit: 50 ila 60 yıl
-- Asfalt kiremit: 15 ila 25 yıl
-- Düz çatı, tek katlı membran: 20 ila 30 yıl
-- Düz çatı, keçe: 10 ila 15 yıl
+**Soğutmama ve gaz kaybı.** Kaçak noktası bulunup kapatıldığında ve dolum yapıldığında cihaz eski haline döner.
 
-Bunlar iyi kurulmuş bir çatı için aralıklardır. Yetersiz havalandırma veya kötü yanıp sönme, bunları yarıya indirebilir.
+**Su akıtma.** Çoğu zaman tahliye kanalının tıkanmasıdır; tek ziyarette açılır.
 
-## Hemen onarım anlamına gelen işaretler
+**Aşırı buzlanma.** No-frost sistemde rezistans, sensör veya fan arızasıdır; parça değişimiyle çözülür.
 
-**Kaldırılan veya kaydırılan fayanslar.** Genellikle yereldir. Genellikle kırık bir klips veya paslanmış bir çivi.
+**Röle ve kondansatör.** Cihaz çalışmaya çalışıp tık sesiyle duruyorsa sebep genellikle budur.
 
-**Oluktaki granüller.** Asfalt kiremitli çatıda bu, yüzeyin aşınmasıdır. Fırtınadan sonra birkaç granül normaldir. Her ay düzenli bir akış değildir.
+## Değişimin konuşulduğu durumlar
 
-**Tavandaki nemli lekeler.** Su hareket ediyor. Leke nadiren deliğin altında olur, bu yüzden tahmin etmek yerine araştırırız.
+**Kompresör arızası gövde sorunuyla birleşmişse.** Soğutma tamamen bitmiş, kompresör değişimi gerekiyor ve iç panel ya da gövde de hasarlıysa iki onarımın toplamı yeni cihaza yaklaşır.
 
-**Çatı katında gün ışığı.** Görebiliyorsanız su içeri girebilir.
+**Aynı arıza kısa aralıkla tekrarlıyorsa.** Kısa sürede birkaç kez gaz dolumu yapılan cihazda sonraki dolum çözüm değil, kaçak demektir.
 
-## Değiştirme planı anlamına gelen işaretler
+**İç panel ve raflar çürümüşse.** Nem içeri girmişse yalıtım da ıslanmıştır; soğutma düzelir, tüketim düzelmez.
 
-**Kirişler arasında sarkma.** Bu yüzey değil yapıdır ve düzelmez.
+**Kapılar kapanmıyor, contalar tutmuyorsa.** Menteşe ve conta birlikte yenilenir; gövde eğilmişse sonuç değişmez.
 
-**Bir alanda birden fazla onarım.** Çatıya üç kez yama yapıldıktan sonra dördüncü yama genellikle ödemeye değer son yamadır.
+## Karar nasıl verilir
 
-**Kaldırma kenarları olan yaygın yosun.** Yosun, suyu fayansın üzerinde tutar ve kökleri kucakların altında çalışır. Temizleme ancak alttaki yüzeyin hala sağlam olması durumunda yardımcı olur.
-
-**Keçe düz çatıda 15 yılı aşkın süredir.** Keçe içten dışa doğru arızalanır. Yukarıdan yorgun göründüğünde, alttaki güvertenin zaten çalışmaya ihtiyacı olabilir.
-
-## Onarın mı yoksa değiştirin mi?
-
-Dürüst cevap, beş değil on yıllık bir maliyet karşılaştırmasıdır. Maliyetin beşte biri karşılığında iki yıl süren bir onarım genellikle doğrudur. Üç yılda üç onarım, taksitle ödediğiniz bir değişimdir.
-
-Herhangi bir karar vermeden önce çatının fotoğraflarını isteyin. Bir çatı ustası çatıya çıkmıyorsa, çatı için teklif yapmıyor demektir.
+Dürüst cevap, onarımın tutarını cihazın bundan sonraki soğutma performansıyla yan yana koymaktır. İlk adım her zaman aynı: arızanın yerini gösteren bir tespit. Tespit olmadan ne tamir ne değişim doğru bir cevap olur.

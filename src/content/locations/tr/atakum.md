@@ -1,16 +1,18 @@
 ---
-title: "Services in Atakum"
-description: "Services for customers in Atakum, Samsun."
-place: "Atakum"
-tldr: "We serve Atakum, Samsun."
+title: Atakum'da Buzdolabı Tamiri
+description: Atakum'da buzdolabı tamiri, gaz dolumu ve kompresör değişimi için arıza tespiti ve tamir.
+place: Atakum
+tldr: Atakum'da buzdolabı arızası için tespit ve tamir.
 order: 43
 areaType: ilce
-parent: "Samsun"
+parent: Samsun
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Atakum?"
-    answer: "We serve customers in Atakum, Samsun."
+  - question: Atakum'da buzdolabı tamiri için randevu nasıl alınır?
+    answer: Atakum'daki adresinizi ve arızayı bildirin; Buz Doktor arızayı tespit edip tamir sürecini yürütür.
+  - question: Atakum'da gaz dolumu ve kompresör değişimi yapılıyor mu?
+    answer: Atakum'da buzdolabı tamiri, gaz dolumu ve kompresör değişimi taleplerini alıyoruz.
 ---
 
-This page is a draft for Atakum, Samsun. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Atakum'da buzdolabı tamiri için sahil şeridi, OMÜ Kampüsü çevresi ve Atakum Belediyesi yakınındaki adresleri randevuyla planlıyoruz. Samsun merkezden sahil yolu batıya devam eder; OMÜ kavşağı ve Atakum sahilindeki sitelerde arıza tespiti yapılır. Üniversite öğrencileri, kafeler, balıkçı barınağı çevresi ve ilçe esnafı buzdolabını günlük kullanıyor. Buz Doktor arızayı tespit eder; tamir, gaz dolumu ve kompresör değişimi sürecini yürütür.

@@ -1,16 +1,19 @@
 ---
-title: "Services in Esenyurt"
-description: "Services for customers in Esenyurt, İstanbul."
+title: "Esenyurt'ta Buzdolabı Tamiri"
+description: "Esenyurt'ta buzdolabı tamiri, gaz dolumu ve kompresör değişimi."
 place: "Esenyurt"
-tldr: "We serve Esenyurt, İstanbul."
+tldr: "Esenyurt'ta buzdolabı tamiri, gaz dolumu ve kompresör değişimi yapıyoruz."
 order: 17
 areaType: ilce
 parent: "İstanbul"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Esenyurt?"
-    answer: "We serve customers in Esenyurt, İstanbul."
+  - question: "Esenyurt'ta site içindeki dairelere geliyor musunuz?"
+    answer: "Evet. Esenyurt'taki site ve apartmanlarda kapıda güvenlik varsa adınızı bildirmeniz yeterli; ekibi içeri yönlendiriyoruz."
+  - question: "Esenyurt'ta kompresör değişimi yapıyor musunuz?"
+    answer: "Evet, kompresörün arızalı olduğunu tespit edersek Esenyurt'taki adreste değişimini yapıyoruz."
 ---
+Esenyurt'ta yüksek katlı siteler ve sanayi çevresindeki iş yerleri çok; buzdolabı arızası hem dairelerde hem dükkânlarda görülüyor. Kadıköy'den TEM üzerinden Esenyurt'a, Esenyurt Meydanı ve çevresindeki mahallelere giriyoruz.
 
-This page is a draft for Esenyurt, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Buzdolabı tamiri, gaz dolumu ve kompresör değişimi yapıyoruz. Site yönetimleri, esnaf ve atölye sahipleri bizi arayıp randevu alıyor. Buzdolabınızdaki arızayı tespit ediyor, tamir sürecini yürütüyoruz.

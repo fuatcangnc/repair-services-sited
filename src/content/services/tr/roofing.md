@@ -1,28 +1,28 @@
 ---
 urlSlug: "cati-kaplama"
-title: "Çatı kaplama"
-description: "NFRC onaylı çatı ustaları tarafından tamamlanan çatı onarımları ve kurulumları ile sızıntıları ve yapısal hasarları önleyin."
-badge: "Çatı kaplama"
-heroTitle: "Tavan lekelerinden önce çatı onarımı"
-heroText: "Sızıntılar, kaymış kiremitler, düz çatılar, oluklar ve fırtına hasarları su geçirmez hale getirildi ve fotoğraflarla belgelendi."
-icon: "lucide:home"
+title: "Buzdolabı bakımı ve temizliği"
+description: "Tozlanan kondenser, tıkanan tahliye ve yıpranan conta soğutmayı bozar. Düzenli bakım, arızayı başlamadan önler."
+badge: "Bakım"
+heroTitle: "Arıza çıkmadan bakım"
+heroText: "Arka bölme ve kondenser temizliği, tahliye bakımı, conta kontrolü ve sıcaklık ölçümü tek randevuda yapılır."
+icon: "lucide:sparkles"
 image: "/repair/service-roofing.webp"
-duration: "1 saat içinde"
+duration: "Randevu ile"
 order: 6
 ---
-Çatı işi iki kez satılması en kolay ticarettir. Bir tüp dolgu macunu bir kış boyunca sızıntıyı durduracak ve bir sonraki kış başarısız olacak, bu sırada kirişler ıslanacaktır. Giriş noktasını buluyoruz, fotoğrafını çekiyoruz ve sebebini onarıyoruz.
+Buzdolabı bakımı büyük bir iş değil; ama ihmal edildiğinde faturaya çıkar. Tozlanan kondenser, tıkanan tahliye ve yıpranan conta soğutmayı bozar.
 
-## Ne yaptık
+## Ne yapıyoruz
 
-- Sızıntı takibi ve onarımı
-- Kaymış ve kırılmış fayanslar
-- Düz çatı onarımı ve değiştirilmesi
-- Baca yenileme ve kurşun işleri
-- Oluk temizliği, onarımı ve değiştirilmesi
-- Fırtına hasarı ve acil durum güvenliği
+- Arka bölme ve kondenser temizliği
+- Tahliye kanalı bakımı
+- Kapı contası kontrolü ve temizliği
+- Havalandırma boşluğu ve yerleşim kontrolü
+- Sıcaklık ölçümü ve ayar kontrolü
+- Gerekiyorsa parça değişimi
 
-Fırtına hasarları için önce çatıyı güvenli hale getiriyoruz ve daha sonra kalıcı onarım konusunda anlaşıyoruz, böylece gün ışığında düzgün bir şekilde yapılabilecek bir iş için acil durum ücretlerini ödememiş oluyorsunuz.
+Bakım sırasında cihazın genel durumunu da görüyoruz: yakında sorun çıkaracak bir ses, sızdıran conta ya da yavaş soğuyan bir bölüm varsa baştan söylüyoruz.
 
-## Ne beklenebilir?
+## Ne beklenebilir
 
-Düz çatılar, kurşun işleri, vadiler ve baca kenarlarının tamamı kapsanmaktadır ve yapılan işe ilişkin yazılı bir garanti vermekteyiz.
+Bakım sonrası cihazın hangi sıcaklıkta çalıştığını ve nelere dikkat etmeniz gerektiğini anlatıyoruz. Arkada boşluk bırakmak ve kapıyı uzun süre açık tutmamak, bakımın en kolay kısmı.

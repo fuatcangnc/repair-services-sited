@@ -1,28 +1,28 @@
 ---
 urlSlug: "marangozluk"
-title: "Marangozluk"
-description: "Londra'nın önde gelen marangozları tarafından tamamlanan onarım ve kurulumlarla evinizin en iyi şekilde görünmesini sağlayın."
-badge: "Marangozluk"
-heroTitle: "Odaya uygun marangozluk"
-heroText: "Kapılar, zeminler, merdiven parçaları, hazır raflar ve özel doğramalar, iki kez ölçülüp bir kez takıldı."
-icon: "lucide:hammer"
+title: "Aşırı buzlanma ve no-frost arızası"
+description: "İç panel buz tutuyor, çekmece sıkışıyor, hava kanalları kapanıyorsa buz çözme sistemi çalışmıyor demektir. Sebebini bulup düzeltiyoruz."
+badge: "Buzlanma"
+heroTitle: "Buz birikiyorsa sistem çalışmıyor"
+heroText: "Buz çözme rezistansı, sensör, zamanlayıcı ve fan kontrolü: tekrar eden buzlanmanın sebebi parça değişimiyle çözülür."
+icon: "lucide:snowflake"
 image: "/repair/service-carpentry.webp"
-duration: "Rezerve edilen slot"
+duration: "Yerinde tespit"
 order: 5
 ---
-Marangozluk şikayetlerinin çoğu aslında şikayetleri ölçüyor. Yapışan bir kapı, görünür kenarı olan bir zemin, sarkan bir raf: bunların hepsi kontrol edilmek yerine varsayılan bir boyuttan geliyor. Sahada, odanın içinde, gerçek duvarlara göre ölçüm yapıyoruz.
+No-frost bir buzdolabında iç duvarda kalın buz olmamalıdır. Buz birikiyorsa çözme sistemi çalışmıyor ya da içeri nem giriyor demektir.
 
 ## Ne yapıyoruz
 
-- İç ve dış kapılar
-- Kapı kaplamaları ve arşitravlar
-- Laminat, mühendislik ve masif döşeme
-- Merdiven parçaları, miller ve korkuluklar
-- Gömme dolaplar ve gömme raflar
-- Süpürgelik, arşitrav ve döşeme
+- Buz çözme rezistansı kontrolü ve değişimi
+- Sıcaklık sensörleri ve termostat kontrolü
+- Buz çözme zamanlayıcısı ve kart kontrolü
+- Fan motoru ve hava kanalı kontrolü
+- Tahliye ve conta kontrolü
+- Buz çözme sonrası soğutma testi
 
-Tek bir yapışkan kapıdan komple gömme dolaplara kadar her şeyi üstleniyoruz ve son %5 için geri gelme sözü vermek yerine işi yerinde bitiriyoruz.
+Buzu bıçakla ya da kaynar suyla çözmeye çalışmak iç paneli deler ve gaz kaçağına yol açar. Fişi çekip cihazın kendi kendine çözülmesini beklemek en güvenlisidir.
 
-## Ne beklenebilir?
+## Ne beklenebilir
 
-Çalışmanın eski bir binaya dokunduğu durumlarda, farkı gizlemek için tüm parçayı değiştirmek yerine profilleri ve pervazları eşleştiriyoruz.
+Buzun nereden biriktiğini ve hangi parçanın çözüm olduğunu söylüyoruz. Yalnızca buz temizlenen cihazda sorun sezon içinde geri döner.

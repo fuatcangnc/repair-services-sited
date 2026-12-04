@@ -1,27 +1,26 @@
 ---
-title: "Carpentry"
-description: "Keep your home looking its best with repairs and installations completed by London's leading carpenters."
-badge: "Carpentry"
-heroTitle: "Carpentry that fits the room"
-heroText: "Doors, floors, stair parts, fitted shelving and bespoke joinery, measured twice and fitted once."
+title: "Fridge Noise"
+description: "Clicking, humming, rattling or gurgling: we trace the noise to the part that is causing it."
+badge: "Fridge noise"
+heroTitle: "Find the source of the noise"
+heroText: "We check the compressor, fan, mountings and pipework to find why the fridge is noisy."
 icon: "lucide:hammer"
 image: "/repair/service-carpentry.webp"
-duration: "Booked slot"
+duration: "Diagnosis first"
 order: 5
 ---
-Most carpentry complaints are really measuring complaints. A door that sticks, a floor with a visible lip, a shelf that sags: all of them come from a dimension that was assumed rather than checked. We measure on site, in the room, against the actual walls.
+A fridge is never silent, but a new rattle, click or loud hum is worth checking. The noise usually comes from a small number of parts.
 
 ## What we do
 
-- Internal and external doors
-- Door linings and architraves
-- Laminate, engineered and solid flooring
-- Stair parts, spindles and handrails
-- Fitted wardrobes and alcove shelving
-- Skirting, architrave and trim
+- Check the compressor and start components
+- Check the fan and fan motor
+- Check mountings, feet and pipework
+- Check for ice or an object touching the back wall
+- Repair or replace the part causing the noise
 
-We take on everything from a single sticking door to a full run of fitted wardrobes, and we finish on site rather than promising to come back for the last 5%.
+A clicking compressor can be a start fault. A rattling fridge can be a loose pipe or a fan catching ice. The sound helps narrow it down, but testing confirms it.
 
 ## What to expect
 
-Where the work touches an older building, we match profiles and mouldings rather than replacing a whole run to hide the difference.
+We tell you whether the noise is a sign of a fault or just normal operation for that model. If a part needs replacing, we explain why.

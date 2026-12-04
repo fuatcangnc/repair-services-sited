@@ -1,40 +1,39 @@
 ---
-title: "No heating or hot water? What to check first"
-description: "Before you call an engineer, five checks that solve a surprising share of boiler breakdowns, and the signs that mean stop and call someone."
+title: "Fridge gas refill: when it is needed and when it is not"
+description: "Fridges do not use up refrigerant like fuel. The signs that point to a leak, and why a refill only works after the leak is repaired."
 publishedAt: 2026-11-06
-category: "Heating"
+category: "Fridge repair"
 readingTime: "4 min read"
 image: "/repair/blog-2.webp"
 ---
 
-A boiler that stops is usually not a boiler that has failed. It is a boiler that has been told to stop by something else: a pressure switch, a thermostat, a programmer or a safety device doing its job.
+A fridge does not burn gas. The refrigerant sits in a sealed circuit and is reused. So when a fridge loses cooling, the answer is not automatically a refill. If the gas is low, it has escaped, and the leak needs finding first.
 
-Here is the order we work through.
+## Signs that may point to low refrigerant
 
-## 1. Check the pressure
+- The fridge runs constantly but stays warm
+- The freezer is cold but the fridge section is not
+- Frost forms only near the start of the circuit
+- The compressor is hot or keeps clicking
+- Oil residue appears around a pipe or joint
 
-On a sealed system the gauge should read between 1 and 1.5 bar when cold. Below 0.5 bar most boilers lock out to protect themselves.
+These signs can also come from a failed compressor, a blocked capillary tube or a thermostat fault. Testing tells the difference.
 
-If it is low, the system has lost water somewhere. Topping it up gets the heating back, but it does not fix the reason it dropped. Keep an eye on it: a system that needs topping up twice a season has a leak.
+## Why a refill alone is not a repair
 
-## 2. Check the thermostat and programmer
+Adding gas to a leaking system gets cooling back for a while. The gas escapes again, and the same fault returns. The correct order is: find the leak, repair it, test the system, then charge the refrigerant.
 
-A surprising number of call-outs end with the thermostat set to 10 degrees and the app showing the heating as "on". Check the room thermostat, the cylinder thermostat and any timer or smart control before anything else.
+## What a proper refill involves
 
-## 3. Check the condensate pipe
+1. Check the system and trace the leak
+2. Repair the leaking part
+3. Vacuum the system to remove moisture and air
+4. Charge the refrigerant and check the cooling
 
-In freezing weather the condensate pipe, the plastic pipe that carries acidic water away from a condensing boiler, can freeze. The boiler then locks out with a fault code. Warm the pipe with a hot water bottle or a cloth soaked in warm water, never boiling water.
+A technician should tell you what was found before the system is charged. If the compressor has failed because of the leak, a refill will not solve it.
 
-## 4. Check the pilot or the fault code
+## When not to refill
 
-Modern boilers show a fault code. Note it down before you reset anything, because the code often clears and does not come back.
+If nobody has tested for a leak, do not agree to a refill. If the fridge is old and the pipework is damaged, the repair may not be worth it. Ask what will be done about the leak, not just how much gas will go in.
 
-## 5. Check the obvious
-
-Gas on at the meter? Water on at the stopcock? The boiler switched on at the spur? These sound trivial and account for a real share of our emergency visits.
-
-## When to stop
-
-If you smell gas, leave the property and call the National Gas Emergency line. If the boiler has been leaking water, or the case is damaged, do not keep resetting it.
-
-For everything else, we can be with you within the hour.
+Buz Doktor works in Kadıköy, İstanbul. We find the fault, carry out the repair and refill the system only when the leak has been dealt with.

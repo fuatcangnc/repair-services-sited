@@ -1,16 +1,19 @@
 ---
-title: "Services in Esenler"
-description: "Services for customers in Esenler, İstanbul."
+title: "Esenler'de Buzdolabı Tamiri"
+description: "Esenler'de buzdolabı tamiri, gaz dolumu ve kompresör değişimi."
 place: "Esenler"
-tldr: "We serve Esenler, İstanbul."
+tldr: "Esenler'de buzdolabı arızasını tespit edip tamir ediyoruz."
 order: 16
 areaType: ilce
 parent: "İstanbul"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Esenler?"
-    answer: "We serve customers in Esenler, İstanbul."
+  - question: "Esenler Otogarı çevresine geliyor musunuz?"
+    answer: "Evet, Esenler Otogarı çevresindeki iş yerleri ve mahallelere geliyoruz."
+  - question: "Esenler'de gaz dolumu yapıyor musunuz?"
+    answer: "Evet. Buzdolabının gazını kontrol edip Esenler'deki adreste dolum yapıyoruz."
 ---
+Esenler'de otogar çevresi ve tekstil atölyeleri yoğun; buralarda buzdolabı sürekli çalıştığı için arıza çabuk belli oluyor. Kadıköy'den M1 metro hattı boyunca ve D-100 üzerinden Esenler'e geliyoruz; otogar çevresinden mahallelere giriyoruz.
 
-This page is a draft for Esenler, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Buzdolabı tamiri, gaz dolumu ve kompresör değişimi yapıyoruz. Atölye sahipleri, esnaf ve apartman yönetimleri randevu için bizi arıyor. Buzdolabınızdaki arızayı tespit ediyor ve tamir sürecini yürütüyoruz.

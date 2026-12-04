@@ -1,27 +1,26 @@
 ---
-title: "Heating"
-description: "Don't let unreliable central heating leave you without heating or hot water. We're on hand 24/7."
-badge: "Heating"
-heroTitle: "Heating engineers, on call around the clock"
-heroText: "Boilers, radiators, underfloor systems and heat pumps. We diagnose the fault, explain the options and get the heat back on."
+title: "Fridge Repair"
+description: "Buz Doktor finds the fault in your fridge and carries out the repair, from a simple fix to a part replacement."
+badge: "Fridge repair"
+heroTitle: "Fridge repair, fault found first"
+heroText: "We diagnose the problem, explain what needs doing and carry out the repair in your home or premises."
 icon: "lucide:flame"
 image: "/repair/service-heating.webp"
-duration: "Same day"
+duration: "Diagnosis first"
 order: 1
 ---
-A cold house is not a small inconvenience. It is a burst-pipe risk, a health risk and, if you have children or an elderly resident, an emergency. Our heating engineers cover boiler breakdowns, pressure loss, faulty valves, cold radiators and controls that no longer talk to each other.
+A fridge that stops working disrupts the whole kitchen. The first job is to find out why: a door seal, a thermostat, a blocked drain, a refrigerant leak or a compressor fault.
 
 ## What we do
 
-- Boiler breakdowns and annual servicing
-- Radiator balancing, bleeding and replacement
-- Thermostats, programmers and smart controls
-- Power flushing and sludge removal
-- Heat pump servicing and repair
-- Landlord gas safety certificates (CP12)
+- Fault diagnosis for fridges and fridge freezers
+- Repair of cooling problems, leaks and noise
+- Door seal, thermostat and sensor replacement
+- Gas leak detection and refill
+- Compressor testing and replacement
 
-We carry the common parts on the van, which is why most heating faults are fixed on the first visit. Where a part has to be ordered, you get a dated slot before the engineer leaves, not a promise to call you back.
+We work in Kadıköy, İstanbul, and repair the fridge in front of you rather than guessing from a description. If a part is needed, we explain what it does and why it has failed.
 
 ## What to expect
 
-If the boiler is beyond economic repair, we quote a replacement in writing the same day, with the options laid out side by side rather than a single take-it-or-leave-it price.
+We tell you what we found before carrying out the repair. If the fridge is beyond economic repair, we say so instead of charging for another temporary fix.

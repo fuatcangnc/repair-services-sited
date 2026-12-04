@@ -1,16 +1,18 @@
 ---
-title: "Services in Asarcık"
-description: "Services for customers in Asarcık, Samsun."
-place: "Asarcık"
-tldr: "We serve Asarcık, Samsun."
+title: Asarcık'ta Buzdolabı Tamiri
+description: Asarcık'ta buzdolabı tamiri, gaz dolumu ve kompresör değişimi; Buz Doktor arızayı tespit eder, tamiri yürütür.
+place: Asarcık
+tldr: Asarcık'ta buzdolabı arızası için tespit ve tamir.
 order: 42
 areaType: ilce
-parent: "Samsun"
+parent: Samsun
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Asarcık?"
-    answer: "We serve customers in Asarcık, Samsun."
+  - question: Asarcık'ta buzdolabı arızası için nasıl randevu alınır?
+    answer: Asarcık'taki adresinizi ve arızayı bildirin; Buz Doktor uygun zamanı planlayıp arızayı tespit eder.
+  - question: Asarcık'ta gaz dolumu ve kompresör değişimi yapılıyor mu?
+    answer: Evet; Asarcık'ta buzdolabı tamiri, gaz dolumu ve kompresör değişimi taleplerini alıyoruz.
 ---
 
-This page is a draft for Asarcık, Samsun. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Asarcık'ta buzdolabı tamiri için ilçe merkezi, Asarcık Yaylası çevresi ve Kavak üzerinden gelen yoldaki adresleri randevuyla planlıyoruz. Samsun merkezden Kavak yönüne giden yol Asarcık'a ulaşır; Asarcık Belediyesi çevresi ve yayla güzergâhındaki evlerde arıza tespiti yapılır. Hayvancılık ve tarımla uğraşan aileler, ilçe esnafı ve köy kahveleri çevresinde buzdolabı günlük kullanımda. Buz Doktor arızayı tespit eder; tamir, gaz dolumu ve kompresör değişimi sürecini yürütür.

@@ -1,16 +1,20 @@
 ---
-title: "Services in Kadıköy"
-description: "Services for customers in Kadıköy, İstanbul."
+title: "Kadıköy Buzdolabı Tamiri"
+description: "Kadıköy'de buzdolabı tamiri, gaz dolumu ve kompresör değişimi."
 place: "Kadıköy"
-tldr: "We serve Kadıköy, İstanbul."
+tldr: "Kadıköy'de buzdolabı arızası için arıza tespiti ve tamir."
 order: 23
 areaType: ilce
 parent: "İstanbul"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Kadıköy?"
-    answer: "We serve customers in Kadıköy, İstanbul."
+  - question: "Kadıköy'de buzdolabı tamiri nasıl ilerler?"
+    answer: "Buz Doktor, Kadıköy'deki adresinizde arızayı tespit eder ve tamir sürecini yürütür."
+  - question: "Kadıköy'de kompresör değişimi yapılıyor mu?"
+    answer: "Kadıköy'de buzdolabı tamiri, gaz dolumu ve kompresör değişimi hizmetlerimiz bulunur."
 ---
 
-This page is a draft for Kadıköy, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Buz Doktor, Kadıköy'de buzdolabı tamiri, gaz dolumu ve kompresör değişimi için hizmet verir. Kadıköy İskelesi, Caferağa, Moda ve Fikirtepe çevresindeki ev, apartman, restoran ve esnaf mutfaklarından gelen arızalarda buzdolabınızdaki sorunu tespit eder, tamir sürecini yürütür.
+
+Kadıköy İskelesi'nden Caferağa Mahallesi'ne yürüyen hat Moda Caddesi'ne bağlanır; sahil boyunca Moda yönüne devam edilir. Kadıköy Belediyesi çevresi, apartman yönetimleri ve yerel esnaf buzdolabı arızalarında Buz Doktor'a ulaşabilir.

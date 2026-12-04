@@ -1,16 +1,23 @@
 ---
-title: "Services in Bafra"
-description: "Services for customers in Bafra, Samsun."
+title: "Buzdolabı Tamiri Bafra"
+description: "Bafra, Samsun'da buzdolabı tamiri, gaz dolumu ve kompresör değişimi."
 place: "Bafra"
-tldr: "We serve Bafra, Samsun."
+tldr: "Bafra, Samsun'da buzdolabı tamiri ve gaz dolumu yapıyoruz."
 order: 45
 areaType: ilce
 parent: "Samsun"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Bafra?"
-    answer: "We serve customers in Bafra, Samsun."
+  - question: "Bafra'da buzdolabı tamiri için ne yapmalıyım?"
+    answer: "Buz Doktor'a ulaşın; Bafra'daki buzdolabınızın arızasını tespit edip tamir sürecini yürütelim."
+  - question: "Bafra'da gaz dolumu yapıyor musunuz?"
+    answer: "Evet, Bafra'da gaz dolumu hizmeti veriyoruz."
+  - question: "Bafra'da kompresör değişimi hangi durumda gerekir?"
+    answer: "Soğutma yoksa ve kompresör arızalıysa Bafra'da kompresör değişimi değerlendirilir."
 ---
+Bafra'da buzdolabı arızası gıda kaybına yol açmadan müdahale etmek için buradayız. Buz Doktor, Kadıköy merkezli çalışır; Bafra'daki müşterilerine buzdolabı tamiri, gaz dolumu ve kompresör değişimi hizmeti verir. Arızayı tespit eder, tamir sürecini yürütür.
 
-This page is a draft for Bafra, Samsun. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Yön tarifi için Bafra Cumhuriyet Meydanı, Bafra Belediyesi ve Kızılırmak Köprüsü'nü referans alıyoruz. Meydandan Belediye yönüne giden hat ve Kızılırmak kıyısındaki mahalleler tarifte kullanılır.
+
+Bafra'da fırın, lokanta ve market gibi gıda işletmelerinin yanı sıra ev mutfaklarına da hizmet veriyoruz. Bafra Ticaret ve Sanayi Odası ile Bafra Esnaf ve Sanatkarlar Odası çevresindeki esnafla çalışıyoruz.

@@ -1,16 +1,23 @@
 ---
-title: "Services in Başakşehir"
-description: "Services for customers in Başakşehir, İstanbul."
+title: "Buzdolabı Tamiri Başakşehir"
+description: "Başakşehir, İstanbul'da buzdolabı tamiri, gaz dolumu ve kompresör değişimi."
 place: "Başakşehir"
-tldr: "We serve Başakşehir, İstanbul."
+tldr: "Başakşehir, İstanbul'da buzdolabı tamiri ve gaz dolumu yapıyoruz."
 order: 7
 areaType: ilce
 parent: "İstanbul"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Başakşehir?"
-    answer: "We serve customers in Başakşehir, İstanbul."
+  - question: "Başakşehir'de buzdolabı tamiri için ne yapmalıyım?"
+    answer: "Buz Doktor'a ulaşın; Başakşehir'deki buzdolabınızın arızasını tespit edip tamir sürecini yürütelim."
+  - question: "Başakşehir'de gaz dolumu yapıyor musunuz?"
+    answer: "Evet, Başakşehir'de gaz dolumu hizmeti veriyoruz."
+  - question: "Başakşehir'de kompresör değişimi mümkün mü?"
+    answer: "Kompresör arızalıysa Başakşehir'de kompresör değişimi değerlendirilir."
 ---
+Başakşehir'de site ve plaza çevresindeki yoğun yaşam, buzdolabı arızasında hızlı tespit gerektirir. Buz Doktor, Kadıköy merkezli çalışır; Başakşehir'deki müşterilerine buzdolabı tamiri, gaz dolumu ve kompresör değişimi hizmeti verir. Arızayı tespit eder, tamir sürecini yürütür.
 
-This page is a draft for Başakşehir, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Yön tarifi için Başakşehir Meydanı, Fatih Terim Stadyumu ve Metrokent çevresi referans alınır. Meydandan stadyum yönüne giden hat ile site girişleri tarifte kullanılır.
+
+Başakşehir'de plaza çalışanlarına hizmet veren marketler ve kafeler çevresindeki işletmelerle çalışıyoruz. Başakşehir Belediyesi ve Başakşehir Kent Konseyi çevresindeki yerel yapılarla da çalışıyoruz.

@@ -1,27 +1,26 @@
 ---
-title: "Building"
-description: "From plastering to painting, transform your home with building works from London's leading builders."
-badge: "Building"
-heroTitle: "Building work, one accountable team"
-heroText: "Plastering, painting, tiling, extensions and structural alterations, coordinated by one project manager."
+title: "Thermostat and Sensor Repair"
+description: "If the fridge is too cold, too warm or cycling oddly, the thermostat or sensor may be sending the wrong signal."
+badge: "Thermostat and sensor"
+heroTitle: "Repair the control, not just the symptom"
+heroText: "We test the thermostat, sensor and control circuit, then repair or replace the faulty part."
 icon: "lucide:building-2"
 image: "/repair/service-building.webp"
-duration: "Project planned"
+duration: "Test first"
 order: 7
 ---
-Building work goes wrong when nobody owns the join between trades. The plasterer blames the electrician, the electrician blames the plans, and the customer is left holding a half-finished room. We run the whole job under one project manager so there is one person to call.
+A fridge that freezes the milk or never gets cold enough may have a control fault. The thermostat or sensor tells the compressor when to run, and a wrong signal affects everything.
 
 ## What we do
 
-- Plastering, rendering and skimming
-- Painting and decorating
-- Tiling, bathrooms and kitchens
-- Stud walls and structural openings
-- Extensions and loft conversions
-- Building regulations coordination
+- Test the thermostat and temperature sensor
+- Check the control circuit and connections
+- Replace a faulty thermostat or sensor
+- Check the fridge cycles after repair
+- Confirm the door seals and airflow are not causing the same issue
 
-We start with a written programme: what happens in which week, when the water and power go off, and when the room is usable again. You get a single point of contact for the duration.
+We test before replacing. A sensor that reads wrongly can look like a gas fault or a compressor fault from the outside.
 
 ## What to expect
 
-Where building regulations apply, we handle the notice and the inspections and hand over the certificates at the end.
+We explain what the test showed and which part needs replacing. If the control is fine, we keep looking for the real cause.

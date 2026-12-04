@@ -1,16 +1,18 @@
 ---
-title: "Services in Ayvacık"
-description: "Services for customers in Ayvacık, Samsun."
-place: "Ayvacık"
-tldr: "We serve Ayvacık, Samsun."
+title: Ayvacık'ta Buzdolabı Tamiri
+description: Ayvacık'ta buzdolabı tamiri, gaz dolumu ve kompresör değişimi; Buz Doktor arızayı tespit eder, tamiri yürütür.
+place: Ayvacık
+tldr: Ayvacık'ta buzdolabı arızası için tespit ve tamir.
 order: 44
 areaType: ilce
-parent: "Samsun"
+parent: Samsun
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Ayvacık?"
-    answer: "We serve customers in Ayvacık, Samsun."
+  - question: Ayvacık'ta buzdolabı tamiri için nasıl randevu alınır?
+    answer: Ayvacık'taki adresinizi ve arızayı bildirin; Buz Doktor uygun zamanı planlayıp arızayı tespit eder.
+  - question: Ayvacık'ta kompresör değişimi ve gaz dolumu yapılıyor mu?
+    answer: Ayvacık'ta buzdolabı tamiri, gaz dolumu ve kompresör değişimi taleplerini alıyoruz.
 ---
 
-This page is a draft for Ayvacık, Samsun. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Ayvacık'ta buzdolabı tamiri için ilçe merkezi, Ayvacık Barajı çevresi ve Terme yolu üzerindeki adresleri randevuyla planlıyoruz. Samsun'dan D010 doğu yönünde Terme üzerinden Ayvacık'a gidilir; Ayvacık Belediyesi çevresi ve baraj yolu yakınındaki evlerde arıza tespiti yapılır. Fındık üreticileri, tarım işçileri, ilçe esnafı ve köy kahveleri çevresinde buzdolabı günlük kullanımda. Buz Doktor arızayı tespit eder; tamir, gaz dolumu ve kompresör değişimi sürecini yürütür.

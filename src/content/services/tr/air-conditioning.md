@@ -1,28 +1,28 @@
 ---
 urlSlug: "klima"
-title: "Klima"
-description: "F-Gas sertifikalı mühendisler tarafından takılan, sınıfının en iyisi klima üniteleri ile ısıdan kaçının."
-badge: "Klima"
-heroTitle: "Binaya uygun soğutma"
-heroText: "Split sistemler, çok odalı üniteler ve ısı pompalarının incelemesi, kurulumu ve bakımı F-Gaz sertifikalı mühendisler tarafından yapılır."
-icon: "lucide:wind"
+title: "Termostat ve elektronik kart arızası"
+description: "Sıcaklık tutmuyor, gösterge yanıp sönüyor veya cihaz hiç çalışmıyorsa sorun sensör, termostat veya elektronik kartta olabilir."
+badge: "Elektronik"
+heroTitle: "Sıcaklık tutmuyorsa kart ve termostat"
+heroText: "Sensör, termostat ve kart kontrolü: cihazı soğutmayan elektronik arıza yerinde bulunur, gereksiz parça değiştirilmez."
+icon: "lucide:circuit-board"
 image: "/repair/service-air-conditioning.webp"
-duration: "İnceleyin ve ardından yükleyin"
+duration: "Yerinde tespit"
 order: 8
 ---
-Kliması ancak muayenesi kadar iyidir. Ünite boyutu, boru yolları, yoğuşma suyu drenajı ve gürültü gibi hususların tümüne, kutular geldikten sonra değil, herhangi bir şey sipariş edilmeden önce karar verilmesi gerekir.
+Buzdolabı çalışıyor ama sıcaklık bir türlü tutmuyorsa sorun mekanik değil elektronik olabilir. Sensör yanlış ölçtüğünde cihaz ya hiç soğutmaz ya da her şeyi dondurur.
 
 ## Ne yapıyoruz
 
-- Bölünmüş ve çok bölmeli kurulum
-- Yıllık servis ve soğutucu kontrolleri
-- Arıza teşhisi ve onarımı
-- Isı pompası kurulumu
-- Sunucu odası ve ticari soğutma
-- Yoğuşma ve drenaj çözümleri
+- Sıcaklık sensörü ve termostat kontrolü
+- Elektronik kart kontrolü ve değişimi
+- Gösterge ve arıza kodu okuma
+- Kablo ve soket kontrolü
+- Kapı anahtarı ve düğme kontrolü
+- Onarım sonrası sıcaklık testi
 
-Evler, ofisler, spor salonları ve sunucu odaları için split ve multi split sistemler kuruyor ve bakımını yapıyoruz ve aynı ünitenin kışın odayı ısıtması için soğutmayı bir ısı pompasıyla eşleştirebiliyoruz.
+Kart arızası gibi görünen cihazda önce besleme ve sensörler kontrol edilir; kart çoğu zaman sağlamdır ve boşuna değiştirilmez.
 
-## Ne beklenebilir?
+## Ne beklenebilir
 
-Servis, garantinin geçerliliğini korur ve işletme maliyetlerini azaltır. Sizi hatırlamaya bırakmak yerine, zamanı geldiğinde size hatırlatıyoruz.
+Hangi parçanın arızalı olduğunu ve değişimin neyi çözeceğini anlatıyoruz. Cihazı fişten çekip yeniden denemeden kart değişimine karar vermiyoruz.

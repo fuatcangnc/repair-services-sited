@@ -1,28 +1,28 @@
 ---
 urlSlug: "sihhi-tesisat"
-title: "Sıhhi tesisat"
-description: "Sıhhi tesisat onarımları ve kurulumlarının ilk seferde doğru şekilde tamamlanmasıyla sızıntıları ve su hasarlarını önleyin."
-badge: "Sıhhi tesisat"
-heroTitle: "Dayanıklı sıhhi tesisat onarımları"
-heroText: "Sızıntılar, düşük basınç, akan musluklar, yeni banyolar ve mutfak boruları düzgün şekilde yapılmış ve imzalanmıştır."
-icon: "lucide:droplets"
+title: "Gaz dolumu"
+description: "Gaz eksilmesi soğutmayı düşürür. Önce kaçak noktası bulunur, sonra dolum yapılır ve cihaz soğutma testinden geçirilir."
+badge: "Gaz dolumu"
+heroTitle: "Dolum, kaçak kapatıldıktan sonra"
+heroText: "Basınç ölçümü, kaçak kontrolü, vakumlama ve cihazın etiketindeki gaz türüne göre dolum yapılır."
+icon: "lucide:wind"
 image: "/repair/service-plumbing.webp"
-duration: "Aynı gün"
+duration: "Arıza tespiti sonrası"
 order: 2
 ---
-Su en kolay yolu bulur ki bu nadiren beklediğiniz yoldur. Tavan lekelendiğinde sızıntı haftalardır devam ediyor olabilir. Kesime başlamadan önce nem okumalarını ve boruların gizlendiği yerlerdeki termal görüntülemeyi kullanarak kaynağın izini sürüyoruz.
+Buzdolabında gaz kendiliğinden bitmez. Soğutma düştüyse devreden bir yerden gaz çıkmıştır; bu yüzden kaçak aranmadan yapılan dolum birkaç hafta sonra aynı soruna döner.
 
 ## Ne yapıyoruz
 
-- Sızıntı tespiti ve onarımı
-- Musluklar, vanalar, musluklar ve taşmalar
-- Tuvaletler, sarnıçlar ve maseratörler
-- Banyo ve mutfak sıhhi tesisat tesisatları
-- Su basıncı ve akışında iyileştirmeler
-- Daldırma ısıtıcıları ve havalandırmasız silindirler
+- Gaz kaçağı tespiti ve kaçak noktasının onarımı
+- Basınç ölçümü ve devre kontrolü
+- Vakumlama ve gaz dolumu
+- Filtre ve kurutucu kontrolü
+- Kompresör ve kondenser kontrolü
+- Dolum sonrası sıcaklık ve soğutma testi
 
-Küçük işler büyük işlerle aynı özeni görür. Bir çamaşır makinesi, bir vana veya tam bir banyonun onarımı aynı şekilde yapılır: basınç testi yapılır, damlama olup olmadığı kontrol edilir ve çalışma alanı kuru bırakılır.
+Dolumu cihazın etiketinde yazan gaz türüne göre yapıyoruz; karışık ya da uygun olmayan dolum kompresörü kısa sürede yorar.
 
-## Ne beklenebilir?
+## Ne beklenebilir
 
-Kurulumlar için boru tesisatını, tesisatı en kolay olanın değil, gerçekten istediğiniz odanın etrafında planlıyoruz. Düzenli bir bitiş ile istemediğiniz bir sıra boks arasındaki fark budur.
+Kaçak bulunduysa nerede olduğunu ve nasıl kapatıldığını söylüyoruz. Kaçak kapatılmadan yapılan dolumun kalıcı olmadığını baştan belirtiyoruz.

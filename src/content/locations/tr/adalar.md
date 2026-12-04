@@ -1,15 +1,18 @@
 ---
-title: Services in Adalar
-description: Services for customers in Adalar, İstanbul.
+title: Adalar'da Buzdolabı Tamiri
+description: Adalar'da buzdolabı tamiri, gaz dolumu ve kompresör değişimi; Buz Doktor arızayı tespit eder, tamiri yürütür.
 place: Adalar
-tldr: We serve Adalar, İstanbul.
+tldr: Adalar'da buzdolabı arızası için yerinde tespit ve tamir.
 order: 1
 areaType: ilce
 parent: İstanbul
 country: TR
 draft: false
 faqs:
-  - question: What do you offer in Adalar?
-    answer: We serve customers in Adalar, İstanbul.
+  - question: Adalar'da Büyükada ve Heybeliada'da buzdolabı tamiri yapılıyor mu?
+    answer: Adalar'daki adresinizi bildirin; Büyükada, Heybeliada, Burgazada ve Kınalıada taleplerini randevuyla planlıyoruz.
+  - question: Adalar'da gaz dolumu ve kompresör değişimi mümkün mü?
+    answer: Buz Doktor Adalar'da arızayı tespit eder; gaz dolumu ve kompresör değişimi gerekiyorsa tamir sürecini yürütür.
 ---
-This page is a draft for Adalar, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+
+Adalar'da buzdolabı tamiri için Büyükada, Heybeliada, Burgazada ve Kınalıada'dan gelen talepleri randevuyla planlıyoruz. Kadıköy'den kalkan vapurlarla adalara ulaşım kolaydır; Büyükada İskelesi'nden sahile inen sokaklardaki evler ve Heybeliada Çamlık'taki pansiyonlar için arıza tespiti yapılır. Adalar Belediyesi çevresi, ada esnafı, pansiyon işletmeleri ve balıkçılar buzdolabını günlük kullanıyor. Buz Doktor arızayı tespit eder; buzdolabı tamiri, gaz dolumu ve kompresör değişimi sürecini yürütür.

@@ -1,27 +1,26 @@
 ---
-title: "Appliances"
-description: "Prevent disruption from faulty appliances with professional installation and repair services."
-badge: "Appliances"
-heroTitle: "Appliance installation and repair"
-heroText: "Ovens, hobs, washing machines, dishwashers and extractors, installed safely and connected properly."
+title: "Gas Leak Detection and Repair"
+description: "Find where the refrigerant is escaping before any refill, so the same fault does not come back."
+badge: "Gas leak detection"
+heroTitle: "Find the leak before the refill"
+heroText: "Pressure checks, leak tracing and repair of the pipe or joint before the system is charged again."
 icon: "lucide:washing-machine"
 image: "/repair/service-appliances.webp"
-duration: "Same day"
+duration: "Leak test first"
 order: 9
 ---
-Most appliance faults come down to installation: a washer on an uneven floor, a dishwasher draining into the wrong trap, an oven wired to a circuit that was never rated for it. We check the setup, not just the appliance.
+Low cooling, oil residue or a fridge that never gets properly cold can point to a refrigerant leak. The leak must be found before any gas goes back in.
 
 ## What we do
 
-- Washing machine and dishwasher installation
-- Oven, hob and extractor fitting
-- Fridge and freezer installation
-- Fault diagnosis and repair
-- Safe electrical and plumbing connections
-- Old appliance removal
+- Pressure and leak checks on the sealed system
+- Trace leaks at pipes, joints and the evaporator
+- Repair the leaking part
+- Test again before charging
+- Refill only when the system holds
 
-We install and repair the everyday machines that keep a household running, and we test them through a full cycle before we leave.
+We also check whether a failed compressor or a blocked circuit is causing the same symptoms. Not every warm fridge needs gas.
 
 ## What to expect
 
-Where a manufacturer's warranty applies, we tell you before we touch anything so the cover stays valid.
+We explain where the leak was found and what was repaired. If the leak cannot be fixed economically, we tell you before doing more work.

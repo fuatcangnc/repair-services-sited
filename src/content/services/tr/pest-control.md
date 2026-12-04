@@ -1,28 +1,28 @@
 ---
 urlSlug: "hasere-kontrolu"
-title: "Haşere Kontrolü"
-description: "Lisanslı profesyoneller tarafından gerçekleştirilen gizli haşere kontrol uygulamalarıyla evinizi istilalardan koruyun."
-badge: "Haşere kontrolü"
-heroTitle: "Gizli haşere kontrolü"
-heroText: "Lisanslı teknisyenler tarafından takip ziyaretleriyle tedavi edilen sıçanlar, fareler, eşekarısı, tahtakuruları ve sincaplar."
-icon: "lucide:bug"
+title: "Kompresör rölesi ve kondansatör"
+description: "Buzdolabı çalışmaya çalışıp tık sesiyle duruyorsa sorun çoğu zaman röle veya kondansatördedir. Küçük parça, büyük arıza gibi görünür."
+badge: "Röle"
+heroTitle: "Tık sesiyle duruyorsa kalkış yapamıyor"
+heroText: "Röle, kondansatör, kompresör sargısı ve termik kontrolü: cihazın neden kalkış yapamadığı ölçümle gösterilir."
+icon: "lucide:zap"
 image: "/repair/service-pest-control.webp"
-duration: "Aynı gün"
+duration: "Yerinde tespit"
 order: 10
 ---
-Zararlılar nadiren kendilerini duyururlar. Gürültüyü, dışkıları veya ısırıkları fark edersiniz ve o zamana kadar koloni kurulur. Mülkü inceliyoruz, türü belirliyoruz ve semptom yerine asıl sorunu tedavi ediyoruz.
+Buzdolabı kısa bir uğultudan sonra susuyor ve bunu birkaç dakikada bir tekrarlıyorsa kompresör kalkış yapamıyor demektir. Sebep her zaman kompresör değil.
 
 ## Ne yapıyoruz
 
-- Sıçan ve fare tedavisi
-- Yaban arısı ve eşekarısı yuvasının kaldırılması
-- Tahtakuru ve pire tedavisi
-- Sincap ve kuşların korunması
-- Hamam böceği ve karınca tedavisi
-- Prova ve takip ziyaretleri
+- Röle ve kondansatör testi
+- Arızalı parçanın değişimi
+- Kompresör sargı ve akım ölçümü
+- Termik ve koruma kontrolü
+- Soket ve kablo kontrolü
+- Değişim sonrası çalışma testi
 
-Tedaviler, belirtildiği şekilde kullanıldığında çocuklar ve evcil hayvanlar için gizli ve güvenlidir. Size bir odayı ne kadar süreyle temiz tutmanız gerektiğini ve sonrasında neler bekleyeceğinizi söylüyoruz.
+Röle ve kondansatör, kompresörü ilk hareket için besleyen küçük parçalar. Arızalı olduklarında cihaz hiç soğutmaz, oysa kompresör sağlamdır.
 
-## Ne beklenebilir?
+## Ne beklenebilir
 
-Takip ziyaretleri dahildir çünkü hiçbir zaman kontrol edilmeyen tek bir tedavi bitmiş bir iş değildir.
+Kompresör sağlamsa bunu ölçümle gösteriyoruz ve yalnızca küçük parçayı değiştiriyoruz. Kompresör de arızalıysa iki işi ayrı ayrı anlatıyoruz.

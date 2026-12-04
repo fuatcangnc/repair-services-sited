@@ -1,16 +1,20 @@
 ---
-title: "Services in Güngören"
-description: "Services for customers in Güngören, İstanbul."
+title: "Güngören Buzdolabı Tamiri"
+description: "Güngören'de buzdolabı tamiri, gaz dolumu ve kompresör değişimi."
 place: "Güngören"
-tldr: "We serve Güngören, İstanbul."
+tldr: "Güngören'de buzdolabı arızası için tespit ve tamir."
 order: 21
 areaType: ilce
 parent: "İstanbul"
 country: TR
-draft: true
+draft: false
 faqs:
-  - question: "What do you offer in Güngören?"
-    answer: "We serve customers in Güngören, İstanbul."
+  - question: "Güngören'de buzdolabı tamiri nasıl ilerler?"
+    answer: "Buz Doktor, Güngören'deki adresinizde arızayı tespit eder ve tamir sürecini yürütür."
+  - question: "Güngören'de kompresör değişimi yapılıyor mu?"
+    answer: "Güngören'de buzdolabı tamiri, gaz dolumu ve kompresör değişimi hizmetlerimiz bulunur."
 ---
 
-This page is a draft for Güngören, İstanbul. Write why the business serves this district, the directions from a landmark there, and the local organisations it works with.
+Buz Doktor, Güngören'de buzdolabı tamiri, gaz dolumu ve kompresör değişimi için hizmet verir. Güngören Meydanı, Tozkoparan ve Davutpaşa çevresindeki apartmanlar, tekstil atölyeleri ve esnaf mutfaklarından gelen arızalarda buzdolabınızdaki sorunu tespit eder, tamir sürecini yürütür.
+
+Kadıköy yönünden D100 üzerinden gelenler Güngören sapağını kullanır; Güngören Meydanı'ndan Tozkoparan'a devam eden yol ilçe merkezine bağlanır. Güngören Belediyesi çevresi, sanayi esnafı ve apartman yönetimleri buzdolabı arızalarında Buz Doktor'a ulaşabilir.

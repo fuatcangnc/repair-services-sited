@@ -1,28 +1,28 @@
 ---
 urlSlug: "aletler"
-title: "Aletler"
-description: "Profesyonel kurulum ve onarım hizmetleriyle arızalı cihazlardan kaynaklanan kesintileri önleyin."
-badge: "Aletler"
-heroTitle: "Cihaz kurulumu ve onarımı"
-heroText: "Fırınlar, ocaklar, çamaşır makineleri, bulaşık makineleri ve aspiratörler güvenli bir şekilde monte edilmiş ve doğru şekilde bağlanmıştır."
-icon: "lucide:washing-machine"
+title: "Gaz kaçağı tespiti"
+description: "Gazın kendiliğinden azalması diye bir şey yoktur. Kaçak noktasını bulmadan yapılan dolum kalıcı olmaz; önce kaçağı buluyoruz."
+badge: "Gaz kaçağı"
+heroTitle: "Önce kaçak, sonra dolum"
+heroText: "Basınç testi, bağlantı ve boru kontrolü ile kaçak noktası bulunur, kapatılır ve ancak sonrasında dolum yapılır."
+icon: "lucide:search"
 image: "/repair/service-appliances.webp"
-duration: "Aynı gün"
+duration: "Yerinde tespit"
 order: 9
 ---
-Çoğu cihaz arızası kurulumdan kaynaklanmaktadır: düz olmayan bir zemin üzerinde bulunan bir çamaşır makinesi, yanlış kapana akan bir bulaşık makinesi, hiçbir zaman uygun olmayan bir devreye bağlanmış bir fırın. Sadece cihazı değil kurulumu da kontrol ediyoruz.
+Soğutma düşüşünün arkasında çoğu zaman gaz kaybı vardır ve gazın kendiliğinden azalması diye bir şey yoktur. Kaçağı bulmak, dolumdan önce gelen adımdır.
 
 ## Ne yapıyoruz
 
-- Çamaşır makinesi ve bulaşık makinesi montajı
-- Fırın, ocak ve aspiratör bağlantısı
-- Buzdolabı ve derin dondurucu kurulumu
-- Arıza teşhisi ve onarımı
-- Güvenli elektrik ve sıhhi tesisat bağlantıları
-- Eski cihazın çıkarılması
+- Kaçak noktası tespiti
+- Lehim ve bağlantı kontrolü
+- Boru ve kondenser kontrolü
+- Basınç testi
+- Kaçak noktasının onarımı
+- Onarım sonrası dolum ve soğutma testi
 
-Bir evin çalışmasını sağlayan günlük makinelerin kurulumunu, onarımını yapıyoruz ve ayrılmadan önce bunları tam bir döngü boyunca test ediyoruz.
+Kaçak bazen borularda yağ izi bırakır; bu iz, arızanın yerini tahmin etmeden gösterir. İz yoksa devre basınç altında izlenir.
 
-## Ne beklenebilir?
+## Ne beklenebilir
 
-Üretici garantisinin geçerli olduğu durumlarda, kapağın geçerli kalması için herhangi bir şeye dokunmadan önce bunu size bildiririz.
+Kaçağın nerede olduğunu ve nasıl kapatıldığını söylüyoruz. Kaçak bulunmayan cihaza gaz eklemek, sorunu birkaç hafta ertelemekten başka işe yaramaz.

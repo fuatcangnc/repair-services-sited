@@ -1,43 +1,44 @@
 ---
-title: "DIY horror stories: the funniest home repairs gone wrong"
-description: "A shelf that came down with the wall, a shower wired to the lighting circuit: the jobs our engineers are called to fix after a weekend of YouTube confidence."
+title: "Fridge not cooling? What to check before calling a repair"
+description: "Six simple checks that solve some cooling problems, the signs that point to gas or compressor trouble, and when to stop and call a technician."
 publishedAt: 2026-10-24
-category: "Home care"
+category: "Fridge care"
 readingTime: "5 min read"
 image: "/repair/blog-1.webp"
 ---
 
-Every engineer has a folder of photographs they should probably not show customers. The shelf held up by two screws into plasterboard. The shower pump wired into the lighting circuit. The radiator that was drained into the kitchen, through the ceiling, on purpose.
+A fridge that stops cooling is not always a fridge that has failed. Sometimes it has been switched to the wrong setting, is blocked by warm air, or is fighting a door seal that no longer closes. Check the simple things first.
 
-These are funny afterwards. At the time they are expensive.
+## 1. Check the power and the setting
 
-## The shelf that took the wall with it
+Is the fridge actually on? Check the plug, the socket and the control panel. A fridge set to the warmest setting in hot weather will run constantly and still feel warm. Turn it down and give it a few hours.
 
-Plasterboard holds very little on its own. A 5 kg shelf with a 12 kg row of cookbooks needs to reach the timber behind the board, or use proper cavity fixings rated for the load.
+## 2. Check the door seals
 
-The common mistake is choosing a fixing by what is in the toolbox rather than by what the wall is made of. In London that is three different materials in one room: brick, lath and plaster, and modern stud.
+Close the door on a sheet of paper. If it slides out easily, the seal is not gripping. Worn seals let cold air out and warm air in, and the fridge never catches up.
 
-## The shower on the lighting circuit
+## 3. Check the airflow inside
 
-A pump and a light do not belong on the same circuit, however convenient the cable route looks. Lighting circuits are sized for lighting, and the protective device will not do what you expect when a motor starts drawing current.
+A full fridge is fine. A packed fridge with no gaps is not. Cold air needs space to move, and vents at the back must stay clear. Move food away from the back wall and the vents.
 
-This one usually announces itself as flickering lights when the shower runs. If that is happening in your home, stop using the shower and get it checked.
+## 4. Check the condenser coils
 
-## The radiator drained into the kitchen
+Dust and pet hair on the coils at the back or underneath make the fridge work harder. Clean them if you can reach them safely. Do not pull the fridge out if the pipework looks damaged.
 
-Replacing a radiator is a straightforward job until the valve will not close. Then the system drains, and the water goes wherever gravity decides, which is rarely the bucket you put down.
+## 5. Check for heavy frost
 
-The fix is a drain-down valve and a hose before anything is disconnected, not a towel and optimism.
+Ice on the back wall or a freezer lined with frost points to a defrost fault, a blocked drain or a seal problem. Do not chip at it with a knife. Switch off and let it thaw, then see if the fault returns.
 
-## What actually goes wrong
+## 6. Check the thermostat and sensor
 
-- Fixings chosen for the tool, not the wall
-- Appliances on circuits that were never rated for them
-- Water drained without a route to a drain
-- Gas work attempted without the qualification, which is illegal and dangerous
+If the fridge is too cold, too warm, or switching on and off oddly, the thermostat or sensor may be sending the wrong signal. That needs testing, not guessing.
+
+## When it points to gas or the compressor
+
+If the fridge runs but never gets cold, if the compressor is hot and clicking, or if there is frost only at the start of the circuit, the sealed system needs testing. A refrigerant leak and a failed compressor can look similar from the outside.
+
+Do not let anyone add gas without finding the leak first. A refill on a leaking system is a repeat visit waiting to happen.
 
 ## When to stop
 
-If the job involves gas, a new circuit, a structural wall or anything behind a tiled surface, stop. Those four categories are where a small saving becomes a large invoice.
-
-Everything else is fair game. Just buy the right fixings first.
+If you see oil around the pipework, hear a hiss, or the compressor is clicking and hot, stop and call a technician. Buz Doktor works in Kadıköy, İstanbul, finds the fault and carries out the repair.
